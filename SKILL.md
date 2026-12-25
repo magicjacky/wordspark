@@ -1,8 +1,27 @@
 ---
 name: wordspark
 display_name: "英语单词表变发声听写工作台"
-description: "把英语课本单词表拍图、PDF、CSV、Excel 或文本一键变成绘本游戏风单文件离线 HTML 英语工作台（WordQuest 2.0）：内置白日/星夜双绘本舞台、3 位双姿态萌宠伙伴、4 只守关怪兽与 96 词原版手绘插画图集，支持离线真人美英双音/例句/中文朗读、3D 反光拼读闪卡、60fps 怪兽擂台 3 连击超必杀、60 秒图文电弧闪消、家长免张嘴自动报听写、看图四线三格 A4 默写卷、跨年级无损追加与 4×2 新词自动切图补画。"
+display_name_en: "WordQuest Illustrated English Vocabulary Workbench"
 version: "2.0.0"
+license: MIT
+author: "丰泽AI"
+category: education
+visibility: "public"
+homepage: https://github.com/magicjacky/wordspark
+description_zh: "把英语课本单词表拍图、PDF、CSV 或 Excel 一键变成断网可玩的单文件绘本游戏听写工作台：内置白日冒险岛/星夜魔法院双舞台、3 位双姿态萌宠伙伴、4 只守关怪兽与 96 词原版手绘插画图集，支持离线真人美英双音/例句/中文朗读、3D 反光拼读闪卡、60fps 怪兽擂台 3 连击超必杀、60 秒图文电弧闪消、家长免张嘴自动报听写、看图四线三格 A4 打印卷，以及跨年级无损追加与 4×2 新词自动切图补画。"
+description_en: "Turn textbook English vocabulary photos, PDFs, CSV, or Excel files into a fully offline single-file illustrated storybook RPG vocabulary workbench with embedded US/UK Neural TTS, 3D phonics flashcards, 60fps monster battle arena, 60s picture-word match blitz, hands-free dictation with red-stamp grading, and printable illustrated 4-line A4 worksheets."
+examples_zh:
+  - "用「英语单词表变发声听写工作台」技能，识别我发的课本单词表照片，整理出里面的五年级 Unit 1 和 Unit 2 单词，生成带绘本手绘插画、真人美英离线朗读、怪兽擂台战和图文四线三格默写卷的单文件网页"
+  - "用「英语单词表变发声听写工作台」技能，把我文件夹里的八年级英语Unit1词表.csv 无损追加进刚才生成的单词工作台网页里，保留原有五年级课程和插画不变"
+  - "用「英语单词表变发声听写工作台」技能，把新生成的 4×2 单词插画八宫格自动切图并更新进刚才的英语单词工作台网页里"
+examples_en:
+  - "Use WordQuest Illustrated English Vocabulary Workbench to parse my textbook vocabulary photo and build a standalone offline HTML workbench with US/UK audio, 3D phonics flashcards, monster battles, and printable 4-line A4 worksheets"
+  - "Append my grade8_unit1.csv vocabulary list losslessly into the existing WordQuest HTML file without overwriting the previous units"
+  - "Slice my 4x2 vocabulary illustration grid and embed the illustrated cards into my WordQuest HTML workbench"
+description: >
+  把英语课本单词表拍图、PDF、CSV、Excel 或文本一键变成绘本游戏风单文件离线 HTML 英语工作台（WordQuest 2.0）：
+  内置白日/星夜双绘本舞台、3 位双姿态萌宠伙伴、4 只守关怪兽与 96 词原版手绘插画图集，支持离线真人美英双音/例句/中文朗读、3D 反光拼读闪卡、60fps 怪兽擂台 3 连击超必杀、60 秒图文电弧闪消、家长免张嘴自动报听写、看图四线三格 A4 默写卷、跨年级无损追加与 4×2 新词自动切图补画。
+  触发词：英语单词表、单词听写、自然拼读、英语闪卡、小学英语、英语单词工作台、发声听写、四线三格默写卷、WordSpark、WordQuest。
 ---
 
 # WordSpark 2.0（英语单词表变发声听写工作台 · WordQuest）
