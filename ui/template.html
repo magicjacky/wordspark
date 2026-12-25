@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="sunlit">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>__PAGE_TITLE__</title>
+<style>
+__INLINE_CSS__
+</style>
+</head>
+<body>
+<div class="ambient-bg" aria-hidden="true"></div>
+<div class="app-shell">
+  <!-- TOP GAME HUD BAR -->
+  <header class="game-hud no-print">
+    <div class="hud-left">
+      <div class="hero-avatar-ring" id="hudHeroBtn" title="切换冒险伙伴">
+        <img id="hudHeroImg" alt="冒险伙伴">
+        <span class="lvl-pill" id="hudLvlPill">LV.1</span>
+      </div>
+      <div class="brand-copy">
+        <div class="brand-kicker">WORDQUEST · 绘本实景插画 · 真人离线双音</div>
+        <h1 class="brand-title" id="wqTitle">__WORKBENCH_TITLE__</h1>
+      </div>
+    </div>
+
+    <div class="hud-stats">
+      <div class="stat-chip coin-chip" title="冒险金币">
+        <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#F59E0B" stroke="#B45309" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="11" font-weight="900" fill="#FFFBEB">★</text></svg>
+        <span id="hudCoins">0</span>
+      </div>
+      <div class="stat-chip xp-chip" title="冒险经验">
+        <span class="xp-label">图鉴</span>
+        <span id="hudMastered">0/48</span>
+      </div>
+      <div class="seg-group" aria-label="口音切换">
+        <button class="seg-btn active" data-accent="us">美音</button>
+        <button class="seg-btn" data-accent="uk">英音</button>
+      </div>
+      <div class="seg-group" aria-label="视觉皮肤">
+        <button class="seg-btn active" data-theme-set="sunlit" title="绘本白日冒险岛">白日岛</button>
+        <button class="seg-btn" data-theme-set="night" title="星夜护眼魔法院">星夜馆</button>
+        <button class="seg-btn" data-theme-set="classroom" title="教室大屏超大字">教室大字</button>
+      </div>
+      <button class="icon-toggle active" id="btnSfx" title="游戏音效开/关">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        <span>音效</span>
+      </button>
+      <button class="icon-toggle active" id="btnMotion" title="动效强度：强力/温和">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+        <span>动效</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- GAME NAVIGATION RIBBON -->
+  <nav class="game-nav no-print" role="tablist">
+    <button class="nav-pill active" data-tab="hub">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-6h6v6"/></svg>
+      <span>冒险岛首页</span>
+    </button>
+    <button class="nav-pill" data-tab="cards">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5L5 20"/></svg>
+      <span>3D绘本图鉴卡</span>
+    </button>
+    <button class="nav-pill nav-pill-hot" data-tab="battle">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg>
+      <span>怪兽擂台战</span>
+    </button>
+    <button class="nav-pill" data-tab="blitz">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      <span>60秒图文闪消</span>
+    </button>
+    <button class="nav-pill" data-tab="dictation">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+      <span>报听写与打印</span>
+      <span class="mistake-dot" id="navMistakeCount">0</span>
+    </button>
+  </nav>
+
+  <!-- UNIT CONTEXT BAR (Shared quick selector across study/game views) -->
+  <div class="unit-strip no-print" id="unitStrip">
+    <div class="unit-left-group">
+      <select class="game-select book-select" id="bookSelect" aria-label="切换教材或年级" style="display:none;"></select>
+      <div class="unit-pills" id="unitPills"></div>
+    </div>
+    <div class="unit-xp-bar">
+      <span id="unitProgText">当前岛屿进度 0/16</span>
+      <div class="mini-track"><div class="mini-fill" id="unitProgFill"></div></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TAB 1: ADVENTURE ISLAND HUB (冒险岛首页)
+  ========================================================== -->
+  <section class="tab-panel active no-print" id="panel-hub">
+    <div class="hero-stage-banner">
+      <canvas id="hubBannerCanvas" width="960" height="320"></canvas>
+      <div class="banner-overlay">
+        <div class="banner-badge">绘本实景插画 · 全套离线真声 · 边玩边背</div>
+        <h2 class="banner-headline" id="hubHeadline">欢迎来到魔法单词冒险岛！</h2>
+        <p class="banner-desc" id="hubDesc">48 张手绘绘本单词卡、3 位动态萌宠伙伴、60 帧怪兽擂台对决与免家长张嘴的自动报听写，发到手机微信断网也能畅玩。</p>
+        <div class="banner-cta-row">
+          <button class="btn-game btn-primary" data-jump="cards">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 12h8M12 8v8"/></svg>
+            翻绘本卡收服单词
+          </button>
+          <button class="btn-game btn-crimson" data-jump="battle">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            直接进入怪兽擂台战
+          </button>
+          <button class="btn-game btn-emerald" data-jump="blitz">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            60秒图文闪电消
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO COMPANION PICKER -->
+    <div class="section-block">
+      <div class="section-head">
+        <h3>选择你的英语冒险伙伴</h3>
+        <span class="section-sub">点击切换出战伙伴，每位伙伴都有专属天赋与施法动作</span>
+      </div>
+      <div class="hero-picker-grid" id="heroPickerGrid"></div>
+    </div>
+
+    <!-- STORYBOOK ISLAND MAP (UNIT CARDS WITH REAL MINIATURE ILLUSTRATIONS) -->
+    <div class="section-block">
+      <div class="section-head">
+        <h3>探索绘本词岛关卡</h3>
+        <span class="section-sub">每座岛屿收录 16 张原创水彩单词图鉴，学完即可挑战守关小怪兽</span>
+      </div>
+      <div class="island-grid" id="islandGrid"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TAB 2: 3D ILLUSTRATED FLASHCARD HOUSE (3D绘本图鉴卡)
+  ========================================================== -->
+  <section class="tab-panel no-print" id="panel-cards">
+    <div class="cards-topbar">
+      <div class="cards-counter">
+        <span class="counter-big" id="cardCounter">第 1 / 16 词</span>
+        <span class="counter-topic" id="cardTopicLabel"></span>
+      </div>
+      <div class="cards-controls">
+        <label class="cute-check"><input type="checkbox" id="chkAutoPlay" checked><span>切词自动朗读</span></label>
+        <button class="btn-soft" id="btnShuffleCards">打乱词序</button>
+        <button class="btn-soft" id="btnFlipCard">翻转看例句</button>
+      </div>
+    </div>
+
+    <div class="flashcard-arena">
+      <div class="card-3d-wrap" id="card3dWrap">
+        <div class="card-3d" id="card3d">
+          <!-- FRONT FACE -->
+          <div class="card-face card-front">
+            <div class="foil-glare" id="foilGlare"></div>
+            <div class="mastered-stamp" id="masteredStamp">已收服 ★</div>
+            <div class="card-front-meta">
+              <div class="meta-tags">
+                <span class="pos-pill" id="fcPos">n.</span>
+                <span class="voice-pill" id="fcVoiceBadge">美音 US · 离线真人</span>
+              </div>
+              <span class="tricky-pill" id="fcTrickyBadge" style="display:none;">错词重点</span>
+            </div>
+
+            <div class="card-front-grid">
+              <!-- LEFT: HAND-PAINTED WORD ILLUSTRATION -->
+              <div class="art-frame" id="fcArtFrame" title="点插画听发音并触发特效">
+                <img id="fcArtImg" alt="单词绘本插画">
+                <div class="art-sparkle-layer" id="fcArtSparkles"></div>
+                <span class="art-tap-badge">点插画听发音</span>
+              </div>
+
+              <!-- RIGHT: PHONICS SYLLABLES + AUDIO CONTROLS -->
+              <div class="word-info-col">
+                <div class="phonics-stage">
+                  <div class="four-lines-bg" aria-hidden="true">
+                    <span class="fl-top"></span>
+                    <span class="fl-mid1"></span>
+                    <span class="fl-mid2"></span>
+                    <span class="fl-bot"></span>
+                  </div>
+                  <div class="syllable-row" id="fcSyllables"></div>
+                </div>
+                <div class="spell-hint-line">点彩色音节听拼读 · 完整拼写：<strong id="fcPlainWord">sandwich</strong></div>
+                <div class="ipa-row">
+                  <span class="ipa-text" id="fcIpa">/ˈsænwɪtʃ/</span>
+                  <div class="mini-eq" id="fcEq"><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="audio-btn-row">
+                  <button class="btn-game btn-primary" id="btnSpeakWord">
+                    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                    标准朗读
+                  </button>
+                  <button class="btn-game btn-warm" id="btnSpeakSlow">0.75x 慢速</button>
+                  <button class="btn-game btn-soft-game" id="btnSpeakExample">听课本例句</button>
+                </div>
+                <p class="flip-tip">轻点卡片空白处（或按空格键）翻到背面看中文释义与易错巧记</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- BACK FACE -->
+          <div class="card-face card-back">
+            <div class="back-header">
+              <div class="back-thumb-wrap">
+                <img id="fcBackImg" alt="单词插画缩略">
+                <div>
+                  <div class="back-word-line"><strong id="fcBackWord">sandwich</strong> <span id="fcBackIpa">/ˈsænwɪtʃ/</span></div>
+                  <div class="back-meaning" id="fcBackMeaning">三明治</div>
+                </div>
+              </div>
+              <button class="btn-soft" id="btnBackSpeak">再听一遍</button>
+            </div>
+
+            <div class="example-box">
+              <div class="box-head">
+                <span class="box-label">课本情景例句</span>
+                <button class="btn-mini-play" id="btnBackPlayEx">▶ 朗读例句</button>
+              </div>
+              <div class="ex-en" id="fcExEn">I would like a chicken sandwich, please.</div>
+              <div class="ex-zh" id="fcExZh">请给我一个鸡肉三明治。</div>
+            </div>
+
+            <div class="tip-box" id="fcTipBox">
+              <div class="tip-title">✦ 拼写巧记与避坑锦囊</div>
+              <div class="tip-body" id="fcTipText"></div>
+            </div>
+
+            <div class="back-foot">再轻点卡片空白处翻回正面</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM NAVIGATION & COLLECTIBLE ACTIONS -->
+      <div class="card-actions-bar">
+        <button class="btn-game btn-soft-game" id="btnPrevCard">← 上一个</button>
+        <div class="mid-actions">
+          <button class="btn-game btn-rose" id="btnMarkMistake">还不熟 · 收进错词本</button>
+          <button class="btn-game btn-emerald" id="btnMarkMaster">★ 收服图鉴 · 下一个</button>
+        </div>
+        <button class="btn-game btn-soft-game" id="btnNextCard">下一个 →</button>
+      </div>
+    </div>
+
+    <!-- MINI PICTURE CAROUSEL STRIP -->
+    <div class="word-filmstrip" id="wordFilmstrip"></div>
+  </section>
+
+  <!-- =========================================================
+       TAB 3: LIVE 60FPS CANVAS MONSTER BATTLE ARENA (怪兽擂台战)
+  ========================================================== -->
+  <section class="tab-panel no-print" id="panel-battle">
+    <div class="battle-control-bar">
+      <div class="battle-mode-pills">
+        <button class="bmode-pill active" data-bmode="sniper">🔊 听音看图狙击战</button>
+        <button class="bmode-pill" data-bmode="cannon">🧱 字母炮弹拼词战</button>
+        <button class="bmode-pill" data-bmode="boss">🔥 魔王综合终极战</button>
+      </div>
+      <div class="battle-right-opts">
+        <select class="game-select" id="selMonster" aria-label="选择守关怪兽">
+          <option value="auto">自动匹配守关怪兽</option>
+          <option value="slime">迷糊墨水史莱姆</option>
+          <option value="gremlin">贪吃三明治怪</option>
+          <option value="drake">拼写小火龙</option>
+          <option value="owl_king">时钟猫头鹰魔王</option>
+        </select>
+        <label class="cute-check"><input type="checkbox" id="chkBattleHintImg" checked><span>显示单词插画</span></label>
+        <button class="btn-soft" id="btnRestartBattle">重新开战</button>
+      </div>
+    </div>
+
+    <!-- 60FPS CANVAS BATTLE STAGE -->
+    <div class="arena-frame" id="arenaFrame">
+      <canvas id="battleCanvas" width="960" height="320"></canvas>
+      <div class="arena-top-badges">
+        <span class="arena-round-pill" id="battleRoundPill">第 1 / 10 回合</span>
+        <span class="arena-combo-pill" id="battleComboPill">0 连击</span>
+      </div>
+      <!-- VICTORY / DEFEAT OVERLAY -->
+      <div class="arena-result-overlay" id="battleResultOverlay" style="display:none;">
+        <div class="result-card">
+          <div class="result-crown" id="resBadge">★ 擂台大捷 ★</div>
+          <h3 id="resTitle">成功击退贪吃三明治怪！</h3>
+          <p id="resDesc">本局答对 9/10 题 · 最高 6 连击 · 获得 +140 金币</p>
+          <div class="result-actions">
+            <button class="btn-game btn-primary" id="btnPlayAgain">再战一局</button>
+            <button class="btn-game btn-emerald" id="btnNextBoss">挑战更强怪兽</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RPG STATUS HUD -->
+    <div class="rpg-hud-bar">
+      <div class="hud-fighter hero-side">
+        <div class="fighter-top">
+          <strong id="hudHeroName">橘猫小魔导 Mia</strong>
+          <span class="hearts-row" id="hudHearts">❤️❤️❤️</span>
+        </div>
+        <div class="bar-label-row">
+          <span>⚡ 必杀奥义蓄力</span>
+          <span id="hudUltText">0 / 3</span>
+        </div>
+        <div class="energy-bar-track"><div class="energy-bar-fill" id="hudUltFill"></div></div>
+      </div>
+
+      <div class="hud-center-ult">
+        <button class="ult-btn" id="btnCastUlt" disabled>
+          <span class="ult-icon">✦</span>
+          <span id="ultBtnLabel">星辰必杀 (0/3)</span>
+        </button>
+      </div>
+
+      <div class="hud-fighter boss-side">
+        <div class="fighter-top">
+          <strong id="hudBossName">迷糊墨水史莱姆</strong>
+          <span id="hudBossHpText">1000 / 1000</span>
+        </div>
+        <div class="bar-label-row">
+          <span>怪兽护甲血量</span>
+          <span id="hudBossStatus">挑衅中...</span>
+        </div>
+        <div class="hp-bar-track"><div class="hp-bar-fill" id="hudBossHpFill"></div></div>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE BATTLE QUESTION DECK -->
+    <div class="battle-deck" id="battleDeck">
+      <div class="battle-clue-row">
+        <div class="clue-pic-box" id="battleCluePicWrap">
+          <img id="battleClueImg" alt="题目单词插画">
+        </div>
+        <div class="clue-main">
+          <div class="clue-top-row">
+            <span class="clue-tag" id="battleClueTag">听音看图 · 击中正确单词水晶</span>
+            <button class="btn-game btn-primary btn-sm" id="btnBattleReplay">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+              重听发音
+            </button>
+            <button class="btn-soft btn-sm" id="btnBattleSlow">0.75x 慢速</button>
+          </div>
+          <div class="clue-prompt-text" id="battleClueMeaning">三明治</div>
+          <div class="clue-feedback" id="battleFeedback"></div>
+        </div>
+      </div>
+
+      <!-- SNIPER 4-OPTION CRYSTALS -->
+      <div class="sniper-grid" id="sniperGrid"></div>
+
+      <!-- LETTER CANNON SPELLING BOARD -->
+      <div class="cannon-board" id="cannonBoard" style="display:none;">
+        <div class="cannon-slots" id="cannonSlots"></div>
+        <div class="cannon-tiles" id="cannonTiles"></div>
+        <div class="cannon-actions">
+          <button class="btn-soft" id="btnCannonUndo">退回一格</button>
+          <button class="btn-soft" id="btnCannonHint">💡 提示下一字母</button>
+          <button class="btn-game btn-primary" id="btnCannonFire">⚡ 发射拼写炮弹</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TAB 4: 60-SECOND PICTURE-WORD ELECTRIC BLITZ (60秒图文闪消)
+  ========================================================== -->
+  <section class="tab-panel no-print" id="panel-blitz">
+    <div class="blitz-header-card">
+      <div class="blitz-stats-row">
+        <div class="bstat"><small>剩余时间</small><strong id="blitzTimer">60s</strong></div>
+        <div class="bstat"><small>本局得分</small><strong id="blitzScore">0</strong></div>
+        <div class="bstat"><small>电弧连击</small><strong id="blitzCombo">0x</strong></div>
+        <div class="bstat"><small>最高纪录</small><strong id="blitzBest">0</strong></div>
+      </div>
+      <div class="blitz-timer-track"><div class="blitz-timer-fill" id="blitzTimerFill"></div></div>
+      <div class="blitz-ctrl-row">
+        <span class="blitz-tip">先点左侧「绘本插画+中文」或右侧「英文单词」（点英文立即发声），配对成功触发魔法电弧消除！</span>
+        <button class="btn-game btn-primary" id="btnStartBlitz">⚡ 开始 60 秒挑战</button>
+      </div>
+    </div>
+
+    <div class="blitz-arena" id="blitzArena">
+      <canvas id="blitzArcCanvas"></canvas>
+      <div class="blitz-columns" id="blitzColumns">
+        <div class="blitz-col" id="blitzLeftCol"></div>
+        <div class="blitz-col" id="blitzRightCol"></div>
+      </div>
+      <div class="blitz-overlay" id="blitzOverlay">
+        <div class="blitz-over-box">
+          <div class="result-crown" id="blitzOverBadge">⚡ 60 秒图文闪电消 ⚡</div>
+          <h3 id="blitzOverTitle">看图听音，极速配对连击！</h3>
+          <p id="blitzOverDesc">每次配对成功都会触发魔法光束与连击加倍，点右侧英文卡还会实时响起真人发音。</p>
+          <button class="btn-game btn-crimson" id="btnBlitzOverlayGo">立刻开始挑战</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TAB 5: HANDS-FREE DICTATION + ALBUM + PRINTABLE A4 (报听写与打印)
+  ========================================================== -->
+  <section class="tab-panel" id="panel-dictation">
+    <div class="subtab-bar no-print">
+      <button class="subtab-btn active" data-sub="auto-dict">🎧 魔法自动报听写</button>
+      <button class="subtab-btn" data-sub="album">📚 绘本图鉴簿与错词本</button>
+      <button class="subtab-btn" data-sub="print">🖨️ 图文四线三格A4打印</button>
+    </div>
+
+    <!-- SUB-TAB A: HANDS-FREE DICTATION -->
+    <div class="subtab-panel active no-print" id="sub-auto-dict">
+      <div class="dict-setup-card" id="dictSetup">
+        <div class="dict-setup-head">
+          <h3>家长免张嘴 · 魔法定时自动报听写</h3>
+          <p>支持「纯盲听」或「看图不看字」双模式，手机放桌上自动播两遍英文+一遍中文，报完一键红字批改收错词。</p>
+        </div>
+        <div class="dict-form-grid">
+          <div class="field-box">
+            <label>报听写词库范围</label>
+            <select id="dictRange" class="game-select">
+              <option value="unit">当前岛屿单元单词</option>
+              <option value="all">全部已收录单元</option>
+              <option value="mistakes">仅报错词本重点词</option>
+            </select>
+          </div>
+          <div class="field-box">
+            <label>每词手写停顿间隔</label>
+            <select id="dictGap" class="game-select">
+              <option value="5">5 秒（快速复习）</option>
+              <option value="8" selected>8 秒（小学手写推荐）</option>
+              <option value="12">12 秒（从容书写）</option>
+              <option value="15">15 秒（低年级慢写）</option>
+            </select>
+          </div>
+          <div class="field-box">
+            <label>每词播报方式</label>
+            <select id="dictPattern" class="game-select">
+              <option value="en2_zh1" selected>2遍英文 + 1遍中文（最常用）</option>
+              <option value="en2">仅播 2 遍英文（高阶盲听）</option>
+              <option value="zh1_en1">1遍中文 + 1遍英文</option>
+            </select>
+          </div>
+          <div class="field-box">
+            <label>画面提示模式</label>
+            <select id="dictVisualMode" class="game-select">
+              <option value="pic" selected>看绘本插画提示（不露英文字母）</option>
+              <option value="blind">纯盲听（只露中文释义与倒计时）</option>
+            </select>
+          </div>
+        </div>
+        <div class="dict-start-row">
+          <button class="btn-game btn-primary btn-lg" id="btnStartDict">▶ 开始魔法自动报听写</button>
+        </div>
+      </div>
+
+      <!-- ACTIVE DICTATION STAGE -->
+      <div class="dict-stage-card" id="dictStage" style="display:none;">
+        <div class="dict-stage-top">
+          <span class="counter-big" id="dictProgress">第 1 / 16 词</span>
+          <span class="voice-pill" id="dictPhaseBadge">正在播报英文第 1 遍</span>
+        </div>
+        <div class="dict-stage-body">
+          <div class="dict-companion-col">
+            <img id="dictHeroSprite" class="dict-hero-bounce" alt="陪伴伙伴">
+            <div class="dict-speech-bubble" id="dictHeroCheer">专心听发音，落笔写端正哦！</div>
+          </div>
+          <div class="dict-center-col">
+            <div class="dict-pic-clue" id="dictPicClueWrap">
+              <img id="dictClueImg" alt="听写插画提示">
+            </div>
+            <div class="dict-ring-wrap">
+              <svg class="ring-svg" viewBox="0 0 140 140">
+                <circle class="ring-bg" cx="70" cy="70" r="60"/>
+                <circle class="ring-fg" id="dictRingFg" cx="70" cy="70" r="60" stroke-dasharray="377" stroke-dashoffset="0"/>
+              </svg>
+              <div class="ring-center">
+                <strong id="dictCountdown">8</strong>
+                <span>倒计时</span>
+              </div>
+            </div>
+            <div class="dict-meaning-hint" id="dictMeaningHint">中文提示：三明治</div>
+            <div class="dict-eq" id="dictEq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="dict-ctrl-bar">
+          <button class="btn-game btn-soft-game" id="btnDictReplay">再播一遍</button>
+          <button class="btn-game btn-warm" id="btnDictPause">暂停</button>
+          <button class="btn-game btn-soft-game" id="btnDictSkip">下一词 →</button>
+          <button class="btn-game btn-rose" id="btnDictFinish">结束并批改</button>
+        </div>
+      </div>
+
+      <!-- RED-STAMP INSTANT GRADING SHEET -->
+      <div class="dict-grade-card" id="dictGrade" style="display:none;">
+        <div class="grade-head">
+          <div>
+            <h3>红字核对批改单</h3>
+            <p>对照孩子纸面听写结果，点击写错的单词盖上红章，底部一键收入错词本。</p>
+          </div>
+          <div class="grade-score-pill" id="gradeSummary">共 16 词 · 已标错 0 词</div>
+        </div>
+        <div class="grade-grid" id="gradeGrid"></div>
+        <div class="grade-foot">
+          <button class="btn-game btn-rose" id="btnSaveWrongToBook">一键将标红错词收入错词本</button>
+          <button class="btn-game btn-soft-game" id="btnBackDictSetup">返回重新听写</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUB-TAB B: ILLUSTRATED STICKER ALBUM & MISTAKE BOOK -->
+    <div class="subtab-panel no-print" id="sub-album">
+      <div class="album-toolbar">
+        <div class="album-filters">
+          <button class="seg-btn active" data-afilter="unit">当前单元</button>
+          <button class="seg-btn" data-afilter="all">全部词库</button>
+          <button class="seg-btn" data-afilter="mistakes">错词重点 (<span id="albumMistakeCnt">0</span>)</button>
+        </div>
+        <div class="album-masks">
+          <label class="cute-check"><input type="checkbox" id="chkMaskEn"><span>遮英文自测</span></label>
+          <label class="cute-check"><input type="checkbox" id="chkMaskZh"><span>遮中文自测</span></label>
+        </div>
+      </div>
+      <div class="album-grid" id="albumGrid"></div>
+    </div>
+
+    <!-- SUB-TAB C: PRINTABLE ILLUSTRATED 4-LINE A4 WORKSHEET -->
+    <div class="subtab-panel" id="sub-print">
+      <div class="print-ctrl-card no-print">
+        <div class="print-ctrl-head">
+          <h3>一键打印小学红蓝四线三格 A4 默写卷</h3>
+          <p>支持带手绘小插画的「看图写单词卷」，浏览器点打印即可直出纸质卷或另存为 PDF 分享给家长群。</p>
+        </div>
+        <div class="dict-form-grid">
+          <div class="field-box">
+            <label>出卷词库</label>
+            <select id="printRange" class="game-select">
+              <option value="unit">当前单元（16词）</option>
+              <option value="all">全部已收录单元</option>
+              <option value="mistakes">仅印错词本</option>
+            </select>
+          </div>
+          <div class="field-box">
+            <label>默写卷版式</label>
+            <select id="printStyle" class="game-select">
+              <option value="pic_zh" selected>看图 + 中文默写英文（含插画+四线三格）</option>
+              <option value="zh_only">纯看中文默写英文（经典四线三格）</option>
+              <option value="blank_num">报听写编号答题纸（纯四线三格）</option>
+            </select>
+          </div>
+          <div class="field-box">
+            <label>排卷顺序</label>
+            <select id="printOrder" class="game-select">
+              <option value="orig">按单元原顺序</option>
+              <option value="shuffle">随机打乱防背位置</option>
+            </select>
+          </div>
+          <div class="field-box" style="justify-content:flex-end;">
+            <label class="cute-check" style="margin-bottom:8px;"><input type="checkbox" id="chkPrintKey" checked><span>末尾附一页标准核对答案</span></label>
+          </div>
+        </div>
+        <div class="print-btn-row">
+          <button class="btn-game btn-primary" id="btnDoPrint">🖨️ 立即打印 / 另存 PDF</button>
+          <button class="btn-game btn-soft-game" id="btnRefreshPrint">重新打乱排卷</button>
+        </div>
+      </div>
+
+      <!-- LIVE A4 SHEET PREVIEW -->
+      <div class="a4-preview-sheet" id="a4Sheet"></div>
+    </div>
+  </section>
+
+  <footer class="app-footer no-print">
+    WordQuest · 魔法单词冒险岛 · 原创绘本插画与离线双音工作台 · 断网可用，学习记录仅保存于本机
+  </footer>
+</div>
+
+<div class="toast-banner no-print" id="toastBanner"></div>
+
+<script id="wq-data" type="application/json">__WQ_DATA_JSON__</script>
+<script id="wq-art" type="application/json">__WQ_ART_JSON__</script>
+<script id="wq-audio" type="application/json">__WQ_AUDIO_JSON__</script>
+<script>
+__INLINE_JS__
+</script>
+</body>
+</html>

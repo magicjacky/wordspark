@@ -1,0 +1,147 @@
+{
+  "id": "pep_grade5",
+  "title": "人教版 PEP 五年级英语（上+下册）",
+  "grade": "五年级",
+  "edition": "人教版 PEP",
+  "subtitle": "五年级全册 6 大主题单元 · 96 个必背核心词",
+  "units": [
+    {
+      "id": "g5_u1",
+      "title": "Unit 1 人物性格与星期",
+      "topic": "形容人物特点与一周七天",
+      "words": [
+        {"word": "polite", "ipa": "/pəˈlaɪt/", "pos": "adj.", "syllables": ["po", "lite"], "meaning": "有礼貌的；客气的", "example_en": "Wu Binbin is very polite to teachers.", "example_zh": "吴斌斌对老师非常有礼貌。", "tip": "po + lite，i_e 发 /aɪ/"},
+        {"word": "helpful", "ipa": "/ˈhelpfl/", "pos": "adj.", "syllables": ["help", "ful"], "meaning": "有用的；愿意帮忙的", "example_en": "She is helpful at home and at school.", "example_zh": "她在家里和学校都很乐于助人。", "tip": "help（帮助）+ ful（充满…的）"},
+        {"word": "strict", "ipa": "/strɪkt/", "pos": "adj.", "syllables": ["strict"], "meaning": "要求严格的；严厉的", "example_en": "Our maths teacher is strict but kind.", "example_zh": "我们的数学老师严厉但很和蔼。", "tip": "str + ict，固定搭配 be strict with sb."},
+        {"word": "clever", "ipa": "/ˈklevər/", "pos": "adj.", "syllables": ["clev", "er"], "meaning": "聪明的；聪颖的", "example_en": "The clever boy solved the puzzle fast.", "example_zh": "这个聪明的男孩很快解开了谜题。", "tip": "clev + er，别和 clean（干净的）看混"},
+        {"word": "shy", "ipa": "/ʃaɪ/", "pos": "adj.", "syllables": ["shy"], "meaning": "羞怯的；腼腆的", "example_en": "My little sister is a bit shy.", "example_zh": "我的小妹妹有点害羞。", "tip": "y 在词尾发 /aɪ/，如 sky、fly"},
+        {"word": "hard-working", "ipa": "/ˌhɑːdˈwɜːkɪŋ/", "pos": "adj.", "syllables": ["hard", "-", "work", "ing"], "meaning": "工作努力的；辛勤的", "example_en": "She is a hard-working student.", "example_zh": "她是一名勤奋的学生。", "tip": "中间带连字符 - ，合起来作形容词"},
+        {"word": "Monday", "ipa": "/ˈmʌndeɪ/", "pos": "n.", "syllables": ["Mon", "day"], "meaning": "星期一", "example_en": "We have English and maths on Monday.", "example_zh": "我们星期一有英语课和数学课。", "tip": "星期首字母永远大写！前面介词用 on Monday"},
+        {"word": "Tuesday", "ipa": "/ˈtjuːzdeɪ/", "pos": "n.", "syllables": ["Tues", "day"], "meaning": "星期二", "example_en": "I have an art class on Tuesday.", "example_zh": "我星期二有一节美术课。", "tip": "Tues + day，别和 Thursday（星期四）混淆"},
+        {"word": "Wednesday", "ipa": "/ˈwenzdeɪ/", "pos": "n.", "syllables": ["Wed", "nes", "day"], "meaning": "星期三", "example_en": "We play football on Wednesday afternoon.", "example_zh": "我们周三下午踢足球。", "tip": "最易写错词！按 Wed-nes-day 记，d 不发音但必写"},
+        {"word": "Thursday", "ipa": "/ˈθɜːzdeɪ/", "pos": "n.", "syllables": ["Thurs", "day"], "meaning": "星期四", "example_en": "What do you have on Thursday?", "example_zh": "你星期四有什么课？", "tip": "Thurs + day，th 咬舌发 /θ/"},
+        {"word": "Friday", "ipa": "/ˈfraɪdeɪ/", "pos": "n.", "syllables": ["Fri", "day"], "meaning": "星期五", "example_en": "Friday is my favorite school day.", "example_zh": "星期五是我最喜欢的上学日。", "tip": "Fri + day，i 发 /aɪ/"},
+        {"word": "Saturday", "ipa": "/ˈsætədeɪ/", "pos": "n.", "syllables": ["Sat", "ur", "day"], "meaning": "星期六", "example_en": "I often visit my grandparents on Saturday.", "example_zh": "我经常在星期六看望爷爷奶奶。", "tip": "Sat + ur + day，中间是 ur 不是 er"},
+        {"word": "Sunday", "ipa": "/ˈsʌndeɪ/", "pos": "n.", "syllables": ["Sun", "day"], "meaning": "星期日", "example_en": "Let us go to the park on Sunday.", "example_zh": "我们周日去公园吧。", "tip": "Sun（太阳）+ day（天）= 星期日"},
+        {"word": "weekend", "ipa": "/ˌwiːkˈend/", "pos": "n.", "syllables": ["week", "end"], "meaning": "周末", "example_en": "What do you do on the weekend?", "example_zh": "你周末一般做什么？", "tip": "week（周）+ end（末尾）= 周末"},
+        {"word": "homework", "ipa": "/ˈhəʊmwɜːk/", "pos": "n.", "syllables": ["home", "work"], "meaning": "家庭作业", "example_en": "I always do my homework after dinner.", "example_zh": "我总是晚饭后写家庭作业。", "tip": "不可数名词，不能说 homeworks！"},
+        {"word": "wash", "ipa": "/wɒʃ/", "pos": "v.", "syllables": ["wash"], "meaning": "洗", "example_en": "I often wash my clothes on Saturday.", "example_zh": "我经常在周六洗衣服。", "tip": "三单形式加 es：washes"}
+      ]
+    },
+    {
+      "id": "g5_u2",
+      "title": "Unit 2 食物口味与才艺",
+      "topic": "点餐味道与文体活动",
+      "words": [
+        {"word": "sandwich", "ipa": "/ˈsænwɪtʃ/", "pos": "n.", "syllables": ["sand", "wich"], "meaning": "三明治", "example_en": "I would like a chicken sandwich, please.", "example_zh": "请给我一个鸡肉三明治。", "tip": "sand（沙）+ wich，d 弱读但绝不能漏，复数加 es"},
+        {"word": "salad", "ipa": "/ˈsæləd/", "pos": "n.", "syllables": ["sal", "ad"], "meaning": "蔬菜沙拉；混合沙拉", "example_en": "Fresh fruit salad is healthy and tasty.", "example_zh": "新鲜水果沙拉既健康又美味。", "tip": "音译词 sal-ad 就是“沙拉”"},
+        {"word": "hamburger", "ipa": "/ˈhæmbɜːɡər/", "pos": "n.", "syllables": ["ham", "bur", "ger"], "meaning": "汉堡包", "example_en": "Do not eat too many hamburgers.", "example_zh": "不要吃太多汉堡包。", "tip": "ham（火腿）+ bur + ger，三音节拆开很好记"},
+        {"word": "ice cream", "ipa": "/ˈaɪs kriːm/", "pos": "n.", "syllables": ["ice", "cream"], "meaning": "冰激凌", "example_en": "Ice cream is sweet and cold.", "example_zh": "冰激凌又甜又凉。", "tip": "ice（冰）+ cream（奶油），中间有空格"},
+        {"word": "fresh", "ipa": "/freʃ/", "pos": "adj.", "syllables": ["fresh"], "meaning": "新鲜的；刚摘的", "example_en": "The vegetables from the farm are fresh.", "example_zh": "农场来的蔬菜很新鲜。", "tip": "fr + esh，反义词 stale（不新鲜的）"},
+        {"word": "healthy", "ipa": "/ˈhelθi/", "pos": "adj.", "syllables": ["heal", "thy"], "meaning": "健康的", "example_en": "Drinking water is good and healthy.", "example_zh": "喝水既好又健康。", "tip": "health（健康）+ y，ea 发短音 /e/"},
+        {"word": "sweet", "ipa": "/swiːt/", "pos": "adj.", "syllables": ["sweet"], "meaning": "含糖的；甜的", "example_en": "These grapes are very sweet.", "example_zh": "这些葡萄非常甜。", "tip": "双写 ee 发 /iː/，别和 sweater（毛衣）混"},
+        {"word": "hot", "ipa": "/hɒt/", "pos": "adj.", "syllables": ["hot"], "meaning": "辣的；辛辣的；热的", "example_en": "Sichuan food is often very hot.", "example_zh": "川菜通常非常辣。", "tip": "在饮食单元里 hot 常表示“辣的”"},
+        {"word": "thirsty", "ipa": "/ˈθɜːsti/", "pos": "adj.", "syllables": ["thirs", "ty"], "meaning": "渴的；口渴的", "example_en": "I am thirsty, I want some water.", "example_zh": "我渴了，我想喝点水。", "tip": "ir 发 /ɜː/，别和 thirty（三十）写混！多了个 s"},
+        {"word": "favourite", "ipa": "/ˈfeɪvərɪt/", "pos": "adj./n.", "syllables": ["fa", "vou", "rite"], "meaning": "特别喜爱的", "example_en": "What is your favourite food?", "example_zh": "你最喜欢的食物是什么？", "tip": "英式拼作 favourite，美式拼作 favorite，两者都对"},
+        {"word": "dance", "ipa": "/dɑːns/", "pos": "v./n.", "syllables": ["dance"], "meaning": "跳舞", "example_en": "She can sing and dance very well.", "example_zh": "她唱歌跳舞都非常好。", "tip": "加 ing 时去 e：dancing"},
+        {"word": "draw", "ipa": "/drɔː/", "pos": "v.", "syllables": ["draw"], "meaning": "画", "example_en": "I can draw cartoons in art class.", "example_zh": "我能在美术课上画漫画。", "tip": "aw 组合发 /ɔː/，如 saw、law"},
+        {"word": "cartoon", "ipa": "/kɑːˈtuːn/", "pos": "n.", "syllables": ["car", "toon"], "meaning": "漫画；动画片", "example_en": "Children love watching funny cartoons.", "example_zh": "孩子们喜欢看搞笑动画片。", "tip": "car + toon，双写 oo 发 /uː/"},
+        {"word": "cook", "ipa": "/kʊk/", "pos": "v./n.", "syllables": ["cook"], "meaning": "烹调；烹饪；厨师", "example_en": "My dad can cook delicious noodles.", "example_zh": "我爸爸会做美味的面条。", "tip": "注意！cook 本身就是厨师，cooker 是厨具/锅"},
+        {"word": "swim", "ipa": "/swɪm/", "pos": "v.", "syllables": ["swim"], "meaning": "游泳", "example_en": "Can you swim in the pool?", "example_zh": "你会在泳池里游泳吗？", "tip": "加 ing 要双写 m：swimming"},
+        {"word": "speak", "ipa": "/spiːk/", "pos": "v.", "syllables": ["speak"], "meaning": "会说；会讲（某种语言）", "example_en": "The robot can speak English and Chinese.", "example_zh": "这个机器人会说英语和中文。", "tip": "说某种语言必用 speak，如 speak English"}
+      ]
+    },
+    {
+      "id": "g5_u3",
+      "title": "Unit 3 房间布置与自然",
+      "topic": "方位介词与户外自然景观",
+      "words": [
+        {"word": "clock", "ipa": "/klɒk/", "pos": "n.", "syllables": ["clock"], "meaning": "时钟；钟", "example_en": "There is a big clock on the wall.", "example_zh": "墙上有一个大时钟。", "tip": "cl + ock，和 block、sock 同韵"},
+        {"word": "plant", "ipa": "/plɑːnt/", "pos": "n./v.", "syllables": ["plant"], "meaning": "植物；种植", "example_en": "There are two green plants near the window.", "example_zh": "窗户旁边有两盆绿色植物。", "tip": "既可作名词“植物”，也可作动词“种植”"},
+        {"word": "bottle", "ipa": "/ˈbɒtl/", "pos": "n.", "syllables": ["bot", "tle"], "meaning": "瓶子", "example_en": "There is a water bottle on the desk.", "example_zh": "书桌上有一个水瓶。", "tip": "中间双写 tt，结尾是 le"},
+        {"word": "bike", "ipa": "/baɪk/", "pos": "n.", "syllables": ["bike"], "meaning": "自行车；脚踏车", "example_en": "I ride my bike to the park.", "example_zh": "我骑自行车去公园。", "tip": "bicycle 的常用简写，i_e 发 /aɪ/"},
+        {"word": "photo", "ipa": "/ˈfəʊtəʊ/", "pos": "n.", "syllables": ["pho", "to"], "meaning": "照片；相片", "example_en": "Look at this family photo.", "example_zh": "看这张全家福照片。", "tip": "注意复数直接加 s：photos（无生命不加 es）"},
+        {"word": "front", "ipa": "/frʌnt/", "pos": "n.", "syllables": ["front"], "meaning": "正面；前面", "example_en": "The dog is in front of the house.", "example_zh": "小狗在房子前面。", "tip": "高频短语 in front of（在……前面）"},
+        {"word": "between", "ipa": "/bɪˈtwiːn/", "pos": "prep.", "syllables": ["be", "tween"], "meaning": "在……中间", "example_en": "The ball is between the two chairs.", "example_zh": "球在两把椅子中间。", "tip": "指在两者之间，双写 ee 发 /iː/"},
+        {"word": "above", "ipa": "/əˈbʌv/", "pos": "prep.", "syllables": ["a", "bove"], "meaning": "在（或向）……上面", "example_en": "The picture is above the bed.", "example_zh": "这幅画在床的上方。", "tip": "指不接触物体的“在上方”，接触表面才用 on"},
+        {"word": "beside", "ipa": "/bɪˈsaɪd/", "pos": "prep.", "syllables": ["be", "side"], "meaning": "在旁边（附近）", "example_en": "Sit beside me and read together.", "example_zh": "坐在我旁边一起读书吧。", "tip": "be + side（边）= 在旁边"},
+        {"word": "behind", "ipa": "/bɪˈhaɪnd/", "pos": "prep.", "syllables": ["be", "hind"], "meaning": "在（或向）……后面", "example_en": "The cat is hiding behind the door.", "example_zh": "小猫正藏在门后面。", "tip": "be + hind，反义词 in front of"},
+        {"word": "forest", "ipa": "/ˈfɒrɪst/", "pos": "n.", "syllables": ["for", "est"], "meaning": "森林；林区", "example_en": "Is there a forest in the nature park?", "example_zh": "自然公园里有森林吗？", "tip": "for + est，注意只有一个 r"},
+        {"word": "river", "ipa": "/ˈrɪvər/", "pos": "n.", "syllables": ["riv", "er"], "meaning": "河；江", "example_en": "There is a clean river near the village.", "example_zh": "村庄附近有一条清澈的河流。", "tip": "riv + er，i 发短音 /ɪ/"},
+        {"word": "lake", "ipa": "/leɪk/", "pos": "n.", "syllables": ["lake"], "meaning": "湖；湖泊", "example_en": "Some white ducks are on the lake.", "example_zh": "湖上有几只白鸭子。", "tip": "a_e 开音节发 /eɪ/，和 cake 同韵"},
+        {"word": "mountain", "ipa": "/ˈmaʊntən/", "pos": "n.", "syllables": ["moun", "tain"], "meaning": "高山；山岳", "example_en": "Let us climb the high mountain.", "example_zh": "我们去爬这座高山吧。", "tip": "moun + tain，ou 发 /aʊ/"},
+        {"word": "bridge", "ipa": "/brɪdʒ/", "pos": "n.", "syllables": ["bridge"], "meaning": "桥", "example_en": "There is an old stone bridge over the river.", "example_zh": "河上有一座古老的石桥。", "tip": "dge 发 /dʒ/，和 fridge（冰箱）同结尾"},
+        {"word": "village", "ipa": "/ˈvɪlɪdʒ/", "pos": "n.", "syllables": ["vil", "lage"], "meaning": "村庄；村镇", "example_en": "The little village is quiet and green.", "example_zh": "这个小村庄安静又翠绿。", "tip": "中间双写 ll：vil + lage"}
+      ]
+    },
+    {
+      "id": "g5_u4",
+      "title": "Unit 4 日常作息与频率",
+      "topic": "每日安排与频度副词",
+      "words": [
+        {"word": "exercise", "ipa": "/ˈeksəsaɪz/", "pos": "n./v.", "syllables": ["ex", "er", "cise"], "meaning": "活动；运动；锻炼", "example_en": "We do morning exercises at eight.", "example_zh": "我们八点做早操。", "tip": "做早操用复数 do morning exercises；泛指锻炼不可数"},
+        {"word": "usually", "ipa": "/ˈjuːʒuəli/", "pos": "adv.", "syllables": ["u", "su", "al", "ly"], "meaning": "通常地；惯常地", "example_en": "I usually get up at six thirty.", "example_zh": "我通常六点半起床。", "tip": "usual + ly，双写 ll"},
+        {"word": "always", "ipa": "/ˈɔːlweɪz/", "pos": "adv.", "syllables": ["al", "ways"], "meaning": "总是；一直", "example_en": "He always finishes his homework on time.", "example_zh": "他总是按时完成作业。", "tip": "注意只有一个 l：al + ways，永远带 s"},
+        {"word": "often", "ipa": "/ˈɒfn/", "pos": "adv.", "syllables": ["of", "ten"], "meaning": "时常；常常", "example_en": "We often play ping-pong after class.", "example_zh": "我们课后经常打乒乓球。", "tip": "字母 t 常不发音，但拼写不能漏"},
+        {"word": "sometimes", "ipa": "/ˈsʌmtaɪmz/", "pos": "adv.", "syllables": ["some", "times"], "meaning": "有时", "example_en": "Sometimes I go shopping with my mom.", "example_zh": "有时我和妈妈去购物。", "tip": "some + times，末尾一定有 s"},
+        {"word": "clean", "ipa": "/kliːn/", "pos": "v./adj.", "syllables": ["clean"], "meaning": "打扫；干净的", "example_en": "I clean my room every Sunday.", "example_zh": "我每周日打扫自己的房间。", "tip": "ea 发长音 /iː/"},
+        {"word": "busy", "ipa": "/ˈbɪzi/", "pos": "adj.", "syllables": ["bus", "y"], "meaning": "忙的；忙碌的", "example_en": "My mother is very busy on weekdays.", "example_zh": "我妈妈工作日非常忙。", "tip": "注意 u 在这里发 /ɪ/，别读成 /ʌ/"},
+        {"word": "start", "ipa": "/stɑːt/", "pos": "v.", "syllables": ["start"], "meaning": "开始", "example_en": "Our first class starts at eight o'clock.", "example_zh": "我们的第一节课八点开始。", "tip": "st + art，反义词 finish（完成）"},
+        {"word": "finish", "ipa": "/ˈfɪnɪʃ/", "pos": "v.", "syllables": ["fin", "ish"], "meaning": "完成；结束", "example_en": "When do you finish class in the morning?", "example_zh": "你们上午几点下课？", "tip": "fin + ish，和 fish（鱼）别看混"},
+        {"word": "late", "ipa": "/leɪt/", "pos": "adj./adv.", "syllables": ["late"], "meaning": "晚；迟", "example_en": "Do not stay up too late at night.", "example_zh": "晚上不要熬夜太晚。", "tip": "反义词 early（早的）"},
+        {"word": "early", "ipa": "/ˈɜːli/", "pos": "adj./adv.", "syllables": ["ear", "ly"], "meaning": "早；提早", "example_en": "Go to bed early and get up early.", "example_zh": "早睡早起。", "tip": "ear 在这里发 /ɜː/，和 learn（学习）同音"},
+        {"word": "sound", "ipa": "/saʊnd/", "pos": "v./n.", "syllables": ["sound"], "meaning": "听起来好像；声音", "example_en": "That sounds like a lot of fun!", "example_zh": "那听起来真好玩！", "tip": "ou 发 /aʊ/，口语常用 That sounds great!"},
+        {"word": "need", "ipa": "/niːd/", "pos": "v.", "syllables": ["need"], "meaning": "需要", "example_en": "You need a robot to help you.", "example_zh": "你需要一个机器人来帮你。", "tip": "双写 ee 发 /iː/"},
+        {"word": "walk", "ipa": "/wɔːk/", "pos": "v./n.", "syllables": ["walk"], "meaning": "行走；散步", "example_en": "Let us go for a walk after dinner.", "example_zh": "晚饭后我们去散步吧。", "tip": "字母 l 不发音！al 发 /ɔː/，和 talk 一样"},
+        {"word": "shop", "ipa": "/ʃɒp/", "pos": "v./n.", "syllables": ["shop"], "meaning": "购物；商店", "example_en": "My mom goes shopping on Sunday.", "example_zh": "我妈妈周日去购物。", "tip": "加 ing 要双写 p：go shopping"},
+        {"word": "win", "ipa": "/wɪn/", "pos": "v.", "syllables": ["win"], "meaning": "获胜；赢", "example_en": "I hope our class can win the game.", "example_zh": "我希望我们班能赢得比赛。", "tip": "加 ing 双写 n：winning，名词 winner（赢家）"}
+      ]
+    },
+    {
+      "id": "g5_u5",
+      "title": "Unit 5 四季与月份",
+      "topic": "春夏秋冬与全年月份",
+      "words": [
+        {"word": "spring", "ipa": "/sprɪŋ/", "pos": "n.", "syllables": ["spring"], "meaning": "春天", "example_en": "There are beautiful flowers in spring.", "example_zh": "春天有美丽的花朵。", "tip": "季节前用介词 in：in spring"},
+        {"word": "summer", "ipa": "/ˈsʌmər/", "pos": "n.", "syllables": ["sum", "mer"], "meaning": "夏天", "example_en": "I like summer vacation very much.", "example_zh": "我非常喜欢暑假。", "tip": "中间双写 mm：sum + mer"},
+        {"word": "autumn", "ipa": "/ˈɔːtəm/", "pos": "n.", "syllables": ["au", "tumn"], "meaning": "秋天", "example_en": "The leaves fall and fall in autumn.", "example_zh": "秋天的树叶飘落下来。", "tip": "结尾字母 n 不发音！美式也常说 fall"},
+        {"word": "winter", "ipa": "/ˈwɪntər/", "pos": "n.", "syllables": ["win", "ter"], "meaning": "冬天", "example_en": "We can make a snowman in winter.", "example_zh": "冬天我们可以堆雪人。", "tip": "win + ter，和 window 前半部分相同"},
+        {"word": "season", "ipa": "/ˈsiːzn/", "pos": "n.", "syllables": ["sea", "son"], "meaning": "季节", "example_en": "Which season do you like best?", "example_zh": "你最喜欢哪个季节？", "tip": "sea（大海）+ son（儿子）巧记拼写"},
+        {"word": "picnic", "ipa": "/ˈpɪknɪk/", "pos": "n.", "syllables": ["pic", "nic"], "meaning": "野餐", "example_en": "Let us go on a picnic this Sunday.", "example_zh": "这个周日我们去野餐吧。", "tip": "pic + nic，两个 c 都发 /k/"},
+        {"word": "snowman", "ipa": "/ˈsnəʊmæn/", "pos": "n.", "syllables": ["snow", "man"], "meaning": "雪人", "example_en": "Look at the cute snowman we made.", "example_zh": "看我们堆的可爱雪人。", "tip": "snow + man，复数是 snowmen"},
+        {"word": "January", "ipa": "/ˈdʒænjuəri/", "pos": "n.", "syllables": ["Jan", "u", "ar", "y"], "meaning": "一月", "example_en": "New Year's Day is in January.", "example_zh": "元旦在一月。", "tip": "缩写 Jan.，月份首字母永远大写！"},
+        {"word": "February", "ipa": "/ˈfebruəri/", "pos": "n.", "syllables": ["Feb", "ru", "ar", "y"], "meaning": "二月", "example_en": "Winter vacation is usually in February.", "example_zh": "寒假通常在二月。", "tip": "最易漏写第一个 r：Feb-ru-ar-y，缩写 Feb."},
+        {"word": "March", "ipa": "/mɑːtʃ/", "pos": "n.", "syllables": ["March"], "meaning": "三月", "example_en": "Tree Planting Day is in March.", "example_zh": "植树节在三月。", "tip": "缩写 Mar.，ar 发 /ɑː/"},
+        {"word": "April", "ipa": "/ˈeɪprəl/", "pos": "n.", "syllables": ["A", "pril"], "meaning": "四月", "example_en": "We have a school trip in April.", "example_zh": "我们四月有一次学校郊游。", "tip": "缩写 Apr.，A 发 /eɪ/"},
+        {"word": "June", "ipa": "/dʒuːn/", "pos": "n.", "syllables": ["June"], "meaning": "六月", "example_en": "Children's Day is in June.", "example_zh": "儿童节在六月。", "tip": "缩写 Jun.，u_e 发 /uː/"},
+        {"word": "August", "ipa": "/ˈɔːɡəst/", "pos": "n.", "syllables": ["Au", "gust"], "meaning": "八月", "example_en": "It is very hot in August.", "example_zh": "八月份天气非常热。", "tip": "缩写 Aug.，au 发 /ɔː/"},
+        {"word": "September", "ipa": "/sepˈtembər/", "pos": "n.", "syllables": ["Sep", "tem", "ber"], "meaning": "九月", "example_en": "Teachers' Day is in September.", "example_zh": "教师节在九月。", "tip": "缩写 Sept.，9–12 月都以 ber 结尾"},
+        {"word": "October", "ipa": "/ɒkˈtəʊbər/", "pos": "n.", "syllables": ["Oc", "to", "ber"], "meaning": "十月", "example_en": "China's National Day is in October.", "example_zh": "中国国庆节在十月。", "tip": "缩写 Oct.，三音节 Oc-to-ber"},
+        {"word": "December", "ipa": "/dɪˈsembər/", "pos": "n.", "syllables": ["De", "cem", "ber"], "meaning": "十二月", "example_en": "We have a winter party in December.", "example_zh": "十二月我们有冬日联欢会。", "tip": "缩写 Dec.，一年最后一个月"}
+      ]
+    },
+    {
+      "id": "g5_u6",
+      "title": "Unit 6 序数词与规则",
+      "topic": "日期表达与公共礼仪",
+      "words": [
+        {"word": "first", "ipa": "/fɜːst/", "pos": "num.", "syllables": ["first"], "meaning": "第一（的）", "example_en": "My birthday is on October first.", "example_zh": "我的生日在十月一日。", "tip": "缩写 1st，序数词前常加 the"},
+        {"word": "second", "ipa": "/ˈsekənd/", "pos": "num.", "syllables": ["sec", "ond"], "meaning": "第二（的）", "example_en": "Our classroom is on the second floor.", "example_zh": "我们的教室在二楼。", "tip": "缩写 2nd，也可表示“秒”"},
+        {"word": "third", "ipa": "/θɜːd/", "pos": "num.", "syllables": ["third"], "meaning": "第三（的）", "example_en": "He won the third prize in the race.", "example_zh": "他在赛跑中获得了三等奖。", "tip": "缩写 3rd，ir 发 /ɜː/"},
+        {"word": "fourth", "ipa": "/fɔːθ/", "pos": "num.", "syllables": ["fourth"], "meaning": "第四（的）", "example_en": "The reading festival is on May fourth.", "example_zh": "阅读节在五月四日。", "tip": "four 直接加 th，缩写 4th"},
+        {"word": "fifth", "ipa": "/fɪfθ/", "pos": "num.", "syllables": ["fifth"], "meaning": "第五（的）", "example_en": "We are in the fifth grade now.", "example_zh": "我们现在上五年级了。", "tip": "five 把 ve 变 f 再加 th：fifth，缩写 5th"},
+        {"word": "twelfth", "ipa": "/twelfθ/", "pos": "num.", "syllables": ["twelfth"], "meaning": "第十二（的）", "example_en": "Tree Planting Day is on March twelfth.", "example_zh": "植树节在三月十二日。", "tip": "twelve 把 ve 变 f 再加 th，最易漏写字母 f！"},
+        {"word": "twentieth", "ipa": "/ˈtwentiəθ/", "pos": "num.", "syllables": ["twen", "ti", "eth"], "meaning": "第二十（的）", "example_en": "Today is April twentieth.", "example_zh": "今天是四月二十日。", "tip": "twenty 变 y 为 ie 再加 th：twentieth"},
+        {"word": "mine", "ipa": "/maɪn/", "pos": "pron.", "syllables": ["mine"], "meaning": "我的（名词性物主代词）", "example_en": "The yellow picture is mine.", "example_zh": "那幅黄色的画是我的。", "tip": "相当于 my + 名词，后面不再接名词"},
+        {"word": "yours", "ipa": "/jɔːz/", "pos": "pron.", "syllables": ["yours"], "meaning": "你（们）的", "example_en": "Is this blue water bottle yours?", "example_zh": "这个蓝色水瓶是你的吗？", "tip": "相当于 your + 名词"},
+        {"word": "ours", "ipa": "/aʊəz/", "pos": "pron.", "syllables": ["ours"], "meaning": "我们的", "example_en": "These storybooks are all ours.", "example_zh": "这些故事书全都是我们的。", "tip": "相当于 our + 名词"},
+        {"word": "theirs", "ipa": "/ðeəz/", "pos": "pron.", "syllables": ["theirs"], "meaning": "他们的；她们的", "example_en": "The red kites are theirs.", "example_zh": "那些红风筝是他们的。", "tip": "相当于 their + 名词"},
+        {"word": "climbing", "ipa": "/ˈklaɪmɪŋ/", "pos": "v.", "syllables": ["climb", "ing"], "meaning": "（正在）攀登；攀爬", "example_en": "The monkeys are climbing the tree.", "example_zh": "猴子们正在爬树。", "tip": "climb 里的字母 b 不发音！但拼写必带 b"},
+        {"word": "eating", "ipa": "/ˈiːtɪŋ/", "pos": "v.", "syllables": ["eat", "ing"], "meaning": "（正在）吃", "example_en": "The pandas are eating fresh bamboo.", "example_zh": "熊猫们正在吃新鲜竹子。", "tip": "直接加 ing 表示现在进行时"},
+        {"word": "sleeping", "ipa": "/ˈsliːpɪŋ/", "pos": "v.", "syllables": ["sleep", "ing"], "meaning": "（正在）睡觉", "example_en": "Be quiet, the baby is sleeping.", "example_zh": "安静，小宝宝正在睡觉。", "tip": "sleep 直接加 ing"},
+        {"word": "keep", "ipa": "/kiːp/", "pos": "v.", "syllables": ["keep"], "meaning": "保持某种状态", "example_en": "Keep your desk clean every day.", "example_zh": "每天保持你的课桌整洁。", "tip": "常考标语：Keep to the right（靠右行）"},
+        {"word": "turn", "ipa": "/tɜːn/", "pos": "n./v.", "syllables": ["turn"], "meaning": "顺序；轮流；转弯", "example_en": "Please take turns to get on the bus.", "example_zh": "请按顺序轮流上公交车。", "tip": "短语 take turns 表示“按顺序来”"}
+      ]
+    }
+  ]
+}

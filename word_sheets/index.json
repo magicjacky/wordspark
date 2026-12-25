@@ -1,0 +1,127 @@
+{
+  "tile_size": 320,
+  "cols": 4,
+  "rows": 2,
+  "sheets": {
+    "sheet_01.webp": [
+      "polite",
+      "helpful",
+      "strict",
+      "clever",
+      "shy",
+      "hard-working",
+      "homework",
+      "wash"
+    ],
+    "sheet_02.webp": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "weekend"
+    ],
+    "sheet_03.webp": [
+      "sandwich",
+      "salad",
+      "hamburger",
+      "ice cream",
+      "fresh",
+      "healthy",
+      "sweet",
+      "hot"
+    ],
+    "sheet_04.webp": [
+      "thirsty",
+      "favourite",
+      "dance",
+      "draw",
+      "cartoon",
+      "cook",
+      "swim",
+      "speak"
+    ],
+    "sheet_05.webp": [
+      "clock",
+      "plant",
+      "bottle",
+      "bike",
+      "photo",
+      "front",
+      "between",
+      "above"
+    ],
+    "sheet_06.webp": [
+      "beside",
+      "behind",
+      "forest",
+      "river",
+      "lake",
+      "mountain",
+      "bridge",
+      "village"
+    ],
+    "sheet_07.webp": [
+      "exercise",
+      "usually",
+      "always",
+      "often",
+      "sometimes",
+      "clean",
+      "busy",
+      "start"
+    ],
+    "sheet_08.webp": [
+      "finish",
+      "late",
+      "early",
+      "sound",
+      "need",
+      "walk",
+      "shop",
+      "win"
+    ],
+    "sheet_09.webp": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "season",
+      "picnic",
+      "snowman",
+      "January"
+    ],
+    "sheet_10.webp": [
+      "February",
+      "March",
+      "April",
+      "June",
+      "August",
+      "September",
+      "October",
+      "December"
+    ],
+    "sheet_11.webp": [
+      "first",
+      "second",
+      "third",
+      "fourth",
+      "fifth",
+      "twelfth",
+      "twentieth",
+      "mine"
+    ],
+    "sheet_12.webp": [
+      "yours",
+      "ours",
+      "theirs",
+      "climbing",
+      "eating",
+      "sleeping",
+      "keep",
+      "turn"
+    ]
+  }
+}

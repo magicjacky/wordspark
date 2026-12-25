@@ -1,0 +1,5094 @@
+{
+  "schema_version": "wordspark.v1",
+  "workbench_title": "小学 3–6 年级英语单词工作台 · 人教版 PEP",
+  "subtitle": "真人美/英双音离线朗读 · 自然拼读分音节 · 自动报听写 · 错词本 · 打印A4默写卷",
+  "books": [
+    {
+      "id": "pep_grade3",
+      "title": "人教版 PEP 三年级英语（上+下册）",
+      "grade": "三年级",
+      "edition": "人教版 PEP",
+      "subtitle": "三年级全册 6 大主题单元 · 96 个必背核心词",
+      "units": [
+        {
+          "id": "g3_u1",
+          "title": "Unit 1 文具与校园",
+          "topic": "开学必备学习用品",
+          "words": [
+            {
+              "word": "ruler",
+              "ipa": "/ˈruːlər/",
+              "pos": "n.",
+              "syllables": [
+                "ru",
+                "ler"
+              ],
+              "meaning": "尺子",
+              "example_en": "I have a new ruler.",
+              "example_zh": "我有一把新尺子。",
+              "tip": "u 发长音 /uː/，注意结尾是 er 不是 ar"
+            },
+            {
+              "word": "pencil",
+              "ipa": "/ˈpensl/",
+              "pos": "n.",
+              "syllables": [
+                "pen",
+                "cil"
+              ],
+              "meaning": "铅笔",
+              "example_en": "Show me your pencil.",
+              "example_zh": "给我看看你的铅笔。",
+              "tip": "pen（钢笔）+ cil，结尾是 il 不是 le"
+            },
+            {
+              "word": "eraser",
+              "ipa": "/ɪˈreɪsər/",
+              "pos": "n.",
+              "syllables": [
+                "e",
+                "ra",
+                "ser"
+              ],
+              "meaning": "橡皮",
+              "example_en": "May I borrow your eraser?",
+              "example_zh": "我可以借用你的橡皮吗？",
+              "tip": "前面用冠词 an eraser，不要用 a"
+            },
+            {
+              "word": "crayon",
+              "ipa": "/ˈkreɪən/",
+              "pos": "n.",
+              "syllables": [
+                "cray",
+                "on"
+              ],
+              "meaning": "蜡笔",
+              "example_en": "Color the sun with a yellow crayon.",
+              "example_zh": "用黄色蜡笔给太阳涂色。",
+              "tip": "cray + on，ay 发字母 A 本身音 /eɪ/"
+            },
+            {
+              "word": "pencil box",
+              "ipa": "/ˈpensl bɒks/",
+              "pos": "n.",
+              "syllables": [
+                "pen",
+                "cil",
+                "box"
+              ],
+              "meaning": "铅笔盒",
+              "example_en": "Open your pencil box.",
+              "example_zh": "打开你的铅笔盒。",
+              "tip": "两个词中间有空格，复数是 pencil boxes"
+            },
+            {
+              "word": "book",
+              "ipa": "/bʊk/",
+              "pos": "n.",
+              "syllables": [
+                "book"
+              ],
+              "meaning": "书",
+              "example_en": "Carry your English book.",
+              "example_zh": "拿着你的英语书。",
+              "tip": "oo 在 k 前常发短音 /ʊ/，如 look、cook"
+            },
+            {
+              "word": "bag",
+              "ipa": "/bæɡ/",
+              "pos": "n.",
+              "syllables": [
+                "bag"
+              ],
+              "meaning": "包；书包",
+              "example_en": "My bag is blue and heavy.",
+              "example_zh": "我的书包是蓝色的，很重。",
+              "tip": "a 发大口 /æ/，别和 big（大的）写混"
+            },
+            {
+              "word": "pen",
+              "ipa": "/pen/",
+              "pos": "n.",
+              "syllables": [
+                "pen"
+              ],
+              "meaning": "钢笔",
+              "example_en": "I write my name with a pen.",
+              "example_zh": "我用钢笔写我的名字。",
+              "tip": "e 发短音 /e/，和 ten（十）同韵"
+            },
+            {
+              "word": "school",
+              "ipa": "/skuːl/",
+              "pos": "n.",
+              "syllables": [
+                "school"
+              ],
+              "meaning": "学校",
+              "example_en": "Let us go to school together.",
+              "example_zh": "我们一起去上学吧。",
+              "tip": "ch 在这里发 /k/ 音，别漏掉字母 h"
+            },
+            {
+              "word": "teacher",
+              "ipa": "/ˈtiːtʃər/",
+              "pos": "n.",
+              "syllables": [
+                "teach",
+                "er"
+              ],
+              "meaning": "老师",
+              "example_en": "Miss White is our English teacher.",
+              "example_zh": "怀特老师是我们的英语老师。",
+              "tip": "teach（教）+ er（人）= 老师"
+            },
+            {
+              "word": "student",
+              "ipa": "/ˈstjuːdnt/",
+              "pos": "n.",
+              "syllables": [
+                "stu",
+                "dent"
+              ],
+              "meaning": "学生",
+              "example_en": "She is a new student in our class.",
+              "example_zh": "她是我们班的新学生。",
+              "tip": "stu + dent，注意中间是 u 不是 o"
+            },
+            {
+              "word": "pupil",
+              "ipa": "/ˈpjuːpl/",
+              "pos": "n.",
+              "syllables": [
+                "pu",
+                "pil"
+              ],
+              "meaning": "小学生",
+              "example_en": "Tom is a pupil in Grade Three.",
+              "example_zh": "汤姆是三年级的小学生。",
+              "tip": "pu + pil，特指小学生"
+            },
+            {
+              "word": "desk",
+              "ipa": "/desk/",
+              "pos": "n.",
+              "syllables": [
+                "desk"
+              ],
+              "meaning": "书桌；课桌",
+              "example_en": "Put your book on the desk.",
+              "example_zh": "把你的书放在课桌上。",
+              "tip": "d-e-s-k，注意区分书桌 desk 和餐桌 table"
+            },
+            {
+              "word": "chair",
+              "ipa": "/tʃeər/",
+              "pos": "n.",
+              "syllables": [
+                "chair"
+              ],
+              "meaning": "椅子",
+              "example_en": "The cat is under the chair.",
+              "example_zh": "小猫在椅子下面。",
+              "tip": "ch + air（空气），记成坐在空气上的椅子"
+            },
+            {
+              "word": "map",
+              "ipa": "/mæp/",
+              "pos": "n.",
+              "syllables": [
+                "map"
+              ],
+              "meaning": "地图",
+              "example_en": "Look at the map of China.",
+              "example_zh": "看这张中国地图。",
+              "tip": "m-a-p，和 cap（帽子）只差首字母"
+            },
+            {
+              "word": "cap",
+              "ipa": "/kæp/",
+              "pos": "n.",
+              "syllables": [
+                "cap"
+              ],
+              "meaning": "鸭舌帽；帽子",
+              "example_en": "Where is my red cap?",
+              "example_zh": "我的红帽子在哪里？",
+              "tip": "cap 多指有帽檐的鸭舌帽，cup 才是杯子"
+            }
+          ]
+        },
+        {
+          "id": "g3_u2",
+          "title": "Unit 2 颜色与身体",
+          "topic": "基础颜色与身体部位",
+          "words": [
+            {
+              "word": "red",
+              "ipa": "/red/",
+              "pos": "adj./n.",
+              "syllables": [
+                "red"
+              ],
+              "meaning": "红色（的）",
+              "example_en": "I see a red apple.",
+              "example_zh": "我看见一个红苹果。",
+              "tip": "e 发 /e/，和 bed（床）同韵"
+            },
+            {
+              "word": "green",
+              "ipa": "/ɡriːn/",
+              "pos": "adj./n.",
+              "syllables": [
+                "green"
+              ],
+              "meaning": "绿色（的）",
+              "example_en": "The grass is green in spring.",
+              "example_zh": "春天的草是绿色的。",
+              "tip": "双写 ee 发长音 /iː/"
+            },
+            {
+              "word": "yellow",
+              "ipa": "/ˈjeləʊ/",
+              "pos": "adj./n.",
+              "syllables": [
+                "yel",
+                "low"
+              ],
+              "meaning": "黄色（的）",
+              "example_en": "My banana is yellow.",
+              "example_zh": "我的香蕉是黄色的。",
+              "tip": "中间双写 ll，结尾 ow 发 /əʊ/"
+            },
+            {
+              "word": "blue",
+              "ipa": "/bluː/",
+              "pos": "adj./n.",
+              "syllables": [
+                "blue"
+              ],
+              "meaning": "蓝色（的）",
+              "example_en": "The sky is blue today.",
+              "example_zh": "今天的天空是蓝色的。",
+              "tip": "ue 组合发 /uː/，别漏写结尾不发音的 e"
+            },
+            {
+              "word": "black",
+              "ipa": "/blæk/",
+              "pos": "adj./n.",
+              "syllables": [
+                "black"
+              ],
+              "meaning": "黑色（的）",
+              "example_en": "He has a cute black dog.",
+              "example_zh": "他有一只可爱的黑狗。",
+              "tip": "结尾 ck 一起发 /k/ 音"
+            },
+            {
+              "word": "white",
+              "ipa": "/waɪt/",
+              "pos": "adj./n.",
+              "syllables": [
+                "white"
+              ],
+              "meaning": "白色（的）",
+              "example_en": "Snow is white and cold.",
+              "example_zh": "雪是白色的、冰凉的。",
+              "tip": "wh 里的 h 不发音，但拼写不能省"
+            },
+            {
+              "word": "brown",
+              "ipa": "/braʊn/",
+              "pos": "adj./n.",
+              "syllables": [
+                "brown"
+              ],
+              "meaning": "棕色（的）；褐色（的）",
+              "example_en": "The bear is big and brown.",
+              "example_zh": "这只熊又大又是棕色的。",
+              "tip": "ow 在这里发 /aʊ/，和 down（向下）同韵"
+            },
+            {
+              "word": "orange",
+              "ipa": "/ˈɒrɪndʒ/",
+              "pos": "adj./n.",
+              "syllables": [
+                "or",
+                "ange"
+              ],
+              "meaning": "橙色（的）；橙子",
+              "example_en": "I like orange juice.",
+              "example_zh": "我喜欢橙汁。",
+              "tip": "既表示橙色又表示橙子，前面用 an orange"
+            },
+            {
+              "word": "face",
+              "ipa": "/feɪs/",
+              "pos": "n.",
+              "syllables": [
+                "face"
+              ],
+              "meaning": "脸",
+              "example_en": "Wash your face every morning.",
+              "example_zh": "每天早上洗洗脸。",
+              "tip": "a_e 开音节，a 发字母本音 /eɪ/"
+            },
+            {
+              "word": "ear",
+              "ipa": "/ɪər/",
+              "pos": "n.",
+              "syllables": [
+                "ear"
+              ],
+              "meaning": "耳朵",
+              "example_en": "Touch your left ear.",
+              "example_zh": "摸摸你的左耳朵。",
+              "tip": "hear（听见）去掉 h 就是 ear（耳朵）"
+            },
+            {
+              "word": "eye",
+              "ipa": "/aɪ/",
+              "pos": "n.",
+              "syllables": [
+                "eye"
+              ],
+              "meaning": "眼睛",
+              "example_en": "Close your eyes and rest.",
+              "example_zh": "闭上眼睛休息一下。",
+              "tip": "左右两个 e 像两只眼睛，中间 y 像鼻子"
+            },
+            {
+              "word": "nose",
+              "ipa": "/nəʊz/",
+              "pos": "n.",
+              "syllables": [
+                "nose"
+              ],
+              "meaning": "鼻子",
+              "example_en": "The clown has a big red nose.",
+              "example_zh": "小丑有一个大红鼻子。",
+              "tip": "o_e 结构，o 发 /əʊ/，s 发 /z/"
+            },
+            {
+              "word": "mouth",
+              "ipa": "/maʊθ/",
+              "pos": "n.",
+              "syllables": [
+                "mouth"
+              ],
+              "meaning": "嘴",
+              "example_en": "Open your mouth and say ah.",
+              "example_zh": "张开嘴说啊。",
+              "tip": "别和 mouse（老鼠）搞混，th 要轻轻咬舌"
+            },
+            {
+              "word": "hand",
+              "ipa": "/hænd/",
+              "pos": "n.",
+              "syllables": [
+                "hand"
+              ],
+              "meaning": "手",
+              "example_en": "Clap your hands together.",
+              "example_zh": "一起拍拍手。",
+              "tip": "h + and（和），和 head（头）分清拼写"
+            },
+            {
+              "word": "head",
+              "ipa": "/hed/",
+              "pos": "n.",
+              "syllables": [
+                "head"
+              ],
+              "meaning": "头",
+              "example_en": "Shake your head if you say no.",
+              "example_zh": "如果你说不就摇摇头。",
+              "tip": "ea 在这里发短音 /e/，和 bread（面包）一样"
+            },
+            {
+              "word": "body",
+              "ipa": "/ˈbɒdi/",
+              "pos": "n.",
+              "syllables": [
+                "bod",
+                "y"
+              ],
+              "meaning": "身体",
+              "example_en": "Exercise keeps my body strong.",
+              "example_zh": "运动让我的身体强壮。",
+              "tip": "bod + y，结尾 y 发短音 /i/"
+            }
+          ]
+        },
+        {
+          "id": "g3_u3",
+          "title": "Unit 3 动物与特征",
+          "topic": "常见动物与高矮胖瘦",
+          "words": [
+            {
+              "word": "duck",
+              "ipa": "/dʌk/",
+              "pos": "n.",
+              "syllables": [
+                "duck"
+              ],
+              "meaning": "鸭子",
+              "example_en": "The yellow duck can swim.",
+              "example_zh": "小黄鸭会游泳。",
+              "tip": "u 发 /ʌ/，结尾 ck 发 /k/"
+            },
+            {
+              "word": "pig",
+              "ipa": "/pɪɡ/",
+              "pos": "n.",
+              "syllables": [
+                "pig"
+              ],
+              "meaning": "猪",
+              "example_en": "Look at that pink pig.",
+              "example_zh": "看那只粉红色的小猪。",
+              "tip": "p-i-g，和 big（大的）只差首字母"
+            },
+            {
+              "word": "cat",
+              "ipa": "/kæt/",
+              "pos": "n.",
+              "syllables": [
+                "cat"
+              ],
+              "meaning": "猫",
+              "example_en": "My cat likes to eat fish.",
+              "example_zh": "我的猫喜欢吃鱼。",
+              "tip": "c-a-t，自然拼读最经典的 CVC 词"
+            },
+            {
+              "word": "bear",
+              "ipa": "/beər/",
+              "pos": "n.",
+              "syllables": [
+                "bear"
+              ],
+              "meaning": "熊",
+              "example_en": "I have a brown teddy bear.",
+              "example_zh": "我有一只棕色泰迪熊。",
+              "tip": "b + ear（耳朵），注意 ea 发 /eə/"
+            },
+            {
+              "word": "dog",
+              "ipa": "/dɒɡ/",
+              "pos": "n.",
+              "syllables": [
+                "dog"
+              ],
+              "meaning": "狗",
+              "example_en": "The little dog runs very fast.",
+              "example_zh": "小狗跑得非常快。",
+              "tip": "d-o-g，o 发短音 /ɒ/"
+            },
+            {
+              "word": "elephant",
+              "ipa": "/ˈelɪfənt/",
+              "pos": "n.",
+              "syllables": [
+                "el",
+                "e",
+                "phant"
+              ],
+              "meaning": "大象",
+              "example_en": "The elephant has a long nose.",
+              "example_zh": "大象有一个长鼻子。",
+              "tip": "ph 发 /f/ 音，前面用冠词 an elephant"
+            },
+            {
+              "word": "monkey",
+              "ipa": "/ˈmʌŋki/",
+              "pos": "n.",
+              "syllables": [
+                "mon",
+                "key"
+              ],
+              "meaning": "猴子",
+              "example_en": "The monkey likes bananas.",
+              "example_zh": "猴子喜欢吃香蕉。",
+              "tip": "mon + key（钥匙），复数直接加 s：monkeys"
+            },
+            {
+              "word": "bird",
+              "ipa": "/bɜːd/",
+              "pos": "n.",
+              "syllables": [
+                "bird"
+              ],
+              "meaning": "鸟",
+              "example_en": "A little bird is singing in the tree.",
+              "example_zh": "一只小鸟正在树上唱歌。",
+              "tip": "ir 组合发长音 /ɜː/，如 girl、shirt"
+            },
+            {
+              "word": "tiger",
+              "ipa": "/ˈtaɪɡər/",
+              "pos": "n.",
+              "syllables": [
+                "ti",
+                "ger"
+              ],
+              "meaning": "老虎",
+              "example_en": "The tiger is strong and fast.",
+              "example_zh": "老虎又强壮又敏捷。",
+              "tip": "ti + ger，i 发字母本音 /aɪ/"
+            },
+            {
+              "word": "panda",
+              "ipa": "/ˈpændə/",
+              "pos": "n.",
+              "syllables": [
+                "pan",
+                "da"
+              ],
+              "meaning": "熊猫",
+              "example_en": "The panda is black and white.",
+              "example_zh": "大熊猫是黑白相间的。",
+              "tip": "pan + da，中国国宝词，非常好拼"
+            },
+            {
+              "word": "giraffe",
+              "ipa": "/dʒəˈrɑːf/",
+              "pos": "n.",
+              "syllables": [
+                "gi",
+                "raffe"
+              ],
+              "meaning": "长颈鹿",
+              "example_en": "Look at the giraffe, it is so tall.",
+              "example_zh": "看那只长颈鹿，它真高。",
+              "tip": "双写 ff 再加 e：gi-raffe，考试最爱考拼写"
+            },
+            {
+              "word": "thin",
+              "ipa": "/θɪn/",
+              "pos": "adj.",
+              "syllables": [
+                "thin"
+              ],
+              "meaning": "瘦的",
+              "example_en": "The monkey is small and thin.",
+              "example_zh": "这只猴子又小又瘦。",
+              "tip": "th 咬舌发清音 /θ/，反义词是 fat"
+            },
+            {
+              "word": "fat",
+              "ipa": "/fæt/",
+              "pos": "adj.",
+              "syllables": [
+                "fat"
+              ],
+              "meaning": "胖的；肥的",
+              "example_en": "That panda looks cute and fat.",
+              "example_zh": "那只熊猫看起来胖嘟嘟的真可爱。",
+              "tip": "f-a-t，反义词 thin（瘦的）"
+            },
+            {
+              "word": "tall",
+              "ipa": "/tɔːl/",
+              "pos": "adj.",
+              "syllables": [
+                "tall"
+              ],
+              "meaning": "高的",
+              "example_en": "My father is very tall.",
+              "example_zh": "我的爸爸非常高。",
+              "tip": "all 组合发 /ɔːl/，如 ball、small"
+            },
+            {
+              "word": "short",
+              "ipa": "/ʃɔːt/",
+              "pos": "adj.",
+              "syllables": [
+                "short"
+              ],
+              "meaning": "矮的；短的",
+              "example_en": "The rabbit has a short tail.",
+              "example_zh": "兔子有一条短尾巴。",
+              "tip": "既是 tall 的反义词，也是 long 的反义词"
+            },
+            {
+              "word": "long",
+              "ipa": "/lɒŋ/",
+              "pos": "adj.",
+              "syllables": [
+                "long"
+              ],
+              "meaning": "长的",
+              "example_en": "She has long black hair.",
+              "example_zh": "她留着长长的黑发。",
+              "tip": "结尾 ng 发鼻音 /ŋ/"
+            }
+          ]
+        },
+        {
+          "id": "g3_u4",
+          "title": "Unit 4 食物与水果",
+          "topic": "日常饮食与水果",
+          "words": [
+            {
+              "word": "bread",
+              "ipa": "/bred/",
+              "pos": "n.",
+              "syllables": [
+                "bread"
+              ],
+              "meaning": "面包",
+              "example_en": "I eat some bread for breakfast.",
+              "example_zh": "我早饭吃一些面包。",
+              "tip": "不可数名词不能加 s；ea 发短音 /e/"
+            },
+            {
+              "word": "juice",
+              "ipa": "/dʒuːs/",
+              "pos": "n.",
+              "syllables": [
+                "juice"
+              ],
+              "meaning": "果汁",
+              "example_en": "I would like some apple juice.",
+              "example_zh": "我想喝点苹果汁。",
+              "tip": "ui 发 /uː/，别把 u 和 i 写反了"
+            },
+            {
+              "word": "egg",
+              "ipa": "/eɡ/",
+              "pos": "n.",
+              "syllables": [
+                "egg"
+              ],
+              "meaning": "蛋；鸡蛋",
+              "example_en": "Have an egg every day.",
+              "example_zh": "每天吃一个鸡蛋。",
+              "tip": "双写 gg，单数用 an egg"
+            },
+            {
+              "word": "milk",
+              "ipa": "/mɪlk/",
+              "pos": "n.",
+              "syllables": [
+                "milk"
+              ],
+              "meaning": "牛奶",
+              "example_en": "Drink some warm milk before bed.",
+              "example_zh": "睡前喝点热牛奶。",
+              "tip": "不可数名词，用 some milk"
+            },
+            {
+              "word": "water",
+              "ipa": "/ˈwɔːtər/",
+              "pos": "n.",
+              "syllables": [
+                "wa",
+                "ter"
+              ],
+              "meaning": "水",
+              "example_en": "Can I have some water, please?",
+              "example_zh": "请问能给我一点水吗？",
+              "tip": "a 在 w 后发 /ɔː/，不可数名词"
+            },
+            {
+              "word": "cake",
+              "ipa": "/keɪk/",
+              "pos": "n.",
+              "syllables": [
+                "cake"
+              ],
+              "meaning": "蛋糕",
+              "example_en": "Let us cut the birthday cake.",
+              "example_zh": "我们来切生日蛋糕吧。",
+              "tip": "a_e 开音节，和 make、lake 同韵"
+            },
+            {
+              "word": "fish",
+              "ipa": "/fɪʃ/",
+              "pos": "n.",
+              "syllables": [
+                "fish"
+              ],
+              "meaning": "鱼；鱼肉",
+              "example_en": "We have fish for dinner tonight.",
+              "example_zh": "今晚我们吃鱼。",
+              "tip": "结尾 sh 发 /ʃ/，表示鱼肉时不可数"
+            },
+            {
+              "word": "rice",
+              "ipa": "/raɪs/",
+              "pos": "n.",
+              "syllables": [
+                "rice"
+              ],
+              "meaning": "米饭",
+              "example_en": "I like eating rice and vegetables.",
+              "example_zh": "我喜欢吃米饭和蔬菜。",
+              "tip": "i_e 结构发 /aɪ/，不可数名词"
+            },
+            {
+              "word": "apple",
+              "ipa": "/ˈæpl/",
+              "pos": "n.",
+              "syllables": [
+                "ap",
+                "ple"
+              ],
+              "meaning": "苹果",
+              "example_en": "An apple a day keeps the doctor away.",
+              "example_zh": "一天一苹果，医生远离我。",
+              "tip": "中间双写 pp，前面用 an apple"
+            },
+            {
+              "word": "pear",
+              "ipa": "/peər/",
+              "pos": "n.",
+              "syllables": [
+                "pear"
+              ],
+              "meaning": "梨",
+              "example_en": "This pear is sweet and juicy.",
+              "example_zh": "这个梨又甜又多汁。",
+              "tip": "和 bear（熊）只差首字母，ea 发 /eə/"
+            },
+            {
+              "word": "banana",
+              "ipa": "/bəˈnɑːnə/",
+              "pos": "n.",
+              "syllables": [
+                "ba",
+                "na",
+                "na"
+              ],
+              "meaning": "香蕉",
+              "example_en": "Do you like bananas?",
+              "example_zh": "你喜欢香蕉吗？",
+              "tip": "ba + na + na，记住有两个 na"
+            },
+            {
+              "word": "grape",
+              "ipa": "/ɡreɪp/",
+              "pos": "n.",
+              "syllables": [
+                "grape"
+              ],
+              "meaning": "葡萄",
+              "example_en": "Purple grapes are my favorite.",
+              "example_zh": "紫葡萄是我的最爱。",
+              "tip": "常以复数 grapes 出现，a_e 发 /eɪ/"
+            },
+            {
+              "word": "watermelon",
+              "ipa": "/ˈwɔːtəmelən/",
+              "pos": "n.",
+              "syllables": [
+                "wa",
+                "ter",
+                "mel",
+                "on"
+              ],
+              "meaning": "西瓜",
+              "example_en": "We eat watermelon in summer.",
+              "example_zh": "我们在夏天吃西瓜。",
+              "tip": "合成词：water（水）+ melon（瓜）= 西瓜"
+            },
+            {
+              "word": "strawberry",
+              "ipa": "/ˈstrɔːbəri/",
+              "pos": "n.",
+              "syllables": [
+                "straw",
+                "ber",
+                "ry"
+              ],
+              "meaning": "草莓",
+              "example_en": "The strawberries taste so sweet.",
+              "example_zh": "这些草莓尝起来真甜。",
+              "tip": "straw + berry，复数去 y 变 ies：strawberries"
+            },
+            {
+              "word": "fruit",
+              "ipa": "/fruːt/",
+              "pos": "n.",
+              "syllables": [
+                "fruit"
+              ],
+              "meaning": "水果",
+              "example_en": "Eat more fresh fruit every day.",
+              "example_zh": "每天多吃新鲜水果。",
+              "tip": "ui 组合发 /uː/，和 juice 一样记"
+            },
+            {
+              "word": "hungry",
+              "ipa": "/ˈhʌŋɡri/",
+              "pos": "adj.",
+              "syllables": [
+                "hun",
+                "gry"
+              ],
+              "meaning": "饥饿的",
+              "example_en": "Mom, I am hungry now.",
+              "example_zh": "妈妈，我现在饿了。",
+              "tip": "hun + gry，不要和 angry（生气的）混淆"
+            }
+          ]
+        },
+        {
+          "id": "g3_u5",
+          "title": "Unit 5 家庭成员",
+          "topic": "家人称呼与亲友",
+          "words": [
+            {
+              "word": "father",
+              "ipa": "/ˈfɑːðər/",
+              "pos": "n.",
+              "syllables": [
+                "fa",
+                "ther"
+              ],
+              "meaning": "父亲；爸爸",
+              "example_en": "My father works in a hospital.",
+              "example_zh": "我爸爸在医院工作。",
+              "tip": "fa + ther，口语里常叫 dad"
+            },
+            {
+              "word": "mother",
+              "ipa": "/ˈmʌðər/",
+              "pos": "n.",
+              "syllables": [
+                "moth",
+                "er"
+              ],
+              "meaning": "母亲；妈妈",
+              "example_en": "My mother cooks delicious food.",
+              "example_zh": "我妈妈做饭很好吃。",
+              "tip": "moth + er，o 在这里发 /ʌ/"
+            },
+            {
+              "word": "brother",
+              "ipa": "/ˈbrʌðər/",
+              "pos": "n.",
+              "syllables": [
+                "broth",
+                "er"
+              ],
+              "meaning": "兄；弟",
+              "example_en": "This is my little brother.",
+              "example_zh": "这是我的弟弟。",
+              "tip": "broth + er，和 mother 同韵"
+            },
+            {
+              "word": "sister",
+              "ipa": "/ˈsɪstər/",
+              "pos": "n.",
+              "syllables": [
+                "sis",
+                "ter"
+              ],
+              "meaning": "姐；妹",
+              "example_en": "My sister is ten years old.",
+              "example_zh": "我姐姐十岁了。",
+              "tip": "sis + ter，结尾也是 er"
+            },
+            {
+              "word": "grandfather",
+              "ipa": "/ˈɡrænfɑːðər/",
+              "pos": "n.",
+              "syllables": [
+                "grand",
+                "fa",
+                "ther"
+              ],
+              "meaning": "（外）祖父",
+              "example_en": "My grandfather likes drinking tea.",
+              "example_zh": "我爷爷喜欢喝茶。",
+              "tip": "grand + father，口语常说 grandpa"
+            },
+            {
+              "word": "grandmother",
+              "ipa": "/ˈɡrænmʌðər/",
+              "pos": "n.",
+              "syllables": [
+                "grand",
+                "moth",
+                "er"
+              ],
+              "meaning": "（外）祖母",
+              "example_en": "My grandmother tells great stories.",
+              "example_zh": "我奶奶讲故事很棒。",
+              "tip": "grand + mother，口语常说 grandma"
+            },
+            {
+              "word": "family",
+              "ipa": "/ˈfæməli/",
+              "pos": "n.",
+              "syllables": [
+                "fam",
+                "i",
+                "ly"
+              ],
+              "meaning": "家庭；家人",
+              "example_en": "I love my warm family.",
+              "example_zh": "我爱我温暖的家。",
+              "tip": "巧记：Father And Mother I Love You 首字母"
+            },
+            {
+              "word": "man",
+              "ipa": "/mæn/",
+              "pos": "n.",
+              "syllables": [
+                "man"
+              ],
+              "meaning": "男人",
+              "example_en": "Who is that tall man?",
+              "example_zh": "那个高个子男人是谁？",
+              "tip": "复数是不规则变化：men"
+            },
+            {
+              "word": "woman",
+              "ipa": "/ˈwʊmən/",
+              "pos": "n.",
+              "syllables": [
+                "wom",
+                "an"
+              ],
+              "meaning": "女人",
+              "example_en": "That woman is my aunt.",
+              "example_zh": "那位女士是我的阿姨。",
+              "tip": "复数是不规则变化：women（读 /ˈwɪmɪn/）"
+            },
+            {
+              "word": "boy",
+              "ipa": "/bɔɪ/",
+              "pos": "n.",
+              "syllables": [
+                "boy"
+              ],
+              "meaning": "男孩",
+              "example_en": "The boy is playing football.",
+              "example_zh": "那个男孩正在踢足球。",
+              "tip": "oy 发 /ɔɪ/，和 toy（玩具）一起记"
+            },
+            {
+              "word": "girl",
+              "ipa": "/ɡɜːl/",
+              "pos": "n.",
+              "syllables": [
+                "girl"
+              ],
+              "meaning": "女孩",
+              "example_en": "The girl has a red dress.",
+              "example_zh": "那个女孩穿着一条红裙子。",
+              "tip": "ir 发 /ɜː/，和 bird（鸟）同组合"
+            },
+            {
+              "word": "friend",
+              "ipa": "/frend/",
+              "pos": "n.",
+              "syllables": [
+                "friend"
+              ],
+              "meaning": "朋友",
+              "example_en": "Amy is my best friend.",
+              "example_zh": "艾米是我最好的朋友。",
+              "tip": "fri + end，记住 i 在 e 前面，别写成 freind"
+            },
+            {
+              "word": "child",
+              "ipa": "/tʃaɪld/",
+              "pos": "n.",
+              "syllables": [
+                "child"
+              ],
+              "meaning": "儿童；小孩",
+              "example_en": "Every child likes playing games.",
+              "example_zh": "每个孩子都喜欢玩游戏。",
+              "tip": "复数是不规则变化：children"
+            },
+            {
+              "word": "baby",
+              "ipa": "/ˈbeɪbi/",
+              "pos": "n.",
+              "syllables": [
+                "ba",
+                "by"
+              ],
+              "meaning": "婴儿；宝宝",
+              "example_en": "The baby is sleeping quietly.",
+              "example_zh": "小宝宝正在安静地睡觉。",
+              "tip": "ba + by，复数变 y 为 ies：babies"
+            },
+            {
+              "word": "love",
+              "ipa": "/lʌv/",
+              "pos": "v./n.",
+              "syllables": [
+                "love"
+              ],
+              "meaning": "爱；喜爱",
+              "example_en": "I love my mom and dad.",
+              "example_zh": "我爱我的爸爸妈妈。",
+              "tip": "o 发 /ʌ/，结尾 e 不发音"
+            },
+            {
+              "word": "home",
+              "ipa": "/həʊm/",
+              "pos": "n./adv.",
+              "syllables": [
+                "home"
+              ],
+              "meaning": "家；在家",
+              "example_en": "Welcome to my home!",
+              "example_zh": "欢迎来到我家！",
+              "tip": "go home 中间不加 to，直接说 go home"
+            }
+          ]
+        },
+        {
+          "id": "g3_u6",
+          "title": "Unit 6 数字与方位",
+          "topic": "基础数词与上下内外",
+          "words": [
+            {
+              "word": "eleven",
+              "ipa": "/ɪˈlevn/",
+              "pos": "num.",
+              "syllables": [
+                "e",
+                "lev",
+                "en"
+              ],
+              "meaning": "十一",
+              "example_en": "I see eleven kites in the sky.",
+              "example_zh": "我看见天上有十一只风筝。",
+              "tip": "e-lev-en，三个 e 分布清晰"
+            },
+            {
+              "word": "twelve",
+              "ipa": "/twelv/",
+              "pos": "num.",
+              "syllables": [
+                "twelve"
+              ],
+              "meaning": "十二",
+              "example_en": "There are twelve months in a year.",
+              "example_zh": "一年有十二个月。",
+              "tip": "以 ve 结尾，别漏掉字母 v 和 e"
+            },
+            {
+              "word": "thirteen",
+              "ipa": "/ˌθɜːˈtiːn/",
+              "pos": "num.",
+              "syllables": [
+                "thir",
+                "teen"
+              ],
+              "meaning": "十三",
+              "example_zh": "我哥哥十三岁了。",
+              "example_en": "My brother is thirteen years old.",
+              "tip": "thir + teen，不是 threeteen 哦"
+            },
+            {
+              "word": "fourteen",
+              "ipa": "/ˌfɔːˈtiːn/",
+              "pos": "num.",
+              "syllables": [
+                "four",
+                "teen"
+              ],
+              "meaning": "十四",
+              "example_en": "We have fourteen crayons here.",
+              "example_zh": "我们这里有十四支蜡笔。",
+              "tip": "four + teen 有字母 u，但四十 forty 没有 u"
+            },
+            {
+              "word": "fifteen",
+              "ipa": "/ˌfɪfˈtiːn/",
+              "pos": "num.",
+              "syllables": [
+                "fif",
+                "teen"
+              ],
+              "meaning": "十五",
+              "example_en": "Count from one to fifteen.",
+              "example_zh": "从一数到十五。",
+              "tip": "fif + teen，five 变 fif 再加 teen"
+            },
+            {
+              "word": "sixteen",
+              "ipa": "/ˌsɪksˈtiːn/",
+              "pos": "num.",
+              "syllables": [
+                "six",
+                "teen"
+              ],
+              "meaning": "十六",
+              "example_en": "I can see sixteen stars.",
+              "example_zh": "我能看见十六颗星星。",
+              "tip": "six + teen，规则直接拼接"
+            },
+            {
+              "word": "seventeen",
+              "ipa": "/ˌsevnˈtiːn/",
+              "pos": "num.",
+              "syllables": [
+                "sev",
+                "en",
+                "teen"
+              ],
+              "meaning": "十七",
+              "example_en": "She has seventeen storybooks.",
+              "example_zh": "她有十七本故事书。",
+              "tip": "seven + teen，直接拼接"
+            },
+            {
+              "word": "eighteen",
+              "ipa": "/ˌeɪˈtiːn/",
+              "pos": "num.",
+              "syllables": [
+                "eigh",
+                "teen"
+              ],
+              "meaning": "十八",
+              "example_en": "There are eighteen apples in the box.",
+              "example_zh": "箱子里有十八个苹果。",
+              "tip": "只有一个 t！eight + een，别写成 eightteen"
+            },
+            {
+              "word": "nineteen",
+              "ipa": "/ˌnaɪnˈtiːn/",
+              "pos": "num.",
+              "syllables": [
+                "nine",
+                "teen"
+              ],
+              "meaning": "十九",
+              "example_en": "Nineteen plus one is twenty.",
+              "example_zh": "十九加一等于二十。",
+              "tip": "保留 nine 里的 e 再加 teen"
+            },
+            {
+              "word": "twenty",
+              "ipa": "/ˈtwenti/",
+              "pos": "num.",
+              "syllables": [
+                "twen",
+                "ty"
+              ],
+              "meaning": "二十",
+              "example_en": "We have twenty balls in the gym.",
+              "example_zh": "体育馆里我们有二十个球。",
+              "tip": "twen + ty，几十都以 ty 结尾"
+            },
+            {
+              "word": "on",
+              "ipa": "/ɒn/",
+              "pos": "prep.",
+              "syllables": [
+                "on"
+              ],
+              "meaning": "在……上面",
+              "example_en": "The ruler is on the desk.",
+              "example_zh": "尺子在书桌上面。",
+              "tip": "表示紧贴在物体表面上"
+            },
+            {
+              "word": "in",
+              "ipa": "/ɪn/",
+              "pos": "prep.",
+              "syllables": [
+                "in"
+              ],
+              "meaning": "在……里面",
+              "example_en": "Put your pens in the pencil box.",
+              "example_zh": "把你的钢笔放进铅笔盒里。",
+              "tip": "表示在空间内部"
+            },
+            {
+              "word": "under",
+              "ipa": "/ˈʌndər/",
+              "pos": "prep.",
+              "syllables": [
+                "un",
+                "der"
+              ],
+              "meaning": "在……下面",
+              "example_en": "My ball is under the bed.",
+              "example_zh": "我的球在床底下。",
+              "tip": "un + der，u 发 /ʌ/"
+            },
+            {
+              "word": "boat",
+              "ipa": "/bəʊt/",
+              "pos": "n.",
+              "syllables": [
+                "boat"
+              ],
+              "meaning": "小船",
+              "example_en": "Let us row a boat on the lake.",
+              "example_zh": "我们去湖上划船吧。",
+              "tip": "oa 组合发 /əʊ/，和 coat（外套）一起记"
+            },
+            {
+              "word": "ball",
+              "ipa": "/bɔːl/",
+              "pos": "n.",
+              "syllables": [
+                "ball"
+              ],
+              "meaning": "球",
+              "example_en": "Bounce the ball ten times.",
+              "example_zh": "拍十下球。",
+              "tip": "b + all，和 tall、wall 同家族"
+            },
+            {
+              "word": "car",
+              "ipa": "/kɑːr/",
+              "pos": "n.",
+              "syllables": [
+                "car"
+              ],
+              "meaning": "小汽车",
+              "example_en": "My toy car is red and fast.",
+              "example_zh": "我的玩具小汽车又红又快。",
+              "tip": "ar 发长音 /ɑː/，如 star、park"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pep_grade4",
+      "title": "人教版 PEP 四年级英语（上+下册）",
+      "grade": "四年级",
+      "edition": "人教版 PEP",
+      "subtitle": "四年级全册 6 大主题单元 · 96 个必背核心词",
+      "units": [
+        {
+          "id": "g4_u1",
+          "title": "Unit 1 教室与书包",
+          "topic": "校园设施与学科课本",
+          "words": [
+            {
+              "word": "classroom",
+              "ipa": "/ˈklɑːsruːm/",
+              "pos": "n.",
+              "syllables": [
+                "class",
+                "room"
+              ],
+              "meaning": "教室",
+              "example_en": "Our classroom is big and bright.",
+              "example_zh": "我们的教室又大又明亮。",
+              "tip": "合成词：class（班级）+ room（房间）"
+            },
+            {
+              "word": "window",
+              "ipa": "/ˈwɪndəʊ/",
+              "pos": "n.",
+              "syllables": [
+                "win",
+                "dow"
+              ],
+              "meaning": "窗户",
+              "example_en": "Please clean the window.",
+              "example_zh": "请把窗户擦干净。",
+              "tip": "win + dow，ow 发 /əʊ/"
+            },
+            {
+              "word": "blackboard",
+              "ipa": "/ˈblækbɔːd/",
+              "pos": "n.",
+              "syllables": [
+                "black",
+                "board"
+              ],
+              "meaning": "黑板",
+              "example_en": "Look at the words on the blackboard.",
+              "example_zh": "看黑板上的单词。",
+              "tip": "black（黑）+ board（板子），别漏写 oar 里的 a"
+            },
+            {
+              "word": "light",
+              "ipa": "/laɪt/",
+              "pos": "n.",
+              "syllables": [
+                "light"
+              ],
+              "meaning": "电灯；光",
+              "example_en": "Turn on the light, please.",
+              "example_zh": "请把灯打开。",
+              "tip": "igh 发 /aɪ/，gh 不发音，如 night、right"
+            },
+            {
+              "word": "picture",
+              "ipa": "/ˈpɪktʃər/",
+              "pos": "n.",
+              "syllables": [
+                "pic",
+                "ture"
+              ],
+              "meaning": "图画；照片",
+              "example_en": "Put up the picture on the wall.",
+              "example_zh": "把这幅画挂在墙上。",
+              "tip": "pic + ture，结尾 ture 发 /tʃə/"
+            },
+            {
+              "word": "door",
+              "ipa": "/dɔːr/",
+              "pos": "n.",
+              "syllables": [
+                "door"
+              ],
+              "meaning": "门",
+              "example_en": "Close the door when you leave.",
+              "example_zh": "离开时请关门。",
+              "tip": "oor 发 /ɔː/，和 floor（地板）一对记"
+            },
+            {
+              "word": "computer",
+              "ipa": "/kəmˈpjuːtər/",
+              "pos": "n.",
+              "syllables": [
+                "com",
+                "pu",
+                "ter"
+              ],
+              "meaning": "计算机；电脑",
+              "example_en": "There is a computer on the teacher's desk.",
+              "example_zh": "讲台上有一台电脑。",
+              "tip": "com + pu + ter，按三音节切开极好记"
+            },
+            {
+              "word": "floor",
+              "ipa": "/flɔːr/",
+              "pos": "n.",
+              "syllables": [
+                "floor"
+              ],
+              "meaning": "地板；楼层",
+              "example_en": "Let us sweep the floor together.",
+              "example_zh": "我们一起扫地吧。",
+              "tip": "fl + oor，和 door（门）押韵"
+            },
+            {
+              "word": "wall",
+              "ipa": "/wɔːl/",
+              "pos": "n.",
+              "syllables": [
+                "wall"
+              ],
+              "meaning": "墙壁",
+              "example_en": "The clock is on the white wall.",
+              "example_zh": "时钟在白墙上。",
+              "tip": "w + all，all 发 /ɔːl/"
+            },
+            {
+              "word": "schoolbag",
+              "ipa": "/ˈskuːlbæɡ/",
+              "pos": "n.",
+              "syllables": [
+                "school",
+                "bag"
+              ],
+              "meaning": "书包",
+              "example_en": "What is in your schoolbag?",
+              "example_zh": "你的书包里有什么？",
+              "tip": "school + bag 合写，中间无空格"
+            },
+            {
+              "word": "maths",
+              "ipa": "/mæθs/",
+              "pos": "n.",
+              "syllables": [
+                "maths"
+              ],
+              "meaning": "数学",
+              "example_en": "I have a maths class in the morning.",
+              "example_zh": "我上午有一节数学课。",
+              "tip": "英式常用 maths，美式常用 math"
+            },
+            {
+              "word": "English",
+              "ipa": "/ˈɪŋɡlɪʃ/",
+              "pos": "n./adj.",
+              "syllables": [
+                "Eng",
+                "lish"
+              ],
+              "meaning": "英语；英国的",
+              "example_en": "We read English every morning.",
+              "example_zh": "我们每天早上读英语。",
+              "tip": "首字母 E 任何时候都必须大写！"
+            },
+            {
+              "word": "Chinese",
+              "ipa": "/ˌtʃaɪˈniːz/",
+              "pos": "n./adj.",
+              "syllables": [
+                "Chi",
+                "nese"
+              ],
+              "meaning": "语文；汉语；中国的",
+              "example_en": "My Chinese book is on the desk.",
+              "example_zh": "我的语文书在书桌上。",
+              "tip": "首字母 C 必须大写，单复数同形"
+            },
+            {
+              "word": "storybook",
+              "ipa": "/ˈstɔːribʊk/",
+              "pos": "n.",
+              "syllables": [
+                "sto",
+                "ry",
+                "book"
+              ],
+              "meaning": "故事书",
+              "example_en": "I have three interesting storybooks.",
+              "example_zh": "我有三本有趣的故事书。",
+              "tip": "story + book 合写"
+            },
+            {
+              "word": "notebook",
+              "ipa": "/ˈnəʊtbʊk/",
+              "pos": "n.",
+              "syllables": [
+                "note",
+                "book"
+              ],
+              "meaning": "笔记本",
+              "example_en": "Write the new words in your notebook.",
+              "example_zh": "把新单词写在笔记本里。",
+              "tip": "note（笔记）+ book（本子）"
+            },
+            {
+              "word": "candy",
+              "ipa": "/ˈkændi/",
+              "pos": "n.",
+              "syllables": [
+                "can",
+                "dy"
+              ],
+              "meaning": "糖果",
+              "example_en": "Do not eat too much candy.",
+              "example_zh": "不要吃太多糖果。",
+              "tip": "复数变 y 为 ies：candies"
+            }
+          ]
+        },
+        {
+          "id": "g4_u2",
+          "title": "Unit 2 朋友与房间",
+          "topic": "性格外貌与家居房间",
+          "words": [
+            {
+              "word": "strong",
+              "ipa": "/strɒŋ/",
+              "pos": "adj.",
+              "syllables": [
+                "strong"
+              ],
+              "meaning": "强壮的",
+              "example_en": "My uncle is tall and strong.",
+              "example_zh": "我叔叔又高又壮。",
+              "tip": "str + ong，结尾 ng 发鼻音"
+            },
+            {
+              "word": "friendly",
+              "ipa": "/ˈfrendli/",
+              "pos": "adj.",
+              "syllables": [
+                "friend",
+                "ly"
+              ],
+              "meaning": "友好的",
+              "example_en": "Our new classmate is very friendly.",
+              "example_zh": "我们的新同学非常友好。",
+              "tip": "friend + ly，虽然以 ly 结尾但是形容词"
+            },
+            {
+              "word": "quiet",
+              "ipa": "/ˈkwaɪət/",
+              "pos": "adj.",
+              "syllables": [
+                "qui",
+                "et"
+              ],
+              "meaning": "安静的",
+              "example_en": "Please be quiet in the library.",
+              "example_zh": "在图书馆里请保持安静。",
+              "tip": "别和 quite（相当）把最后两字母写反了！"
+            },
+            {
+              "word": "glasses",
+              "ipa": "/ˈɡlɑːsɪz/",
+              "pos": "n.",
+              "syllables": [
+                "glass",
+                "es"
+              ],
+              "meaning": "眼镜",
+              "example_en": "He wears blue glasses.",
+              "example_zh": "他戴着蓝色眼镜。",
+              "tip": "眼镜有两片镜片，通常用复数 glasses"
+            },
+            {
+              "word": "bedroom",
+              "ipa": "/ˈbedruːm/",
+              "pos": "n.",
+              "syllables": [
+                "bed",
+                "room"
+              ],
+              "meaning": "卧室",
+              "example_en": "My bedroom is clean and tidy.",
+              "example_zh": "我的卧室干净整洁。",
+              "tip": "bed（床）+ room（房间）"
+            },
+            {
+              "word": "living room",
+              "ipa": "/ˈlɪvɪŋ ruːm/",
+              "pos": "n.",
+              "syllables": [
+                "liv",
+                "ing",
+                "room"
+              ],
+              "meaning": "客厅；起居室",
+              "example_en": "We watch TV in the living room.",
+              "example_zh": "我们在客厅看电视。",
+              "tip": "两个词分开写，别连成一词"
+            },
+            {
+              "word": "study",
+              "ipa": "/ˈstʌdi/",
+              "pos": "n./v.",
+              "syllables": [
+                "stud",
+                "y"
+              ],
+              "meaning": "书房；学习",
+              "example_en": "Dad is reading a book in the study.",
+              "example_zh": "爸爸正在书房里看书。",
+              "tip": "既可作名词“书房”，也可作动词“学习”"
+            },
+            {
+              "word": "kitchen",
+              "ipa": "/ˈkɪtʃɪn/",
+              "pos": "n.",
+              "syllables": [
+                "kitch",
+                "en"
+              ],
+              "meaning": "厨房",
+              "example_en": "Mom is cooking dinner in the kitchen.",
+              "example_zh": "妈妈正在厨房里做晚饭。",
+              "tip": "别和 chicken（鸡肉）看混，kitch + en"
+            },
+            {
+              "word": "bathroom",
+              "ipa": "/ˈbɑːθruːm/",
+              "pos": "n.",
+              "syllables": [
+                "bath",
+                "room"
+              ],
+              "meaning": "浴室；洗手间",
+              "example_en": "Go to the bathroom and wash your hands.",
+              "example_zh": "去洗手间洗洗手。",
+              "tip": "bath（洗澡）+ room（房间）"
+            },
+            {
+              "word": "bed",
+              "ipa": "/bed/",
+              "pos": "n.",
+              "syllables": [
+                "bed"
+              ],
+              "meaning": "床",
+              "example_en": "It is time to go to bed.",
+              "example_zh": "该上床睡觉了。",
+              "tip": "b 和 d 像床头床尾，中间 e 像床板"
+            },
+            {
+              "word": "sofa",
+              "ipa": "/ˈsəʊfə/",
+              "pos": "n.",
+              "syllables": [
+                "so",
+                "fa"
+              ],
+              "meaning": "长沙发",
+              "example_en": "The cat is sleeping on the sofa.",
+              "example_zh": "猫正在沙发上睡觉。",
+              "tip": "音译词，so-fa 就是“沙发”"
+            },
+            {
+              "word": "fridge",
+              "ipa": "/frɪdʒ/",
+              "pos": "n.",
+              "syllables": [
+                "fridge"
+              ],
+              "meaning": "冰箱",
+              "example_en": "The milk is in the fridge.",
+              "example_zh": "牛奶在冰箱里。",
+              "tip": "注意 dge 组合发 /dʒ/，别漏写字母 d"
+            },
+            {
+              "word": "table",
+              "ipa": "/ˈteɪbl/",
+              "pos": "n.",
+              "syllables": [
+                "ta",
+                "ble"
+              ],
+              "meaning": "桌子；餐桌",
+              "example_en": "The keys are on the table.",
+              "example_zh": "钥匙在餐桌上。",
+              "tip": "ta + ble，结尾是 le 不是 el"
+            },
+            {
+              "word": "phone",
+              "ipa": "/fəʊn/",
+              "pos": "n.",
+              "syllables": [
+                "phone"
+              ],
+              "meaning": "电话",
+              "example_en": "The phone is ringing loudly.",
+              "example_zh": "电话响得很厉害。",
+              "tip": "ph 发 /f/ 音，o_e 发 /əʊ/"
+            },
+            {
+              "word": "key",
+              "ipa": "/kiː/",
+              "pos": "n.",
+              "syllables": [
+                "key"
+              ],
+              "meaning": "钥匙",
+              "example_en": "I found my lost key under the sofa.",
+              "example_zh": "我在沙发底下找到了丢的钥匙。",
+              "tip": "复数直接加 s：keys"
+            },
+            {
+              "word": "find",
+              "ipa": "/faɪnd/",
+              "pos": "v.",
+              "syllables": [
+                "find"
+              ],
+              "meaning": "找到；发现",
+              "example_en": "Can you help me find my pen?",
+              "example_zh": "你能帮我找一下钢笔吗？",
+              "tip": "i 发 /aɪ/，和 kind（善良的）同韵"
+            }
+          ]
+        },
+        {
+          "id": "g4_u3",
+          "title": "Unit 3 晚餐与餐具",
+          "topic": "正餐食物与常用餐具",
+          "words": [
+            {
+              "word": "beef",
+              "ipa": "/biːf/",
+              "pos": "n.",
+              "syllables": [
+                "beef"
+              ],
+              "meaning": "牛肉",
+              "example_en": "I would like some beef noodles.",
+              "example_zh": "我想要一碗牛肉面。",
+              "tip": "双写 ee 发长音 /iː/，不可数名词"
+            },
+            {
+              "word": "chicken",
+              "ipa": "/ˈtʃɪkɪn/",
+              "pos": "n.",
+              "syllables": [
+                "chick",
+                "en"
+              ],
+              "meaning": "鸡肉；小鸡",
+              "example_en": "The roast chicken smells great.",
+              "example_zh": "烤鸡闻起来真香。",
+              "tip": "chick + en，注意和 kitchen（厨房）区分"
+            },
+            {
+              "word": "noodles",
+              "ipa": "/ˈnuːdlz/",
+              "pos": "n.",
+              "syllables": [
+                "noo",
+                "dles"
+              ],
+              "meaning": "面条",
+              "example_en": "We eat long noodles on our birthday.",
+              "example_zh": "我们过生日吃长寿面。",
+              "tip": "通常用复数形式 noodles"
+            },
+            {
+              "word": "soup",
+              "ipa": "/suːp/",
+              "pos": "n.",
+              "syllables": [
+                "soup"
+              ],
+              "meaning": "汤",
+              "example_en": "Would you like some tomato soup?",
+              "example_zh": "你想喝点西红柿汤吗？",
+              "tip": "ou 发 /uː/，别和 soap（肥皂）写混"
+            },
+            {
+              "word": "vegetable",
+              "ipa": "/ˈvedʒtəbl/",
+              "pos": "n.",
+              "syllables": [
+                "veg",
+                "e",
+                "ta",
+                "ble"
+              ],
+              "meaning": "蔬菜",
+              "example_en": "Eat more vegetables to stay healthy.",
+              "example_zh": "多吃蔬菜保持健康。",
+              "tip": "拆成 vege + table（餐桌）记忆，常加 s 用复数"
+            },
+            {
+              "word": "chopsticks",
+              "ipa": "/ˈtʃɒpstɪks/",
+              "pos": "n.",
+              "syllables": [
+                "chop",
+                "sticks"
+              ],
+              "meaning": "筷子",
+              "example_en": "I can use chopsticks very well.",
+              "example_zh": "我筷子用得很好。",
+              "tip": "chop + sticks（小棍），一双筷子必加 s"
+            },
+            {
+              "word": "bowl",
+              "ipa": "/bəʊl/",
+              "pos": "n.",
+              "syllables": [
+                "bowl"
+              ],
+              "meaning": "碗",
+              "example_en": "Pass me a clean bowl, please.",
+              "example_zh": "请递给我一个干净的碗。",
+              "tip": "ow 发 /əʊ/，读音别和 ball（球）混淆"
+            },
+            {
+              "word": "fork",
+              "ipa": "/fɔːk/",
+              "pos": "n.",
+              "syllables": [
+                "fork"
+              ],
+              "meaning": "餐叉",
+              "example_en": "Hold the fork in your left hand.",
+              "example_zh": "左手拿叉子。",
+              "tip": "or 发 /ɔː/，和 pork（猪肉）同韵"
+            },
+            {
+              "word": "knife",
+              "ipa": "/naɪf/",
+              "pos": "n.",
+              "syllables": [
+                "knife"
+              ],
+              "meaning": "刀",
+              "example_en": "Be careful with the sharp knife.",
+              "example_zh": "小心这把锋利的刀。",
+              "tip": "首字母 k 不发音！复数变 fe 为 ves：knives"
+            },
+            {
+              "word": "spoon",
+              "ipa": "/spuːn/",
+              "pos": "n.",
+              "syllables": [
+                "spoon"
+              ],
+              "meaning": "勺子",
+              "example_en": "Use a spoon to drink the soup.",
+              "example_zh": "用勺子喝汤。",
+              "tip": "sp + oon，oo 发长音 /uː/"
+            },
+            {
+              "word": "dinner",
+              "ipa": "/ˈdɪnər/",
+              "pos": "n.",
+              "syllables": [
+                "din",
+                "ner"
+              ],
+              "meaning": "正餐；晚餐",
+              "example_en": "Dinner is ready! Come and eat.",
+              "example_zh": "晚饭好啦！快来吃吧。",
+              "tip": "双写 nn，注意和 diner（食客）区分"
+            },
+            {
+              "word": "ready",
+              "ipa": "/ˈredi/",
+              "pos": "adj.",
+              "syllables": [
+                "read",
+                "y"
+              ],
+              "meaning": "准备好的",
+              "example_en": "Are you ready for school?",
+              "example_zh": "你准备好去上学了吗？",
+              "tip": "ea 发短音 /e/，固定搭配 be ready for"
+            },
+            {
+              "word": "breakfast",
+              "ipa": "/ˈbrekfəst/",
+              "pos": "n.",
+              "syllables": [
+                "break",
+                "fast"
+              ],
+              "meaning": "早餐",
+              "example_en": "It is seven o'clock, time for breakfast.",
+              "example_zh": "七点了，该吃早饭了。",
+              "tip": "break（打破）+ fast（斋戒/禁食）= 早餐"
+            },
+            {
+              "word": "lunch",
+              "ipa": "/lʌntʃ/",
+              "pos": "n.",
+              "syllables": [
+                "lunch"
+              ],
+              "meaning": "午餐",
+              "example_en": "We have lunch at school at twelve.",
+              "example_zh": "我们十二点在学校吃午饭。",
+              "tip": "三餐前一般不加 the：have lunch"
+            },
+            {
+              "word": "delicious",
+              "ipa": "/dɪˈlɪʃəs/",
+              "pos": "adj.",
+              "syllables": [
+                "de",
+                "li",
+                "cious"
+              ],
+              "meaning": "美味的；可口的",
+              "example_en": "The dumplings are really delicious.",
+              "example_zh": "饺子真是太美味了。",
+              "tip": "de + li + cious，结尾 cious 发 /ʃəs/"
+            },
+            {
+              "word": "pass",
+              "ipa": "/pɑːs/",
+              "pos": "v.",
+              "syllables": [
+                "pass"
+              ],
+              "meaning": "递给；通过",
+              "example_en": "Please pass me the salt.",
+              "example_zh": "请把盐递给我。",
+              "tip": "双写 ss，pass sb. sth. 给某人递某物"
+            }
+          ]
+        },
+        {
+          "id": "g4_u4",
+          "title": "Unit 4 时间与天气",
+          "topic": "一天作息与常见气候",
+          "words": [
+            {
+              "word": "library",
+              "ipa": "/ˈlaɪbrəri/",
+              "pos": "n.",
+              "syllables": [
+                "li",
+                "brar",
+                "y"
+              ],
+              "meaning": "图书馆",
+              "example_en": "The library is on the second floor.",
+              "example_zh": "图书馆在二楼。",
+              "tip": "注意里面有两个 r：li-brar-y，别漏掉第一个 r"
+            },
+            {
+              "word": "playground",
+              "ipa": "/ˈpleɪɡraʊnd/",
+              "pos": "n.",
+              "syllables": [
+                "play",
+                "ground"
+              ],
+              "meaning": "操场",
+              "example_en": "Students run on the playground.",
+              "example_zh": "学生们在操场上跑步。",
+              "tip": "play（玩）+ ground（场地）"
+            },
+            {
+              "word": "music",
+              "ipa": "/ˈmjuːzɪk/",
+              "pos": "n.",
+              "syllables": [
+                "mu",
+                "sic"
+              ],
+              "meaning": "音乐",
+              "example_en": "Let us sing in the music room.",
+              "example_zh": "我们在音乐教室唱歌吧。",
+              "tip": "mu + sic，s 发 /z/"
+            },
+            {
+              "word": "hurry",
+              "ipa": "/ˈhʌri/",
+              "pos": "v.",
+              "syllables": [
+                "hur",
+                "ry"
+              ],
+              "meaning": "赶快；匆忙",
+              "example_en": "Hurry up! We will be late.",
+              "example_zh": "快点！我们要迟到了。",
+              "tip": "双写 rr，常用口语 Hurry up!"
+            },
+            {
+              "word": "cold",
+              "ipa": "/kəʊld/",
+              "pos": "adj.",
+              "syllables": [
+                "cold"
+              ],
+              "meaning": "寒冷的；冷的",
+              "example_en": "It is cold outside, put on your coat.",
+              "example_zh": "外面很冷，穿上你的外套。",
+              "tip": "c + old（老的），o 发 /əʊ/"
+            },
+            {
+              "word": "cool",
+              "ipa": "/kuːl/",
+              "pos": "adj.",
+              "syllables": [
+                "cool"
+              ],
+              "meaning": "凉爽的；酷的",
+              "example_en": "Autumn is cool and windy.",
+              "example_zh": "秋天凉爽又多风。",
+              "tip": "oo 发长音 /uː/"
+            },
+            {
+              "word": "warm",
+              "ipa": "/wɔːm/",
+              "pos": "adj.",
+              "syllables": [
+                "warm"
+              ],
+              "meaning": "温暖的",
+              "example_en": "It is warm in Beijing today.",
+              "example_zh": "今天北京很暖和。",
+              "tip": "ar 在 w 后面发 /ɔː/，不是 /ɑː/"
+            },
+            {
+              "word": "hot",
+              "ipa": "/hɒt/",
+              "pos": "adj.",
+              "syllables": [
+                "hot"
+              ],
+              "meaning": "热的；辣的",
+              "example_en": "Be careful, the soup is very hot.",
+              "example_zh": "小心，这汤非常烫。",
+              "tip": "反义词 cold，比较级要双写 t：hotter"
+            },
+            {
+              "word": "sunny",
+              "ipa": "/ˈsʌni/",
+              "pos": "adj.",
+              "syllables": [
+                "sun",
+                "ny"
+              ],
+              "meaning": "阳光充足的；晴朗的",
+              "example_en": "It is a sunny day for a picnic.",
+              "example_zh": "今天天气晴朗适合野餐。",
+              "tip": "sun 双写 n 再加 y 变形容词"
+            },
+            {
+              "word": "windy",
+              "ipa": "/ˈwɪndi/",
+              "pos": "adj.",
+              "syllables": [
+                "wind",
+                "y"
+              ],
+              "meaning": "多风的；风大的",
+              "example_en": "We can fly a kite on a windy day.",
+              "example_zh": "刮风天我们可以放风筝。",
+              "tip": "wind（风）+ y"
+            },
+            {
+              "word": "cloudy",
+              "ipa": "/ˈklaʊdi/",
+              "pos": "adj.",
+              "syllables": [
+                "cloud",
+                "y"
+              ],
+              "meaning": "阴天的；多云的",
+              "example_en": "It is cloudy today, maybe it will rain.",
+              "example_zh": "今天多云，可能会下雨。",
+              "tip": "cloud（云）+ y"
+            },
+            {
+              "word": "snowy",
+              "ipa": "/ˈsnəʊi/",
+              "pos": "adj.",
+              "syllables": [
+                "snow",
+                "y"
+              ],
+              "meaning": "下雪多的",
+              "example_en": "Harbin is very snowy in winter.",
+              "example_zh": "哈尔滨冬天经常下雪。",
+              "tip": "snow（雪）+ y"
+            },
+            {
+              "word": "rainy",
+              "ipa": "/ˈreɪni/",
+              "pos": "adj.",
+              "syllables": [
+                "rain",
+                "y"
+              ],
+              "meaning": "阴雨的；多雨的",
+              "example_en": "Take an umbrella on a rainy day.",
+              "example_zh": "下雨天记得带伞。",
+              "tip": "rain（雨）+ y"
+            },
+            {
+              "word": "weather",
+              "ipa": "/ˈweðər/",
+              "pos": "n.",
+              "syllables": [
+                "weath",
+                "er"
+              ],
+              "meaning": "天气",
+              "example_en": "What is the weather like today?",
+              "example_zh": "今天天气怎么样？",
+              "tip": "ea 发短音 /e/，不可数名词不能加 a"
+            },
+            {
+              "word": "outside",
+              "ipa": "/ˌaʊtˈsaɪd/",
+              "pos": "adv./prep.",
+              "syllables": [
+                "out",
+                "side"
+              ],
+              "meaning": "在户外；外面",
+              "example_en": "Can I go outside and play?",
+              "example_zh": "我能出去玩吗？",
+              "tip": "out（外）+ side（边），反义词 inside"
+            },
+            {
+              "word": "world",
+              "ipa": "/wɜːld/",
+              "pos": "n.",
+              "syllables": [
+                "world"
+              ],
+              "meaning": "世界",
+              "example_en": "Here is the world weather report.",
+              "example_zh": "这是世界天气预报。",
+              "tip": "or 在 w 后发 /ɜː/，别和 word（单词）写混！"
+            }
+          ]
+        },
+        {
+          "id": "g4_u5",
+          "title": "Unit 5 农场动物与蔬果",
+          "topic": "田园农场高频词汇",
+          "words": [
+            {
+              "word": "tomato",
+              "ipa": "/təˈmɑːtəʊ/",
+              "pos": "n.",
+              "syllables": [
+                "to",
+                "ma",
+                "to"
+              ],
+              "meaning": "西红柿",
+              "example_en": "These red tomatoes are so fresh.",
+              "example_zh": "这些红西红柿真新鲜。",
+              "tip": "复数要加 es：tomatoes（有生命蔬果常加 es）"
+            },
+            {
+              "word": "potato",
+              "ipa": "/pəˈteɪtəʊ/",
+              "pos": "n.",
+              "syllables": [
+                "po",
+                "ta",
+                "to"
+              ],
+              "meaning": "马铃薯；土豆",
+              "example_en": "The potatoes are big and round.",
+              "example_zh": "这些土豆又大又圆。",
+              "tip": "复数同样加 es：potatoes"
+            },
+            {
+              "word": "carrot",
+              "ipa": "/ˈkærət/",
+              "pos": "n.",
+              "syllables": [
+                "car",
+                "rot"
+              ],
+              "meaning": "胡萝卜",
+              "example_en": "Rabbits love eating carrots.",
+              "example_zh": "兔子爱吃胡萝卜。",
+              "tip": "中间双写 rr：car + rot"
+            },
+            {
+              "word": "green beans",
+              "ipa": "/ˌɡriːn ˈbiːnz/",
+              "pos": "n.",
+              "syllables": [
+                "green",
+                "beans"
+              ],
+              "meaning": "豆角；四季豆",
+              "example_en": "Look at the green beans, they are so long.",
+              "example_zh": "看这些豆角，它们真长。",
+              "tip": "豆角一般很多根，常带复数 s"
+            },
+            {
+              "word": "horse",
+              "ipa": "/hɔːs/",
+              "pos": "n.",
+              "syllables": [
+                "horse"
+              ],
+              "meaning": "马",
+              "example_en": "He can ride a horse on the farm.",
+              "example_zh": "他会在农场骑马。",
+              "tip": "别和 house（房子）搞混：or 是马，ou 是房"
+            },
+            {
+              "word": "cow",
+              "ipa": "/kaʊ/",
+              "pos": "n.",
+              "syllables": [
+                "cow"
+              ],
+              "meaning": "母牛；奶牛",
+              "example_en": "Those cows give us fresh milk.",
+              "example_zh": "那些奶牛为我们提供新鲜牛奶。",
+              "tip": "ow 发 /aʊ/，和 now、how 同韵"
+            },
+            {
+              "word": "sheep",
+              "ipa": "/ʃiːp/",
+              "pos": "n.",
+              "syllables": [
+                "sheep"
+              ],
+              "meaning": "羊；绵羊",
+              "example_en": "I can count ten white sheep.",
+              "example_zh": "我能数出十只白绵羊。",
+              "tip": "单复数同形！十只羊依然是 ten sheep，绝不加 s"
+            },
+            {
+              "word": "hen",
+              "ipa": "/hen/",
+              "pos": "n.",
+              "syllables": [
+                "hen"
+              ],
+              "meaning": "母鸡",
+              "example_en": "The hen lays an egg every morning.",
+              "example_zh": "这只母鸡每天早上下一个蛋。",
+              "tip": "h-e-n，和 pen、ten 同韵"
+            },
+            {
+              "word": "goat",
+              "ipa": "/ɡəʊt/",
+              "pos": "n.",
+              "syllables": [
+                "goat"
+              ],
+              "meaning": "山羊",
+              "example_en": "The goat loves eating carrots.",
+              "example_zh": "山羊爱吃胡萝卜。",
+              "tip": "oa 发 /əʊ/，和 boat、coat 同族"
+            },
+            {
+              "word": "farm",
+              "ipa": "/fɑːm/",
+              "pos": "n.",
+              "syllables": [
+                "farm"
+              ],
+              "meaning": "农场",
+              "example_en": "My grandpa has a big farm.",
+              "example_zh": "我爷爷有一个大农场。",
+              "tip": "farm + er = farmer（农民）"
+            },
+            {
+              "word": "garden",
+              "ipa": "/ˈɡɑːdn/",
+              "pos": "n.",
+              "syllables": [
+                "gar",
+                "den"
+              ],
+              "meaning": "花园；菜园",
+              "example_en": "There are many flowers in the garden.",
+              "example_zh": "花园里有很多花。",
+              "tip": "gar + den，ar 发长音 /ɑː/"
+            },
+            {
+              "word": "animal",
+              "ipa": "/ˈænɪml/",
+              "pos": "n.",
+              "syllables": [
+                "an",
+                "i",
+                "mal"
+              ],
+              "meaning": "动物",
+              "example_en": "What is your favorite animal?",
+              "example_zh": "你最喜欢的动物是什么？",
+              "tip": "an + i + mal，单数前用 an animal"
+            },
+            {
+              "word": "these",
+              "ipa": "/ðiːz/",
+              "pos": "pron.",
+              "syllables": [
+                "these"
+              ],
+              "meaning": "这些",
+              "example_en": "Are these your carrots?",
+              "example_zh": "这些是你的胡萝卜吗？",
+              "tip": "this 的复数形式，指近处的多个事物"
+            },
+            {
+              "word": "those",
+              "ipa": "/ðəʊz/",
+              "pos": "pron.",
+              "syllables": [
+                "those"
+              ],
+              "meaning": "那些",
+              "example_en": "What are those over there?",
+              "example_zh": "那边那些是什么？",
+              "tip": "that 的复数形式，指远处的多个事物"
+            },
+            {
+              "word": "yum",
+              "ipa": "/jʌm/",
+              "pos": "interj.",
+              "syllables": [
+                "yum"
+              ],
+              "meaning": "味道好极了",
+              "example_en": "Try some grapes. Yum!",
+              "example_zh": "尝尝葡萄吧。真好吃！",
+              "tip": "形容食物美味的常用感叹词"
+            },
+            {
+              "word": "eat",
+              "ipa": "/iːt/",
+              "pos": "v.",
+              "syllables": [
+                "eat"
+              ],
+              "meaning": "吃",
+              "example_en": "Sheep like to eat green grass.",
+              "example_zh": "绵羊喜欢吃青草。",
+              "tip": "ea 发长音 /iː/，过去式是 ate"
+            }
+          ]
+        },
+        {
+          "id": "g4_u6",
+          "title": "Unit 6 衣物与购物",
+          "topic": "穿搭服饰与价钱表达",
+          "words": [
+            {
+              "word": "clothes",
+              "ipa": "/kləʊðz/",
+              "pos": "n.",
+              "syllables": [
+                "clothes"
+              ],
+              "meaning": "衣服；服装",
+              "example_en": "Pack your clean clothes for the trip.",
+              "example_zh": "把干净衣服打包好去旅行。",
+              "tip": "永远用复数形式，前面不能加 a"
+            },
+            {
+              "word": "pants",
+              "ipa": "/pænts/",
+              "pos": "n.",
+              "syllables": [
+                "pants"
+              ],
+              "meaning": "裤子",
+              "example_en": "Whose blue pants are these?",
+              "example_zh": "这条蓝裤子是谁的？",
+              "tip": "两条裤腿必用复数，说一条用 a pair of pants"
+            },
+            {
+              "word": "dress",
+              "ipa": "/dres/",
+              "pos": "n.",
+              "syllables": [
+                "dress"
+              ],
+              "meaning": "连衣裙",
+              "example_en": "That yellow dress is very pretty.",
+              "example_zh": "那条黄色的连衣裙真漂亮。",
+              "tip": "双写 ss，复数加 es：dresses"
+            },
+            {
+              "word": "skirt",
+              "ipa": "/skɜːt/",
+              "pos": "n.",
+              "syllables": [
+                "skirt"
+              ],
+              "meaning": "女裙；短裙",
+              "example_en": "She likes her pink skirt.",
+              "example_zh": "她喜欢她的粉色短裙。",
+              "tip": "和 shirt（衬衫）只差一个字母：sk 短裙，sh 衬衫"
+            },
+            {
+              "word": "shirt",
+              "ipa": "/ʃɜːt/",
+              "pos": "n.",
+              "syllables": [
+                "shirt"
+              ],
+              "meaning": "（尤指男士）衬衫",
+              "example_en": "My father wears a white shirt.",
+              "example_zh": "我爸爸穿着一件白衬衫。",
+              "tip": "ir 发 /ɜː/，T-shirt 是 T 恤衫"
+            },
+            {
+              "word": "coat",
+              "ipa": "/kəʊt/",
+              "pos": "n.",
+              "syllables": [
+                "coat"
+              ],
+              "meaning": "外衣；大衣",
+              "example_en": "Put on your warm coat.",
+              "example_zh": "穿上你的暖和大衣。",
+              "tip": "oa 发 /əʊ/，和 boat、goat 同族"
+            },
+            {
+              "word": "sweater",
+              "ipa": "/ˈswetər/",
+              "pos": "n.",
+              "syllables": [
+                "sweat",
+                "er"
+              ],
+              "meaning": "毛衣",
+              "example_en": "This green sweater is very soft.",
+              "example_zh": "这件绿色毛衣非常柔软。",
+              "tip": "ea 发短音 /e/，别读成 sweet（甜的）"
+            },
+            {
+              "word": "jacket",
+              "ipa": "/ˈdʒækɪt/",
+              "pos": "n.",
+              "syllables": [
+                "jack",
+                "et"
+              ],
+              "meaning": "夹克衫",
+              "example_en": "Is this your blue jacket?",
+              "example_zh": "这是你的蓝色夹克吗？",
+              "tip": "音译词 jack-et 就是“夹克”"
+            },
+            {
+              "word": "socks",
+              "ipa": "/sɒks/",
+              "pos": "n.",
+              "syllables": [
+                "socks"
+              ],
+              "meaning": "短袜",
+              "example_en": "My socks are under the bed.",
+              "example_zh": "我的袜子在床底下。",
+              "tip": "一双袜子常以复数 socks 出现"
+            },
+            {
+              "word": "shorts",
+              "ipa": "/ʃɔːts/",
+              "pos": "n.",
+              "syllables": [
+                "shorts"
+              ],
+              "meaning": "短裤",
+              "example_en": "Boys wear shorts in summer.",
+              "example_zh": "男孩们夏天穿短裤。",
+              "tip": "short 加 s 变成“短裤”"
+            },
+            {
+              "word": "gloves",
+              "ipa": "/ɡlʌvz/",
+              "pos": "n.",
+              "syllables": [
+                "gloves"
+              ],
+              "meaning": "（分手指的）手套",
+              "example_en": "Wear your gloves when it snows.",
+              "example_zh": "下雪时戴上手套。",
+              "tip": "g + love（爱）+ s，记成“给手的爱”"
+            },
+            {
+              "word": "scarf",
+              "ipa": "/skɑːf/",
+              "pos": "n.",
+              "syllables": [
+                "scarf"
+              ],
+              "meaning": "围巾；披巾",
+              "example_en": "That red scarf looks nice on you.",
+              "example_zh": "那条红围巾你戴着很好看。",
+              "tip": "ar 发 /ɑː/，复数是 scarves 或 scarfs"
+            },
+            {
+              "word": "sunglasses",
+              "ipa": "/ˈsʌnɡlɑːsɪz/",
+              "pos": "n.",
+              "syllables": [
+                "sun",
+                "glass",
+                "es"
+              ],
+              "meaning": "太阳镜",
+              "example_en": "How much are these sunglasses?",
+              "example_zh": "这副太阳镜多少钱？",
+              "tip": "sun（太阳）+ glasses（眼镜）"
+            },
+            {
+              "word": "pretty",
+              "ipa": "/ˈprɪti/",
+              "pos": "adj.",
+              "syllables": [
+                "pret",
+                "ty"
+              ],
+              "meaning": "美观的；精致的",
+              "example_en": "The hat is very pretty.",
+              "example_zh": "这顶帽子非常漂亮。",
+              "tip": "双写 tt，注意第一个 e 发 /ɪ/ 音"
+            },
+            {
+              "word": "cheap",
+              "ipa": "/tʃiːp/",
+              "pos": "adj.",
+              "syllables": [
+                "cheap"
+              ],
+              "meaning": "花钱少的；便宜的",
+              "example_en": "This umbrella is nice and cheap.",
+              "example_zh": "这把伞又好看又便宜。",
+              "tip": "ea 发长音 /iː/，反义词 expensive"
+            },
+            {
+              "word": "expensive",
+              "ipa": "/ɪkˈspensɪv/",
+              "pos": "adj.",
+              "syllables": [
+                "ex",
+                "pen",
+                "sive"
+              ],
+              "meaning": "昂贵的；花钱多的",
+              "example_en": "That dress is too expensive for me.",
+              "example_zh": "那条裙子对我来说太贵了。",
+              "tip": "ex + pen + sive，前面用冠词 an expensive..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pep_grade5",
+      "title": "人教版 PEP 五年级英语（上+下册）",
+      "grade": "五年级",
+      "edition": "人教版 PEP",
+      "subtitle": "五年级全册 6 大主题单元 · 96 个必背核心词",
+      "units": [
+        {
+          "id": "g5_u1",
+          "title": "Unit 1 人物性格与星期",
+          "topic": "形容人物特点与一周七天",
+          "words": [
+            {
+              "word": "polite",
+              "ipa": "/pəˈlaɪt/",
+              "pos": "adj.",
+              "syllables": [
+                "po",
+                "lite"
+              ],
+              "meaning": "有礼貌的；客气的",
+              "example_en": "Wu Binbin is very polite to teachers.",
+              "example_zh": "吴斌斌对老师非常有礼貌。",
+              "tip": "po + lite，i_e 发 /aɪ/"
+            },
+            {
+              "word": "helpful",
+              "ipa": "/ˈhelpfl/",
+              "pos": "adj.",
+              "syllables": [
+                "help",
+                "ful"
+              ],
+              "meaning": "有用的；愿意帮忙的",
+              "example_en": "She is helpful at home and at school.",
+              "example_zh": "她在家里和学校都很乐于助人。",
+              "tip": "help（帮助）+ ful（充满…的）"
+            },
+            {
+              "word": "strict",
+              "ipa": "/strɪkt/",
+              "pos": "adj.",
+              "syllables": [
+                "strict"
+              ],
+              "meaning": "要求严格的；严厉的",
+              "example_en": "Our maths teacher is strict but kind.",
+              "example_zh": "我们的数学老师严厉但很和蔼。",
+              "tip": "str + ict，固定搭配 be strict with sb."
+            },
+            {
+              "word": "clever",
+              "ipa": "/ˈklevər/",
+              "pos": "adj.",
+              "syllables": [
+                "clev",
+                "er"
+              ],
+              "meaning": "聪明的；聪颖的",
+              "example_en": "The clever boy solved the puzzle fast.",
+              "example_zh": "这个聪明的男孩很快解开了谜题。",
+              "tip": "clev + er，别和 clean（干净的）看混"
+            },
+            {
+              "word": "shy",
+              "ipa": "/ʃaɪ/",
+              "pos": "adj.",
+              "syllables": [
+                "shy"
+              ],
+              "meaning": "羞怯的；腼腆的",
+              "example_en": "My little sister is a bit shy.",
+              "example_zh": "我的小妹妹有点害羞。",
+              "tip": "y 在词尾发 /aɪ/，如 sky、fly"
+            },
+            {
+              "word": "hard-working",
+              "ipa": "/ˌhɑːdˈwɜːkɪŋ/",
+              "pos": "adj.",
+              "syllables": [
+                "hard",
+                "-",
+                "work",
+                "ing"
+              ],
+              "meaning": "工作努力的；辛勤的",
+              "example_en": "She is a hard-working student.",
+              "example_zh": "她是一名勤奋的学生。",
+              "tip": "中间带连字符 - ，合起来作形容词"
+            },
+            {
+              "word": "Monday",
+              "ipa": "/ˈmʌndeɪ/",
+              "pos": "n.",
+              "syllables": [
+                "Mon",
+                "day"
+              ],
+              "meaning": "星期一",
+              "example_en": "We have English and maths on Monday.",
+              "example_zh": "我们星期一有英语课和数学课。",
+              "tip": "星期首字母永远大写！前面介词用 on Monday"
+            },
+            {
+              "word": "Tuesday",
+              "ipa": "/ˈtjuːzdeɪ/",
+              "pos": "n.",
+              "syllables": [
+                "Tues",
+                "day"
+              ],
+              "meaning": "星期二",
+              "example_en": "I have an art class on Tuesday.",
+              "example_zh": "我星期二有一节美术课。",
+              "tip": "Tues + day，别和 Thursday（星期四）混淆"
+            },
+            {
+              "word": "Wednesday",
+              "ipa": "/ˈwenzdeɪ/",
+              "pos": "n.",
+              "syllables": [
+                "Wed",
+                "nes",
+                "day"
+              ],
+              "meaning": "星期三",
+              "example_en": "We play football on Wednesday afternoon.",
+              "example_zh": "我们周三下午踢足球。",
+              "tip": "最易写错词！按 Wed-nes-day 记，d 不发音但必写"
+            },
+            {
+              "word": "Thursday",
+              "ipa": "/ˈθɜːzdeɪ/",
+              "pos": "n.",
+              "syllables": [
+                "Thurs",
+                "day"
+              ],
+              "meaning": "星期四",
+              "example_en": "What do you have on Thursday?",
+              "example_zh": "你星期四有什么课？",
+              "tip": "Thurs + day，th 咬舌发 /θ/"
+            },
+            {
+              "word": "Friday",
+              "ipa": "/ˈfraɪdeɪ/",
+              "pos": "n.",
+              "syllables": [
+                "Fri",
+                "day"
+              ],
+              "meaning": "星期五",
+              "example_en": "Friday is my favorite school day.",
+              "example_zh": "星期五是我最喜欢的上学日。",
+              "tip": "Fri + day，i 发 /aɪ/"
+            },
+            {
+              "word": "Saturday",
+              "ipa": "/ˈsætədeɪ/",
+              "pos": "n.",
+              "syllables": [
+                "Sat",
+                "ur",
+                "day"
+              ],
+              "meaning": "星期六",
+              "example_en": "I often visit my grandparents on Saturday.",
+              "example_zh": "我经常在星期六看望爷爷奶奶。",
+              "tip": "Sat + ur + day，中间是 ur 不是 er"
+            },
+            {
+              "word": "Sunday",
+              "ipa": "/ˈsʌndeɪ/",
+              "pos": "n.",
+              "syllables": [
+                "Sun",
+                "day"
+              ],
+              "meaning": "星期日",
+              "example_en": "Let us go to the park on Sunday.",
+              "example_zh": "我们周日去公园吧。",
+              "tip": "Sun（太阳）+ day（天）= 星期日"
+            },
+            {
+              "word": "weekend",
+              "ipa": "/ˌwiːkˈend/",
+              "pos": "n.",
+              "syllables": [
+                "week",
+                "end"
+              ],
+              "meaning": "周末",
+              "example_en": "What do you do on the weekend?",
+              "example_zh": "你周末一般做什么？",
+              "tip": "week（周）+ end（末尾）= 周末"
+            },
+            {
+              "word": "homework",
+              "ipa": "/ˈhəʊmwɜːk/",
+              "pos": "n.",
+              "syllables": [
+                "home",
+                "work"
+              ],
+              "meaning": "家庭作业",
+              "example_en": "I always do my homework after dinner.",
+              "example_zh": "我总是晚饭后写家庭作业。",
+              "tip": "不可数名词，不能说 homeworks！"
+            },
+            {
+              "word": "wash",
+              "ipa": "/wɒʃ/",
+              "pos": "v.",
+              "syllables": [
+                "wash"
+              ],
+              "meaning": "洗",
+              "example_en": "I often wash my clothes on Saturday.",
+              "example_zh": "我经常在周六洗衣服。",
+              "tip": "三单形式加 es：washes"
+            }
+          ]
+        },
+        {
+          "id": "g5_u2",
+          "title": "Unit 2 食物口味与才艺",
+          "topic": "点餐味道与文体活动",
+          "words": [
+            {
+              "word": "sandwich",
+              "ipa": "/ˈsænwɪtʃ/",
+              "pos": "n.",
+              "syllables": [
+                "sand",
+                "wich"
+              ],
+              "meaning": "三明治",
+              "example_en": "I would like a chicken sandwich, please.",
+              "example_zh": "请给我一个鸡肉三明治。",
+              "tip": "sand（沙）+ wich，d 弱读但绝不能漏，复数加 es"
+            },
+            {
+              "word": "salad",
+              "ipa": "/ˈsæləd/",
+              "pos": "n.",
+              "syllables": [
+                "sal",
+                "ad"
+              ],
+              "meaning": "蔬菜沙拉；混合沙拉",
+              "example_en": "Fresh fruit salad is healthy and tasty.",
+              "example_zh": "新鲜水果沙拉既健康又美味。",
+              "tip": "音译词 sal-ad 就是“沙拉”"
+            },
+            {
+              "word": "hamburger",
+              "ipa": "/ˈhæmbɜːɡər/",
+              "pos": "n.",
+              "syllables": [
+                "ham",
+                "bur",
+                "ger"
+              ],
+              "meaning": "汉堡包",
+              "example_en": "Do not eat too many hamburgers.",
+              "example_zh": "不要吃太多汉堡包。",
+              "tip": "ham（火腿）+ bur + ger，三音节拆开很好记"
+            },
+            {
+              "word": "ice cream",
+              "ipa": "/ˈaɪs kriːm/",
+              "pos": "n.",
+              "syllables": [
+                "ice",
+                "cream"
+              ],
+              "meaning": "冰激凌",
+              "example_en": "Ice cream is sweet and cold.",
+              "example_zh": "冰激凌又甜又凉。",
+              "tip": "ice（冰）+ cream（奶油），中间有空格"
+            },
+            {
+              "word": "fresh",
+              "ipa": "/freʃ/",
+              "pos": "adj.",
+              "syllables": [
+                "fresh"
+              ],
+              "meaning": "新鲜的；刚摘的",
+              "example_en": "The vegetables from the farm are fresh.",
+              "example_zh": "农场来的蔬菜很新鲜。",
+              "tip": "fr + esh，反义词 stale（不新鲜的）"
+            },
+            {
+              "word": "healthy",
+              "ipa": "/ˈhelθi/",
+              "pos": "adj.",
+              "syllables": [
+                "heal",
+                "thy"
+              ],
+              "meaning": "健康的",
+              "example_en": "Drinking water is good and healthy.",
+              "example_zh": "喝水既好又健康。",
+              "tip": "health（健康）+ y，ea 发短音 /e/"
+            },
+            {
+              "word": "sweet",
+              "ipa": "/swiːt/",
+              "pos": "adj.",
+              "syllables": [
+                "sweet"
+              ],
+              "meaning": "含糖的；甜的",
+              "example_en": "These grapes are very sweet.",
+              "example_zh": "这些葡萄非常甜。",
+              "tip": "双写 ee 发 /iː/，别和 sweater（毛衣）混"
+            },
+            {
+              "word": "hot",
+              "ipa": "/hɒt/",
+              "pos": "adj.",
+              "syllables": [
+                "hot"
+              ],
+              "meaning": "辣的；辛辣的；热的",
+              "example_en": "Sichuan food is often very hot.",
+              "example_zh": "川菜通常非常辣。",
+              "tip": "在饮食单元里 hot 常表示“辣的”"
+            },
+            {
+              "word": "thirsty",
+              "ipa": "/ˈθɜːsti/",
+              "pos": "adj.",
+              "syllables": [
+                "thirs",
+                "ty"
+              ],
+              "meaning": "渴的；口渴的",
+              "example_en": "I am thirsty, I want some water.",
+              "example_zh": "我渴了，我想喝点水。",
+              "tip": "ir 发 /ɜː/，别和 thirty（三十）写混！多了个 s"
+            },
+            {
+              "word": "favourite",
+              "ipa": "/ˈfeɪvərɪt/",
+              "pos": "adj./n.",
+              "syllables": [
+                "fa",
+                "vou",
+                "rite"
+              ],
+              "meaning": "特别喜爱的",
+              "example_en": "What is your favourite food?",
+              "example_zh": "你最喜欢的食物是什么？",
+              "tip": "英式拼作 favourite，美式拼作 favorite，两者都对"
+            },
+            {
+              "word": "dance",
+              "ipa": "/dɑːns/",
+              "pos": "v./n.",
+              "syllables": [
+                "dance"
+              ],
+              "meaning": "跳舞",
+              "example_en": "She can sing and dance very well.",
+              "example_zh": "她唱歌跳舞都非常好。",
+              "tip": "加 ing 时去 e：dancing"
+            },
+            {
+              "word": "draw",
+              "ipa": "/drɔː/",
+              "pos": "v.",
+              "syllables": [
+                "draw"
+              ],
+              "meaning": "画",
+              "example_en": "I can draw cartoons in art class.",
+              "example_zh": "我能在美术课上画漫画。",
+              "tip": "aw 组合发 /ɔː/，如 saw、law"
+            },
+            {
+              "word": "cartoon",
+              "ipa": "/kɑːˈtuːn/",
+              "pos": "n.",
+              "syllables": [
+                "car",
+                "toon"
+              ],
+              "meaning": "漫画；动画片",
+              "example_en": "Children love watching funny cartoons.",
+              "example_zh": "孩子们喜欢看搞笑动画片。",
+              "tip": "car + toon，双写 oo 发 /uː/"
+            },
+            {
+              "word": "cook",
+              "ipa": "/kʊk/",
+              "pos": "v./n.",
+              "syllables": [
+                "cook"
+              ],
+              "meaning": "烹调；烹饪；厨师",
+              "example_en": "My dad can cook delicious noodles.",
+              "example_zh": "我爸爸会做美味的面条。",
+              "tip": "注意！cook 本身就是厨师，cooker 是厨具/锅"
+            },
+            {
+              "word": "swim",
+              "ipa": "/swɪm/",
+              "pos": "v.",
+              "syllables": [
+                "swim"
+              ],
+              "meaning": "游泳",
+              "example_en": "Can you swim in the pool?",
+              "example_zh": "你会在泳池里游泳吗？",
+              "tip": "加 ing 要双写 m：swimming"
+            },
+            {
+              "word": "speak",
+              "ipa": "/spiːk/",
+              "pos": "v.",
+              "syllables": [
+                "speak"
+              ],
+              "meaning": "会说；会讲（某种语言）",
+              "example_en": "The robot can speak English and Chinese.",
+              "example_zh": "这个机器人会说英语和中文。",
+              "tip": "说某种语言必用 speak，如 speak English"
+            }
+          ]
+        },
+        {
+          "id": "g5_u3",
+          "title": "Unit 3 房间布置与自然",
+          "topic": "方位介词与户外自然景观",
+          "words": [
+            {
+              "word": "clock",
+              "ipa": "/klɒk/",
+              "pos": "n.",
+              "syllables": [
+                "clock"
+              ],
+              "meaning": "时钟；钟",
+              "example_en": "There is a big clock on the wall.",
+              "example_zh": "墙上有一个大时钟。",
+              "tip": "cl + ock，和 block、sock 同韵"
+            },
+            {
+              "word": "plant",
+              "ipa": "/plɑːnt/",
+              "pos": "n./v.",
+              "syllables": [
+                "plant"
+              ],
+              "meaning": "植物；种植",
+              "example_en": "There are two green plants near the window.",
+              "example_zh": "窗户旁边有两盆绿色植物。",
+              "tip": "既可作名词“植物”，也可作动词“种植”"
+            },
+            {
+              "word": "bottle",
+              "ipa": "/ˈbɒtl/",
+              "pos": "n.",
+              "syllables": [
+                "bot",
+                "tle"
+              ],
+              "meaning": "瓶子",
+              "example_en": "There is a water bottle on the desk.",
+              "example_zh": "书桌上有一个水瓶。",
+              "tip": "中间双写 tt，结尾是 le"
+            },
+            {
+              "word": "bike",
+              "ipa": "/baɪk/",
+              "pos": "n.",
+              "syllables": [
+                "bike"
+              ],
+              "meaning": "自行车；脚踏车",
+              "example_en": "I ride my bike to the park.",
+              "example_zh": "我骑自行车去公园。",
+              "tip": "bicycle 的常用简写，i_e 发 /aɪ/"
+            },
+            {
+              "word": "photo",
+              "ipa": "/ˈfəʊtəʊ/",
+              "pos": "n.",
+              "syllables": [
+                "pho",
+                "to"
+              ],
+              "meaning": "照片；相片",
+              "example_en": "Look at this family photo.",
+              "example_zh": "看这张全家福照片。",
+              "tip": "注意复数直接加 s：photos（无生命不加 es）"
+            },
+            {
+              "word": "front",
+              "ipa": "/frʌnt/",
+              "pos": "n.",
+              "syllables": [
+                "front"
+              ],
+              "meaning": "正面；前面",
+              "example_en": "The dog is in front of the house.",
+              "example_zh": "小狗在房子前面。",
+              "tip": "高频短语 in front of（在……前面）"
+            },
+            {
+              "word": "between",
+              "ipa": "/bɪˈtwiːn/",
+              "pos": "prep.",
+              "syllables": [
+                "be",
+                "tween"
+              ],
+              "meaning": "在……中间",
+              "example_en": "The ball is between the two chairs.",
+              "example_zh": "球在两把椅子中间。",
+              "tip": "指在两者之间，双写 ee 发 /iː/"
+            },
+            {
+              "word": "above",
+              "ipa": "/əˈbʌv/",
+              "pos": "prep.",
+              "syllables": [
+                "a",
+                "bove"
+              ],
+              "meaning": "在（或向）……上面",
+              "example_en": "The picture is above the bed.",
+              "example_zh": "这幅画在床的上方。",
+              "tip": "指不接触物体的“在上方”，接触表面才用 on"
+            },
+            {
+              "word": "beside",
+              "ipa": "/bɪˈsaɪd/",
+              "pos": "prep.",
+              "syllables": [
+                "be",
+                "side"
+              ],
+              "meaning": "在旁边（附近）",
+              "example_en": "Sit beside me and read together.",
+              "example_zh": "坐在我旁边一起读书吧。",
+              "tip": "be + side（边）= 在旁边"
+            },
+            {
+              "word": "behind",
+              "ipa": "/bɪˈhaɪnd/",
+              "pos": "prep.",
+              "syllables": [
+                "be",
+                "hind"
+              ],
+              "meaning": "在（或向）……后面",
+              "example_en": "The cat is hiding behind the door.",
+              "example_zh": "小猫正藏在门后面。",
+              "tip": "be + hind，反义词 in front of"
+            },
+            {
+              "word": "forest",
+              "ipa": "/ˈfɒrɪst/",
+              "pos": "n.",
+              "syllables": [
+                "for",
+                "est"
+              ],
+              "meaning": "森林；林区",
+              "example_en": "Is there a forest in the nature park?",
+              "example_zh": "自然公园里有森林吗？",
+              "tip": "for + est，注意只有一个 r"
+            },
+            {
+              "word": "river",
+              "ipa": "/ˈrɪvər/",
+              "pos": "n.",
+              "syllables": [
+                "riv",
+                "er"
+              ],
+              "meaning": "河；江",
+              "example_en": "There is a clean river near the village.",
+              "example_zh": "村庄附近有一条清澈的河流。",
+              "tip": "riv + er，i 发短音 /ɪ/"
+            },
+            {
+              "word": "lake",
+              "ipa": "/leɪk/",
+              "pos": "n.",
+              "syllables": [
+                "lake"
+              ],
+              "meaning": "湖；湖泊",
+              "example_en": "Some white ducks are on the lake.",
+              "example_zh": "湖上有几只白鸭子。",
+              "tip": "a_e 开音节发 /eɪ/，和 cake 同韵"
+            },
+            {
+              "word": "mountain",
+              "ipa": "/ˈmaʊntən/",
+              "pos": "n.",
+              "syllables": [
+                "moun",
+                "tain"
+              ],
+              "meaning": "高山；山岳",
+              "example_en": "Let us climb the high mountain.",
+              "example_zh": "我们去爬这座高山吧。",
+              "tip": "moun + tain，ou 发 /aʊ/"
+            },
+            {
+              "word": "bridge",
+              "ipa": "/brɪdʒ/",
+              "pos": "n.",
+              "syllables": [
+                "bridge"
+              ],
+              "meaning": "桥",
+              "example_en": "There is an old stone bridge over the river.",
+              "example_zh": "河上有一座古老的石桥。",
+              "tip": "dge 发 /dʒ/，和 fridge（冰箱）同结尾"
+            },
+            {
+              "word": "village",
+              "ipa": "/ˈvɪlɪdʒ/",
+              "pos": "n.",
+              "syllables": [
+                "vil",
+                "lage"
+              ],
+              "meaning": "村庄；村镇",
+              "example_en": "The little village is quiet and green.",
+              "example_zh": "这个小村庄安静又翠绿。",
+              "tip": "中间双写 ll：vil + lage"
+            }
+          ]
+        },
+        {
+          "id": "g5_u4",
+          "title": "Unit 4 日常作息与频率",
+          "topic": "每日安排与频度副词",
+          "words": [
+            {
+              "word": "exercise",
+              "ipa": "/ˈeksəsaɪz/",
+              "pos": "n./v.",
+              "syllables": [
+                "ex",
+                "er",
+                "cise"
+              ],
+              "meaning": "活动；运动；锻炼",
+              "example_en": "We do morning exercises at eight.",
+              "example_zh": "我们八点做早操。",
+              "tip": "做早操用复数 do morning exercises；泛指锻炼不可数"
+            },
+            {
+              "word": "usually",
+              "ipa": "/ˈjuːʒuəli/",
+              "pos": "adv.",
+              "syllables": [
+                "u",
+                "su",
+                "al",
+                "ly"
+              ],
+              "meaning": "通常地；惯常地",
+              "example_en": "I usually get up at six thirty.",
+              "example_zh": "我通常六点半起床。",
+              "tip": "usual + ly，双写 ll"
+            },
+            {
+              "word": "always",
+              "ipa": "/ˈɔːlweɪz/",
+              "pos": "adv.",
+              "syllables": [
+                "al",
+                "ways"
+              ],
+              "meaning": "总是；一直",
+              "example_en": "He always finishes his homework on time.",
+              "example_zh": "他总是按时完成作业。",
+              "tip": "注意只有一个 l：al + ways，永远带 s"
+            },
+            {
+              "word": "often",
+              "ipa": "/ˈɒfn/",
+              "pos": "adv.",
+              "syllables": [
+                "of",
+                "ten"
+              ],
+              "meaning": "时常；常常",
+              "example_en": "We often play ping-pong after class.",
+              "example_zh": "我们课后经常打乒乓球。",
+              "tip": "字母 t 常不发音，但拼写不能漏"
+            },
+            {
+              "word": "sometimes",
+              "ipa": "/ˈsʌmtaɪmz/",
+              "pos": "adv.",
+              "syllables": [
+                "some",
+                "times"
+              ],
+              "meaning": "有时",
+              "example_en": "Sometimes I go shopping with my mom.",
+              "example_zh": "有时我和妈妈去购物。",
+              "tip": "some + times，末尾一定有 s"
+            },
+            {
+              "word": "clean",
+              "ipa": "/kliːn/",
+              "pos": "v./adj.",
+              "syllables": [
+                "clean"
+              ],
+              "meaning": "打扫；干净的",
+              "example_en": "I clean my room every Sunday.",
+              "example_zh": "我每周日打扫自己的房间。",
+              "tip": "ea 发长音 /iː/"
+            },
+            {
+              "word": "busy",
+              "ipa": "/ˈbɪzi/",
+              "pos": "adj.",
+              "syllables": [
+                "bus",
+                "y"
+              ],
+              "meaning": "忙的；忙碌的",
+              "example_en": "My mother is very busy on weekdays.",
+              "example_zh": "我妈妈工作日非常忙。",
+              "tip": "注意 u 在这里发 /ɪ/，别读成 /ʌ/"
+            },
+            {
+              "word": "start",
+              "ipa": "/stɑːt/",
+              "pos": "v.",
+              "syllables": [
+                "start"
+              ],
+              "meaning": "开始",
+              "example_en": "Our first class starts at eight o'clock.",
+              "example_zh": "我们的第一节课八点开始。",
+              "tip": "st + art，反义词 finish（完成）"
+            },
+            {
+              "word": "finish",
+              "ipa": "/ˈfɪnɪʃ/",
+              "pos": "v.",
+              "syllables": [
+                "fin",
+                "ish"
+              ],
+              "meaning": "完成；结束",
+              "example_en": "When do you finish class in the morning?",
+              "example_zh": "你们上午几点下课？",
+              "tip": "fin + ish，和 fish（鱼）别看混"
+            },
+            {
+              "word": "late",
+              "ipa": "/leɪt/",
+              "pos": "adj./adv.",
+              "syllables": [
+                "late"
+              ],
+              "meaning": "晚；迟",
+              "example_en": "Do not stay up too late at night.",
+              "example_zh": "晚上不要熬夜太晚。",
+              "tip": "反义词 early（早的）"
+            },
+            {
+              "word": "early",
+              "ipa": "/ˈɜːli/",
+              "pos": "adj./adv.",
+              "syllables": [
+                "ear",
+                "ly"
+              ],
+              "meaning": "早；提早",
+              "example_en": "Go to bed early and get up early.",
+              "example_zh": "早睡早起。",
+              "tip": "ear 在这里发 /ɜː/，和 learn（学习）同音"
+            },
+            {
+              "word": "sound",
+              "ipa": "/saʊnd/",
+              "pos": "v./n.",
+              "syllables": [
+                "sound"
+              ],
+              "meaning": "听起来好像；声音",
+              "example_en": "That sounds like a lot of fun!",
+              "example_zh": "那听起来真好玩！",
+              "tip": "ou 发 /aʊ/，口语常用 That sounds great!"
+            },
+            {
+              "word": "need",
+              "ipa": "/niːd/",
+              "pos": "v.",
+              "syllables": [
+                "need"
+              ],
+              "meaning": "需要",
+              "example_en": "You need a robot to help you.",
+              "example_zh": "你需要一个机器人来帮你。",
+              "tip": "双写 ee 发 /iː/"
+            },
+            {
+              "word": "walk",
+              "ipa": "/wɔːk/",
+              "pos": "v./n.",
+              "syllables": [
+                "walk"
+              ],
+              "meaning": "行走；散步",
+              "example_en": "Let us go for a walk after dinner.",
+              "example_zh": "晚饭后我们去散步吧。",
+              "tip": "字母 l 不发音！al 发 /ɔː/，和 talk 一样"
+            },
+            {
+              "word": "shop",
+              "ipa": "/ʃɒp/",
+              "pos": "v./n.",
+              "syllables": [
+                "shop"
+              ],
+              "meaning": "购物；商店",
+              "example_en": "My mom goes shopping on Sunday.",
+              "example_zh": "我妈妈周日去购物。",
+              "tip": "加 ing 要双写 p：go shopping"
+            },
+            {
+              "word": "win",
+              "ipa": "/wɪn/",
+              "pos": "v.",
+              "syllables": [
+                "win"
+              ],
+              "meaning": "获胜；赢",
+              "example_en": "I hope our class can win the game.",
+              "example_zh": "我希望我们班能赢得比赛。",
+              "tip": "加 ing 双写 n：winning，名词 winner（赢家）"
+            }
+          ]
+        },
+        {
+          "id": "g5_u5",
+          "title": "Unit 5 四季与月份",
+          "topic": "春夏秋冬与全年月份",
+          "words": [
+            {
+              "word": "spring",
+              "ipa": "/sprɪŋ/",
+              "pos": "n.",
+              "syllables": [
+                "spring"
+              ],
+              "meaning": "春天",
+              "example_en": "There are beautiful flowers in spring.",
+              "example_zh": "春天有美丽的花朵。",
+              "tip": "季节前用介词 in：in spring"
+            },
+            {
+              "word": "summer",
+              "ipa": "/ˈsʌmər/",
+              "pos": "n.",
+              "syllables": [
+                "sum",
+                "mer"
+              ],
+              "meaning": "夏天",
+              "example_en": "I like summer vacation very much.",
+              "example_zh": "我非常喜欢暑假。",
+              "tip": "中间双写 mm：sum + mer"
+            },
+            {
+              "word": "autumn",
+              "ipa": "/ˈɔːtəm/",
+              "pos": "n.",
+              "syllables": [
+                "au",
+                "tumn"
+              ],
+              "meaning": "秋天",
+              "example_en": "The leaves fall and fall in autumn.",
+              "example_zh": "秋天的树叶飘落下来。",
+              "tip": "结尾字母 n 不发音！美式也常说 fall"
+            },
+            {
+              "word": "winter",
+              "ipa": "/ˈwɪntər/",
+              "pos": "n.",
+              "syllables": [
+                "win",
+                "ter"
+              ],
+              "meaning": "冬天",
+              "example_en": "We can make a snowman in winter.",
+              "example_zh": "冬天我们可以堆雪人。",
+              "tip": "win + ter，和 window 前半部分相同"
+            },
+            {
+              "word": "season",
+              "ipa": "/ˈsiːzn/",
+              "pos": "n.",
+              "syllables": [
+                "sea",
+                "son"
+              ],
+              "meaning": "季节",
+              "example_en": "Which season do you like best?",
+              "example_zh": "你最喜欢哪个季节？",
+              "tip": "sea（大海）+ son（儿子）巧记拼写"
+            },
+            {
+              "word": "picnic",
+              "ipa": "/ˈpɪknɪk/",
+              "pos": "n.",
+              "syllables": [
+                "pic",
+                "nic"
+              ],
+              "meaning": "野餐",
+              "example_en": "Let us go on a picnic this Sunday.",
+              "example_zh": "这个周日我们去野餐吧。",
+              "tip": "pic + nic，两个 c 都发 /k/"
+            },
+            {
+              "word": "snowman",
+              "ipa": "/ˈsnəʊmæn/",
+              "pos": "n.",
+              "syllables": [
+                "snow",
+                "man"
+              ],
+              "meaning": "雪人",
+              "example_en": "Look at the cute snowman we made.",
+              "example_zh": "看我们堆的可爱雪人。",
+              "tip": "snow + man，复数是 snowmen"
+            },
+            {
+              "word": "January",
+              "ipa": "/ˈdʒænjuəri/",
+              "pos": "n.",
+              "syllables": [
+                "Jan",
+                "u",
+                "ar",
+                "y"
+              ],
+              "meaning": "一月",
+              "example_en": "New Year's Day is in January.",
+              "example_zh": "元旦在一月。",
+              "tip": "缩写 Jan.，月份首字母永远大写！"
+            },
+            {
+              "word": "February",
+              "ipa": "/ˈfebruəri/",
+              "pos": "n.",
+              "syllables": [
+                "Feb",
+                "ru",
+                "ar",
+                "y"
+              ],
+              "meaning": "二月",
+              "example_en": "Winter vacation is usually in February.",
+              "example_zh": "寒假通常在二月。",
+              "tip": "最易漏写第一个 r：Feb-ru-ar-y，缩写 Feb."
+            },
+            {
+              "word": "March",
+              "ipa": "/mɑːtʃ/",
+              "pos": "n.",
+              "syllables": [
+                "March"
+              ],
+              "meaning": "三月",
+              "example_en": "Tree Planting Day is in March.",
+              "example_zh": "植树节在三月。",
+              "tip": "缩写 Mar.，ar 发 /ɑː/"
+            },
+            {
+              "word": "April",
+              "ipa": "/ˈeɪprəl/",
+              "pos": "n.",
+              "syllables": [
+                "A",
+                "pril"
+              ],
+              "meaning": "四月",
+              "example_en": "We have a school trip in April.",
+              "example_zh": "我们四月有一次学校郊游。",
+              "tip": "缩写 Apr.，A 发 /eɪ/"
+            },
+            {
+              "word": "June",
+              "ipa": "/dʒuːn/",
+              "pos": "n.",
+              "syllables": [
+                "June"
+              ],
+              "meaning": "六月",
+              "example_en": "Children's Day is in June.",
+              "example_zh": "儿童节在六月。",
+              "tip": "缩写 Jun.，u_e 发 /uː/"
+            },
+            {
+              "word": "August",
+              "ipa": "/ˈɔːɡəst/",
+              "pos": "n.",
+              "syllables": [
+                "Au",
+                "gust"
+              ],
+              "meaning": "八月",
+              "example_en": "It is very hot in August.",
+              "example_zh": "八月份天气非常热。",
+              "tip": "缩写 Aug.，au 发 /ɔː/"
+            },
+            {
+              "word": "September",
+              "ipa": "/sepˈtembər/",
+              "pos": "n.",
+              "syllables": [
+                "Sep",
+                "tem",
+                "ber"
+              ],
+              "meaning": "九月",
+              "example_en": "Teachers' Day is in September.",
+              "example_zh": "教师节在九月。",
+              "tip": "缩写 Sept.，9–12 月都以 ber 结尾"
+            },
+            {
+              "word": "October",
+              "ipa": "/ɒkˈtəʊbər/",
+              "pos": "n.",
+              "syllables": [
+                "Oc",
+                "to",
+                "ber"
+              ],
+              "meaning": "十月",
+              "example_en": "China's National Day is in October.",
+              "example_zh": "中国国庆节在十月。",
+              "tip": "缩写 Oct.，三音节 Oc-to-ber"
+            },
+            {
+              "word": "December",
+              "ipa": "/dɪˈsembər/",
+              "pos": "n.",
+              "syllables": [
+                "De",
+                "cem",
+                "ber"
+              ],
+              "meaning": "十二月",
+              "example_en": "We have a winter party in December.",
+              "example_zh": "十二月我们有冬日联欢会。",
+              "tip": "缩写 Dec.，一年最后一个月"
+            }
+          ]
+        },
+        {
+          "id": "g5_u6",
+          "title": "Unit 6 序数词与规则",
+          "topic": "日期表达与公共礼仪",
+          "words": [
+            {
+              "word": "first",
+              "ipa": "/fɜːst/",
+              "pos": "num.",
+              "syllables": [
+                "first"
+              ],
+              "meaning": "第一（的）",
+              "example_en": "My birthday is on October first.",
+              "example_zh": "我的生日在十月一日。",
+              "tip": "缩写 1st，序数词前常加 the"
+            },
+            {
+              "word": "second",
+              "ipa": "/ˈsekənd/",
+              "pos": "num.",
+              "syllables": [
+                "sec",
+                "ond"
+              ],
+              "meaning": "第二（的）",
+              "example_en": "Our classroom is on the second floor.",
+              "example_zh": "我们的教室在二楼。",
+              "tip": "缩写 2nd，也可表示“秒”"
+            },
+            {
+              "word": "third",
+              "ipa": "/θɜːd/",
+              "pos": "num.",
+              "syllables": [
+                "third"
+              ],
+              "meaning": "第三（的）",
+              "example_en": "He won the third prize in the race.",
+              "example_zh": "他在赛跑中获得了三等奖。",
+              "tip": "缩写 3rd，ir 发 /ɜː/"
+            },
+            {
+              "word": "fourth",
+              "ipa": "/fɔːθ/",
+              "pos": "num.",
+              "syllables": [
+                "fourth"
+              ],
+              "meaning": "第四（的）",
+              "example_en": "The reading festival is on May fourth.",
+              "example_zh": "阅读节在五月四日。",
+              "tip": "four 直接加 th，缩写 4th"
+            },
+            {
+              "word": "fifth",
+              "ipa": "/fɪfθ/",
+              "pos": "num.",
+              "syllables": [
+                "fifth"
+              ],
+              "meaning": "第五（的）",
+              "example_en": "We are in the fifth grade now.",
+              "example_zh": "我们现在上五年级了。",
+              "tip": "five 把 ve 变 f 再加 th：fifth，缩写 5th"
+            },
+            {
+              "word": "twelfth",
+              "ipa": "/twelfθ/",
+              "pos": "num.",
+              "syllables": [
+                "twelfth"
+              ],
+              "meaning": "第十二（的）",
+              "example_en": "Tree Planting Day is on March twelfth.",
+              "example_zh": "植树节在三月十二日。",
+              "tip": "twelve 把 ve 变 f 再加 th，最易漏写字母 f！"
+            },
+            {
+              "word": "twentieth",
+              "ipa": "/ˈtwentiəθ/",
+              "pos": "num.",
+              "syllables": [
+                "twen",
+                "ti",
+                "eth"
+              ],
+              "meaning": "第二十（的）",
+              "example_en": "Today is April twentieth.",
+              "example_zh": "今天是四月二十日。",
+              "tip": "twenty 变 y 为 ie 再加 th：twentieth"
+            },
+            {
+              "word": "mine",
+              "ipa": "/maɪn/",
+              "pos": "pron.",
+              "syllables": [
+                "mine"
+              ],
+              "meaning": "我的（名词性物主代词）",
+              "example_en": "The yellow picture is mine.",
+              "example_zh": "那幅黄色的画是我的。",
+              "tip": "相当于 my + 名词，后面不再接名词"
+            },
+            {
+              "word": "yours",
+              "ipa": "/jɔːz/",
+              "pos": "pron.",
+              "syllables": [
+                "yours"
+              ],
+              "meaning": "你（们）的",
+              "example_en": "Is this blue water bottle yours?",
+              "example_zh": "这个蓝色水瓶是你的吗？",
+              "tip": "相当于 your + 名词"
+            },
+            {
+              "word": "ours",
+              "ipa": "/aʊəz/",
+              "pos": "pron.",
+              "syllables": [
+                "ours"
+              ],
+              "meaning": "我们的",
+              "example_en": "These storybooks are all ours.",
+              "example_zh": "这些故事书全都是我们的。",
+              "tip": "相当于 our + 名词"
+            },
+            {
+              "word": "theirs",
+              "ipa": "/ðeəz/",
+              "pos": "pron.",
+              "syllables": [
+                "theirs"
+              ],
+              "meaning": "他们的；她们的",
+              "example_en": "The red kites are theirs.",
+              "example_zh": "那些红风筝是他们的。",
+              "tip": "相当于 their + 名词"
+            },
+            {
+              "word": "climbing",
+              "ipa": "/ˈklaɪmɪŋ/",
+              "pos": "v.",
+              "syllables": [
+                "climb",
+                "ing"
+              ],
+              "meaning": "（正在）攀登；攀爬",
+              "example_en": "The monkeys are climbing the tree.",
+              "example_zh": "猴子们正在爬树。",
+              "tip": "climb 里的字母 b 不发音！但拼写必带 b"
+            },
+            {
+              "word": "eating",
+              "ipa": "/ˈiːtɪŋ/",
+              "pos": "v.",
+              "syllables": [
+                "eat",
+                "ing"
+              ],
+              "meaning": "（正在）吃",
+              "example_en": "The pandas are eating fresh bamboo.",
+              "example_zh": "熊猫们正在吃新鲜竹子。",
+              "tip": "直接加 ing 表示现在进行时"
+            },
+            {
+              "word": "sleeping",
+              "ipa": "/ˈsliːpɪŋ/",
+              "pos": "v.",
+              "syllables": [
+                "sleep",
+                "ing"
+              ],
+              "meaning": "（正在）睡觉",
+              "example_en": "Be quiet, the baby is sleeping.",
+              "example_zh": "安静，小宝宝正在睡觉。",
+              "tip": "sleep 直接加 ing"
+            },
+            {
+              "word": "keep",
+              "ipa": "/kiːp/",
+              "pos": "v.",
+              "syllables": [
+                "keep"
+              ],
+              "meaning": "保持某种状态",
+              "example_en": "Keep your desk clean every day.",
+              "example_zh": "每天保持你的课桌整洁。",
+              "tip": "常考标语：Keep to the right（靠右行）"
+            },
+            {
+              "word": "turn",
+              "ipa": "/tɜːn/",
+              "pos": "n./v.",
+              "syllables": [
+                "turn"
+              ],
+              "meaning": "顺序；轮流；转弯",
+              "example_en": "Please take turns to get on the bus.",
+              "example_zh": "请按顺序轮流上公交车。",
+              "tip": "短语 take turns 表示“按顺序来”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pep_grade6",
+      "title": "人教版 PEP 六年级英语（上+下册）",
+      "grade": "六年级",
+      "edition": "人教版 PEP",
+      "subtitle": "六年级全册 6 大主题单元 · 96 个必背核心词（小升初高频）",
+      "units": [
+        {
+          "id": "g6_u1",
+          "title": "Unit 1 地点问路与交通",
+          "topic": "城市建筑与出行方式",
+          "words": [
+            {
+              "word": "science",
+              "ipa": "/ˈsaɪəns/",
+              "pos": "n.",
+              "syllables": [
+                "sci",
+                "ence"
+              ],
+              "meaning": "科学",
+              "example_en": "Where is the science museum?",
+              "example_zh": "科学博物馆在哪里？",
+              "tip": "sc + ience，别漏掉字母 c"
+            },
+            {
+              "word": "museum",
+              "ipa": "/mjuˈziːəm/",
+              "pos": "n.",
+              "syllables": [
+                "mu",
+                "se",
+                "um"
+              ],
+              "meaning": "博物馆",
+              "example_en": "We visited the history museum yesterday.",
+              "example_zh": "我们昨天参观了历史博物馆。",
+              "tip": "mu + se + um，三音节拼写超稳"
+            },
+            {
+              "word": "bookstore",
+              "ipa": "/ˈbʊkstɔːr/",
+              "pos": "n.",
+              "syllables": [
+                "book",
+                "store"
+              ],
+              "meaning": "书店",
+              "example_en": "I want to buy a dictionary in the bookstore.",
+              "example_zh": "我想去书店买一本词典。",
+              "tip": "book（书）+ store（商店）"
+            },
+            {
+              "word": "cinema",
+              "ipa": "/ˈsɪnəmə/",
+              "pos": "n.",
+              "syllables": [
+                "cin",
+                "e",
+                "ma"
+              ],
+              "meaning": "电影院",
+              "example_en": "The cinema is next to the park.",
+              "example_zh": "电影院紧挨着公园。",
+              "tip": "cin + e + ma，c 在 i 前发 /s/"
+            },
+            {
+              "word": "hospital",
+              "ipa": "/ˈhɒspɪtl/",
+              "pos": "n.",
+              "syllables": [
+                "hos",
+                "pi",
+                "tal"
+              ],
+              "meaning": "医院",
+              "example_en": "Turn left at the hospital.",
+              "example_zh": "在医院那里向左转。",
+              "tip": "hos + pi + tal，结尾是 al 不是 le"
+            },
+            {
+              "word": "crossing",
+              "ipa": "/ˈkrɒsɪŋ/",
+              "pos": "n.",
+              "syllables": [
+                "cross",
+                "ing"
+              ],
+              "meaning": "十字路口",
+              "example_en": "Turn right at the second crossing.",
+              "example_zh": "在第二个十字路口向右转。",
+              "tip": "cross（穿过）+ ing，双写 ss"
+            },
+            {
+              "word": "straight",
+              "ipa": "/streɪt/",
+              "pos": "adv./adj.",
+              "syllables": [
+                "straight"
+              ],
+              "meaning": "笔直地；直的",
+              "example_en": "Go straight for five minutes.",
+              "example_zh": "直走五分钟。",
+              "tip": "高频必考短语 go straight！gh 不发音但必写"
+            },
+            {
+              "word": "subway",
+              "ipa": "/ˈsʌbweɪ/",
+              "pos": "n.",
+              "syllables": [
+                "sub",
+                "way"
+              ],
+              "meaning": "地铁",
+              "example_en": "My mother goes to work by subway.",
+              "example_zh": "我妈妈坐地铁去上班。",
+              "tip": "sub（地下）+ way（路），by subway 不加 the"
+            },
+            {
+              "word": "train",
+              "ipa": "/treɪn/",
+              "pos": "n.",
+              "syllables": [
+                "train"
+              ],
+              "meaning": "火车",
+              "example_en": "We will go to Shanghai by train.",
+              "example_zh": "我们将坐火车去上海。",
+              "tip": "ai 组合发 /eɪ/，如 rain、wait"
+            },
+            {
+              "word": "plane",
+              "ipa": "/pleɪn/",
+              "pos": "n.",
+              "syllables": [
+                "plane"
+              ],
+              "meaning": "飞机",
+              "example_en": "Traveling by plane is very fast.",
+              "example_zh": "坐飞机旅行非常快。",
+              "tip": "别和 plan（计划）写混，多了尾字母 e"
+            },
+            {
+              "word": "ship",
+              "ipa": "/ʃɪp/",
+              "pos": "n.",
+              "syllables": [
+                "ship"
+              ],
+              "meaning": "（大）船；轮船",
+              "example_en": "A big ship is sailing on the sea.",
+              "example_zh": "一艘大轮船正在海上航行。",
+              "tip": "i 发短音 /ɪ/，别和 sheep（绵羊）读混"
+            },
+            {
+              "word": "taxi",
+              "ipa": "/ˈtæksi/",
+              "pos": "n.",
+              "syllables": [
+                "tax",
+                "i"
+              ],
+              "meaning": "出租汽车",
+              "example_en": "Let us take a taxi to the station.",
+              "example_zh": "我们打车去车站吧。",
+              "tip": "音译词“的士”"
+            },
+            {
+              "word": "traffic",
+              "ipa": "/ˈtræfɪk/",
+              "pos": "n.",
+              "syllables": [
+                "traf",
+                "fic"
+              ],
+              "meaning": "交通",
+              "example_en": "Always pay attention to the traffic lights.",
+              "example_zh": "一定要注意交通信号灯。",
+              "tip": "双写 ff：traf + fic"
+            },
+            {
+              "word": "slow",
+              "ipa": "/sləʊ/",
+              "pos": "adj./v.",
+              "syllables": [
+                "slow"
+              ],
+              "meaning": "慢的；放慢",
+              "example_en": "Slow down and stop at a yellow light.",
+              "example_zh": "黄灯亮时减速并停下。",
+              "tip": "ow 发 /əʊ/，短语 slow down（慢下来）"
+            },
+            {
+              "word": "stop",
+              "ipa": "/stɒp/",
+              "pos": "v./n.",
+              "syllables": [
+                "stop"
+              ],
+              "meaning": "停下；车站",
+              "example_en": "Stop and wait at a red light.",
+              "example_zh": "红灯停，等一等。",
+              "tip": "过去式和 ing 要双写 p：stopped / stopping"
+            },
+            {
+              "word": "helmet",
+              "ipa": "/ˈhelmɪt/",
+              "pos": "n.",
+              "syllables": [
+                "hel",
+                "met"
+              ],
+              "meaning": "头盔",
+              "example_en": "People on bikes must wear a helmet.",
+              "example_zh": "骑车的人必须戴头盔。",
+              "tip": "hel + met，交通安全必考词"
+            }
+          ]
+        },
+        {
+          "id": "g6_u2",
+          "title": "Unit 2 周末计划与书刊",
+          "topic": "将来时间与阅读物品",
+          "words": [
+            {
+              "word": "visit",
+              "ipa": "/ˈvɪzɪt/",
+              "pos": "v.",
+              "syllables": [
+                "vis",
+                "it"
+              ],
+              "meaning": "拜访；参观",
+              "example_en": "I am going to visit my grandparents.",
+              "example_zh": "我打算去看望爷爷奶奶。",
+              "tip": "vis + it，名词 visitor（游客）"
+            },
+            {
+              "word": "film",
+              "ipa": "/fɪlm/",
+              "pos": "n.",
+              "syllables": [
+                "film"
+              ],
+              "meaning": "电影",
+              "example_en": "Let us see a film tonight.",
+              "example_zh": "我们今晚去看场电影吧。",
+              "tip": "短语 see a film（看电影）"
+            },
+            {
+              "word": "trip",
+              "ipa": "/trɪp/",
+              "pos": "n.",
+              "syllables": [
+                "trip"
+              ],
+              "meaning": "旅行；短途出行",
+              "example_en": "Have a good time on your trip!",
+              "example_zh": "祝你旅途愉快！",
+              "tip": "短语 take a trip（去旅行）"
+            },
+            {
+              "word": "supermarket",
+              "ipa": "/ˈsuːpəmɑːkɪt/",
+              "pos": "n.",
+              "syllables": [
+                "su",
+                "per",
+                "mar",
+                "ket"
+              ],
+              "meaning": "超市",
+              "example_en": "Mom buys fresh fruit at the supermarket.",
+              "example_zh": "妈妈在超市买新鲜水果。",
+              "tip": "super（超级）+ market（市场）"
+            },
+            {
+              "word": "tonight",
+              "ipa": "/təˈnaɪt/",
+              "pos": "adv./n.",
+              "syllables": [
+                "to",
+                "night"
+              ],
+              "meaning": "在今晚",
+              "example_en": "What are you going to do tonight?",
+              "example_zh": "你今晚打算做什么？",
+              "tip": "to + night（夜晚），前面不加 in/at"
+            },
+            {
+              "word": "tomorrow",
+              "ipa": "/təˈmɒrəʊ/",
+              "pos": "adv./n.",
+              "syllables": [
+                "to",
+                "mor",
+                "row"
+              ],
+              "meaning": "明天",
+              "example_en": "We will have a picnic tomorrow.",
+              "example_zh": "我们明天要去野餐。",
+              "tip": "一个 m 两个 r：to-mor-row，高频拼写坑！"
+            },
+            {
+              "word": "dictionary",
+              "ipa": "/ˈdɪkʃənri/",
+              "pos": "n.",
+              "syllables": [
+                "dic",
+                "tion",
+                "ar",
+                "y"
+              ],
+              "meaning": "词典；字典",
+              "example_en": "Look up the new word in your dictionary.",
+              "example_zh": "在词典里查一下这个新单词。",
+              "tip": "dic + tion + ary，复数变 y 为 ies：dictionaries"
+            },
+            {
+              "word": "comic",
+              "ipa": "/ˈkɒmɪk/",
+              "pos": "adj./n.",
+              "syllables": [
+                "com",
+                "ic"
+              ],
+              "meaning": "滑稽的；连环画",
+              "example_en": "He has lots of comic books.",
+              "example_zh": "他有很多连环画册。",
+              "tip": "短语 comic book（连环画册）"
+            },
+            {
+              "word": "postcard",
+              "ipa": "/ˈpəʊstkɑːd/",
+              "pos": "n.",
+              "syllables": [
+                "post",
+                "card"
+              ],
+              "meaning": "明信片",
+              "example_en": "I sent a postcard to my pen pal.",
+              "example_zh": "我给我的笔友寄了一张明信片。",
+              "tip": "post（邮寄）+ card（卡片）"
+            },
+            {
+              "word": "lesson",
+              "ipa": "/ˈlesn/",
+              "pos": "n.",
+              "syllables": [
+                "les",
+                "son"
+              ],
+              "meaning": "课；一节课",
+              "example_en": "I have an art lesson on Sunday.",
+              "example_zh": "我周日有一节美术课。",
+              "tip": "双写 ss，别和 listen（听）写混"
+            },
+            {
+              "word": "space",
+              "ipa": "/speɪs/",
+              "pos": "n.",
+              "syllables": [
+                "space"
+              ],
+              "meaning": "太空；空间",
+              "example_en": "We saw a great film about space travel.",
+              "example_zh": "我们看了一部很棒的太空旅行电影。",
+              "tip": "sp + ace，a_e 发 /eɪ/"
+            },
+            {
+              "word": "travel",
+              "ipa": "/ˈtrævl/",
+              "pos": "v./n.",
+              "syllables": [
+                "trav",
+                "el"
+              ],
+              "meaning": "（尤指长途）旅行",
+              "example_en": "My family likes to travel in summer.",
+              "example_zh": "我们全家喜欢在夏天旅行。",
+              "tip": "trav + el，结尾是 el 不是 le"
+            },
+            {
+              "word": "half",
+              "ipa": "/hɑːf/",
+              "pos": "n./det.",
+              "syllables": [
+                "half"
+              ],
+              "meaning": "一半",
+              "example_en": "It is half price on Tuesday!",
+              "example_zh": "星期二半价！",
+              "tip": "字母 l 不发音！复数是 halves"
+            },
+            {
+              "word": "price",
+              "ipa": "/praɪs/",
+              "pos": "n.",
+              "syllables": [
+                "price"
+              ],
+              "meaning": "价格",
+              "example_en": "What is the price of this storybook?",
+              "example_zh": "这本故事书的价格是多少？",
+              "tip": "p + rice（米饭），记成“大米的价格”"
+            },
+            {
+              "word": "together",
+              "ipa": "/təˈɡeðər/",
+              "pos": "adv.",
+              "syllables": [
+                "to",
+                "geth",
+                "er"
+              ],
+              "meaning": "一起",
+              "example_en": "My family will get together for dinner.",
+              "example_zh": "我们一家人将聚在一起吃晚饭。",
+              "tip": "巧记：to + get + her（去接她→在一起）"
+            },
+            {
+              "word": "poem",
+              "ipa": "/ˈpəʊɪm/",
+              "pos": "n.",
+              "syllables": [
+                "po",
+                "em"
+              ],
+              "meaning": "诗；诗歌",
+              "example_en": "She wrote a short poem about the moon.",
+              "example_zh": "她写了一首关于月亮的短诗。",
+              "tip": "po + em，注意读成两个音节"
+            }
+          ]
+        },
+        {
+          "id": "g6_u3",
+          "title": "Unit 3 爱好与职业梦想",
+          "topic": "兴趣特长与常见职业",
+          "words": [
+            {
+              "word": "hobby",
+              "ipa": "/ˈhɒbi/",
+              "pos": "n.",
+              "syllables": [
+                "hob",
+                "by"
+              ],
+              "meaning": "业余爱好",
+              "example_en": "What are your hobbies?",
+              "example_zh": "你的爱好是什么？",
+              "tip": "双写 bb，复数变 y 为 ies：hobbies"
+            },
+            {
+              "word": "puzzle",
+              "ipa": "/ˈpʌzl/",
+              "pos": "n.",
+              "syllables": [
+                "puz",
+                "zle"
+              ],
+              "meaning": "谜；拼图游戏",
+              "example_en": "John likes doing word puzzles.",
+              "example_zh": "约翰喜欢猜字谜。",
+              "tip": "双写 zz：do word puzzles（猜字谜）"
+            },
+            {
+              "word": "hiking",
+              "ipa": "/ˈhaɪkɪŋ/",
+              "pos": "n.",
+              "syllables": [
+                "hi",
+                "king"
+              ],
+              "meaning": "远足；徒步旅行",
+              "example_en": "My father often goes hiking on weekends.",
+              "example_zh": "我爸爸周末经常去远足。",
+              "tip": "hike 去 e 加 ing，短语 go hiking"
+            },
+            {
+              "word": "factory",
+              "ipa": "/ˈfæktri/",
+              "pos": "n.",
+              "syllables": [
+                "fac",
+                "to",
+                "ry"
+              ],
+              "meaning": "工厂",
+              "example_en": "His uncle is a factory worker.",
+              "example_zh": "他的叔叔是一名工厂工人。",
+              "tip": "复数变 y 为 ies：factories"
+            },
+            {
+              "word": "worker",
+              "ipa": "/ˈwɜːkər/",
+              "pos": "n.",
+              "syllables": [
+                "work",
+                "er"
+              ],
+              "meaning": "工人",
+              "example_en": "Every worker works hard for our city.",
+              "example_zh": "每位工人都为我们的城市辛勤工作。",
+              "tip": "work（工作）+ er（人）"
+            },
+            {
+              "word": "postman",
+              "ipa": "/ˈpəʊstmən/",
+              "pos": "n.",
+              "syllables": [
+                "post",
+                "man"
+              ],
+              "meaning": "邮递员",
+              "example_en": "The postman sends letters every day.",
+              "example_zh": "邮递员每天送信。",
+              "tip": "post + man，复数变 men：postmen"
+            },
+            {
+              "word": "businessman",
+              "ipa": "/ˈbɪznəsmæn/",
+              "pos": "n.",
+              "syllables": [
+                "busi",
+                "ness",
+                "man"
+              ],
+              "meaning": "商人；企业家",
+              "example_en": "My father is a busy businessman.",
+              "example_zh": "我爸爸是一位忙碌的商人。",
+              "tip": "business（商业）+ man，复数是 businessmen"
+            },
+            {
+              "word": "police officer",
+              "ipa": "/pəˈliːs ˈɒfɪsər/",
+              "pos": "n.",
+              "syllables": [
+                "po",
+                "lice",
+                "of",
+                "fi",
+                "cer"
+              ],
+              "meaning": "警察",
+              "example_en": "The police officer helps lost children.",
+              "example_zh": "警察帮助迷路的孩子。",
+              "tip": "police + officer，中性表达男女警察都能用"
+            },
+            {
+              "word": "fisherman",
+              "ipa": "/ˈfɪʃəmən/",
+              "pos": "n.",
+              "syllables": [
+                "fish",
+                "er",
+                "man"
+              ],
+              "meaning": "渔民",
+              "example_en": "The fisherman works at sea.",
+              "example_zh": "这位渔民在海上工作。",
+              "tip": "fish + er + man，复数 fishermen"
+            },
+            {
+              "word": "scientist",
+              "ipa": "/ˈsaɪəntɪst/",
+              "pos": "n.",
+              "syllables": [
+                "sci",
+                "en",
+                "tist"
+              ],
+              "meaning": "科学家",
+              "example_en": "I want to be a scientist in the future.",
+              "example_zh": "我将来想成为一名科学家。",
+              "tip": "由 science 变形而来，ist 常表示“……家”"
+            },
+            {
+              "word": "pilot",
+              "ipa": "/ˈpaɪlət/",
+              "pos": "n.",
+              "syllables": [
+                "pi",
+                "lot"
+              ],
+              "meaning": "飞行员",
+              "example_en": "My cousin is a pilot on a rescue plane.",
+              "example_zh": "我表哥是救援飞机的飞行员。",
+              "tip": "pi + lot，i 发 /aɪ/"
+            },
+            {
+              "word": "coach",
+              "ipa": "/kəʊtʃ/",
+              "pos": "n.",
+              "syllables": [
+                "coach"
+              ],
+              "meaning": "教练",
+              "example_en": "He works in a gym as a basketball coach.",
+              "example_zh": "他在体育馆当篮球教练。",
+              "tip": "oa 发 /əʊ/，复数加 es：coaches"
+            },
+            {
+              "word": "reporter",
+              "ipa": "/rɪˈpɔːtər/",
+              "pos": "n.",
+              "syllables": [
+                "re",
+                "por",
+                "ter"
+              ],
+              "meaning": "记者",
+              "example_en": "She is good at writing and wants to be a reporter.",
+              "example_zh": "她擅长写作，想成为一名记者。",
+              "tip": "report（报道）+ er"
+            },
+            {
+              "word": "secretary",
+              "ipa": "/ˈsekrətri/",
+              "pos": "n.",
+              "syllables": [
+                "sec",
+                "re",
+                "tar",
+                "y"
+              ],
+              "meaning": "秘书",
+              "example_en": "A secretary can type very quickly.",
+              "example_zh": "秘书打字非常快。",
+              "tip": "sec + re + tary，注意中间是 re 不是 er"
+            },
+            {
+              "word": "university",
+              "ipa": "/ˌjuːnɪˈvɜːsəti/",
+              "pos": "n.",
+              "syllables": [
+                "u",
+                "ni",
+                "ver",
+                "si",
+                "ty"
+              ],
+              "meaning": "大学",
+              "example_en": "My aunt teaches at a university.",
+              "example_zh": "我阿姨在一所大学教书。",
+              "tip": "前面用 a university（不是 an），因首音是辅音 /j/！"
+            },
+            {
+              "word": "country",
+              "ipa": "/ˈkʌntri/",
+              "pos": "n.",
+              "syllables": [
+                "coun",
+                "try"
+              ],
+              "meaning": "国家；乡村",
+              "example_en": "He often goes to other countries.",
+              "example_zh": "他经常去其他国家。",
+              "tip": "ou 发 /ʌ/，复数变 y 为 ies：countries"
+            }
+          ]
+        },
+        {
+          "id": "g6_u4",
+          "title": "Unit 4 情绪表达与建议",
+          "topic": "喜怒哀乐与暖心安慰",
+          "words": [
+            {
+              "word": "angry",
+              "ipa": "/ˈæŋɡri/",
+              "pos": "adj.",
+              "syllables": [
+                "an",
+                "gry"
+              ],
+              "meaning": "生气的",
+              "example_en": "The cat is angry with the mice.",
+              "example_zh": "猫对老鼠很生气。",
+              "tip": "短语 be angry with sb.，别和 hungry（饿的）混"
+            },
+            {
+              "word": "afraid",
+              "ipa": "/əˈfreɪd/",
+              "pos": "adj.",
+              "syllables": [
+                "a",
+                "fraid"
+              ],
+              "meaning": "害怕的",
+              "example_en": "Do not be afraid of making mistakes.",
+              "example_zh": "不要害怕犯错误。",
+              "tip": "短语 be afraid of（害怕……）"
+            },
+            {
+              "word": "sad",
+              "ipa": "/sæd/",
+              "pos": "adj.",
+              "syllables": [
+                "sad"
+              ],
+              "meaning": "难过的；伤心的",
+              "example_en": "Sarah is sad because her cat is ill.",
+              "example_zh": "萨拉很难过，因为她的猫生病了。",
+              "tip": "比较级双写 d：sadder"
+            },
+            {
+              "word": "worried",
+              "ipa": "/ˈwʌrid/",
+              "pos": "adj.",
+              "syllables": [
+                "wor",
+                "ried"
+              ],
+              "meaning": "担心的；发愁的",
+              "example_en": "Do not be worried, we can help you.",
+              "example_zh": "别担心，我们可以帮你。",
+              "tip": "worry 去 y 变 ied，短语 be worried about"
+            },
+            {
+              "word": "happy",
+              "ipa": "/ˈhæpi/",
+              "pos": "adj.",
+              "syllables": [
+                "hap",
+                "py"
+              ],
+              "meaning": "高兴的；快乐的",
+              "example_en": "Everyone feels happy on Children's Day.",
+              "example_zh": "儿童节每个人心里都很快乐。",
+              "tip": "双写 pp，反义词 sad"
+            },
+            {
+              "word": "ill",
+              "ipa": "/ɪl/",
+              "pos": "adj.",
+              "syllables": [
+                "ill"
+              ],
+              "meaning": "有病；不舒服",
+              "example_en": "My father is ill, he should see a doctor.",
+              "example_zh": "我爸爸生病了，他应该去看医生。",
+              "tip": "双写 ll，常在 be 动词后作表语"
+            },
+            {
+              "word": "wrong",
+              "ipa": "/rɒŋ/",
+              "pos": "adj.",
+              "syllables": [
+                "wrong"
+              ],
+              "meaning": "有毛病；错误的",
+              "example_en": "What is wrong with you today?",
+              "example_zh": "你今天怎么了？",
+              "tip": "首字母 w 不发音！和 write 一样"
+            },
+            {
+              "word": "should",
+              "ipa": "/ʃʊd/",
+              "pos": "modal v.",
+              "syllables": [
+                "should"
+              ],
+              "meaning": "应该",
+              "example_en": "You should do more exercise.",
+              "example_zh": "你应该多做运动。",
+              "tip": "情态动词，后面直接接动词原形，l 不发音"
+            },
+            {
+              "word": "feel",
+              "ipa": "/fiːl/",
+              "pos": "v.",
+              "syllables": [
+                "feel"
+              ],
+              "meaning": "觉得；感到",
+              "example_en": "How does your sister feel now?",
+              "example_zh": "你姐姐现在感觉怎么样？",
+              "tip": "过去式是不规则变化：felt"
+            },
+            {
+              "word": "well",
+              "ipa": "/wel/",
+              "pos": "adj./adv.",
+              "syllables": [
+                "well"
+              ],
+              "meaning": "健康；身体好；好",
+              "example_en": "Drink warm water and you will feel well soon.",
+              "example_zh": "喝点温水，你很快就会好起来的。",
+              "tip": "形容身体好时，well 是形容词"
+            },
+            {
+              "word": "breath",
+              "ipa": "/breθ/",
+              "pos": "n.",
+              "syllables": [
+                "breath"
+              ],
+              "meaning": "呼吸",
+              "example_en": "Take a deep breath and count to ten.",
+              "example_zh": "深深吸一口气，数到十。",
+              "tip": "高频必背句：take a deep breath（深呼吸）"
+            },
+            {
+              "word": "deep",
+              "ipa": "/diːp/",
+              "pos": "adj.",
+              "syllables": [
+                "deep"
+              ],
+              "meaning": "深的",
+              "example_en": "The river is too deep to swim in.",
+              "example_zh": "这条河太深了不能游泳。",
+              "tip": "双写 ee 发 /iː/"
+            },
+            {
+              "word": "count",
+              "ipa": "/kaʊnt/",
+              "pos": "v.",
+              "syllables": [
+                "count"
+              ],
+              "meaning": "数数",
+              "example_en": "Let us count from one to ten.",
+              "example_zh": "让我们从一数到十。",
+              "tip": "ou 发 /aʊ/，短语 count to ten"
+            },
+            {
+              "word": "hurt",
+              "ipa": "/hɜːt/",
+              "pos": "v.",
+              "syllables": [
+                "hurt"
+              ],
+              "meaning": "（使）受伤；疼痛",
+              "example_en": "Do not hurt the little ants.",
+              "example_zh": "不要伤害小蚂蚁。",
+              "tip": "过去式和原形同形：hurt → hurt"
+            },
+            {
+              "word": "stuck",
+              "ipa": "/stʌk/",
+              "pos": "adj.",
+              "syllables": [
+                "stuck"
+              ],
+              "meaning": "陷住；无法移动",
+              "example_en": "Robin is stuck in the mud.",
+              "example_zh": "罗宾陷在泥里了。",
+              "tip": "st + uck，短语 be stuck in"
+            },
+            {
+              "word": "pull",
+              "ipa": "/pʊl/",
+              "pos": "v.",
+              "syllables": [
+                "pull"
+              ],
+              "meaning": "拉；拽",
+              "example_en": "The ants pull Robin out of the mud.",
+              "example_zh": "蚂蚁们把罗宾从泥里拉了出来。",
+              "tip": "反义词 push（推），短语 pull out of"
+            }
+          ]
+        },
+        {
+          "id": "g6_u5",
+          "title": "Unit 5 比较级与特征",
+          "topic": "小升初必考形容词比较级",
+          "words": [
+            {
+              "word": "younger",
+              "ipa": "/ˈjʌŋɡər/",
+              "pos": "adj.",
+              "syllables": [
+                "young",
+                "er"
+              ],
+              "meaning": "更年轻的",
+              "example_en": "My sister is two years younger than me.",
+              "example_zh": "我妹妹比我小两岁。",
+              "tip": "young 直接加 er，反义词 older"
+            },
+            {
+              "word": "older",
+              "ipa": "/ˈəʊldər/",
+              "pos": "adj.",
+              "syllables": [
+                "old",
+                "er"
+              ],
+              "meaning": "更年长的；更旧的",
+              "example_en": "Who is older, Zhang Peng or John?",
+              "example_zh": "张鹏和约翰谁年纪更大？",
+              "tip": "old 直接加 er，比较句必备词 than"
+            },
+            {
+              "word": "taller",
+              "ipa": "/ˈtɔːlər/",
+              "pos": "adj.",
+              "syllables": [
+                "tall",
+                "er"
+              ],
+              "meaning": "更高的",
+              "example_en": "That dinosaur is taller than both of us.",
+              "example_zh": "那只恐龙比我们俩加起来还高。",
+              "tip": "tall 直接加 er"
+            },
+            {
+              "word": "shorter",
+              "ipa": "/ˈʃɔːtər/",
+              "pos": "adj.",
+              "syllables": [
+                "short",
+                "er"
+              ],
+              "meaning": "更矮的；更短的",
+              "example_en": "My shadow gets shorter at noon.",
+              "example_zh": "中午我的影子变得更短了。",
+              "tip": "short 直接加 er"
+            },
+            {
+              "word": "longer",
+              "ipa": "/ˈlɒŋɡər/",
+              "pos": "adj.",
+              "syllables": [
+                "long",
+                "er"
+              ],
+              "meaning": "更长的",
+              "example_en": "Your hair is longer than mine.",
+              "example_zh": "你的头发比我的更长。",
+              "tip": "注意读音里 g 要发音 /ˈlɒŋɡə/"
+            },
+            {
+              "word": "thinner",
+              "ipa": "/ˈθɪnər/",
+              "pos": "adj.",
+              "syllables": [
+                "thin",
+                "ner"
+              ],
+              "meaning": "更瘦的",
+              "example_en": "You look thinner than before.",
+              "example_zh": "你看起来比以前更瘦了。",
+              "tip": "重读闭音节双写 n 再加 er：thinner！"
+            },
+            {
+              "word": "heavier",
+              "ipa": "/ˈheviər/",
+              "pos": "adj.",
+              "syllables": [
+                "heav",
+                "i",
+                "er"
+              ],
+              "meaning": "更重的",
+              "example_en": "An elephant is much heavier than a monkey.",
+              "example_zh": "大象比猴子重得多。",
+              "tip": "heavy 变 y 为 i 再加 er：heavier！"
+            },
+            {
+              "word": "bigger",
+              "ipa": "/ˈbɪɡər/",
+              "pos": "adj.",
+              "syllables": [
+                "big",
+                "ger"
+              ],
+              "meaning": "更大的",
+              "example_en": "My feet are bigger than yours.",
+              "example_zh": "我的脚比你的更大。",
+              "tip": "big 双写 g 再加 er：bigger！"
+            },
+            {
+              "word": "smaller",
+              "ipa": "/ˈsmɔːlər/",
+              "pos": "adj.",
+              "syllables": [
+                "small",
+                "er"
+              ],
+              "meaning": "更小的",
+              "example_en": "This schoolbag is smaller and lighter.",
+              "example_zh": "这个书包更小更轻。",
+              "tip": "small 直接加 er"
+            },
+            {
+              "word": "stronger",
+              "ipa": "/ˈstrɒŋɡər/",
+              "pos": "adj.",
+              "syllables": [
+                "strong",
+                "er"
+              ],
+              "meaning": "更强壮的",
+              "example_en": "Exercise makes you stronger every day.",
+              "example_zh": "锻炼让你一天比一天强壮。",
+              "tip": "strong 直接加 er"
+            },
+            {
+              "word": "dinosaur",
+              "ipa": "/ˈdaɪnəsɔːr/",
+              "pos": "n.",
+              "syllables": [
+                "di",
+                "no",
+                "saur"
+              ],
+              "meaning": "恐龙",
+              "example_en": "We saw many big dinosaurs in the hall.",
+              "example_zh": "我们在大厅里看到了许多大恐龙。",
+              "tip": "di + no + saur，au 发 /ɔː/"
+            },
+            {
+              "word": "metre",
+              "ipa": "/ˈmiːtər/",
+              "pos": "n.",
+              "syllables": [
+                "me",
+                "tre"
+              ],
+              "meaning": "米",
+              "example_en": "I am one point six five metres tall.",
+              "example_zh": "我身高一米六五。",
+              "tip": "英式 metre，美式 meter，高于 1 米加 s"
+            },
+            {
+              "word": "kilogram",
+              "ipa": "/ˈkɪləɡræm/",
+              "pos": "n.",
+              "syllables": [
+                "kil",
+                "o",
+                "gram"
+              ],
+              "meaning": "千克；公斤",
+              "example_en": "I am forty-eight kilograms.",
+              "example_zh": "我体重四十八公斤。",
+              "tip": "缩写 kg，kilo（千）+ gram（克）"
+            },
+            {
+              "word": "shadow",
+              "ipa": "/ˈʃædəʊ/",
+              "pos": "n.",
+              "syllables": [
+                "shad",
+                "ow"
+              ],
+              "meaning": "阴影；影子",
+              "example_en": "Why is my shadow longer in the afternoon?",
+              "example_zh": "为什么下午我的影子更长？",
+              "tip": "shad + ow，ow 发 /əʊ/"
+            },
+            {
+              "word": "smarter",
+              "ipa": "/ˈsmɑːtər/",
+              "pos": "adj.",
+              "syllables": [
+                "smart",
+                "er"
+              ],
+              "meaning": "更聪明的",
+              "example_en": "Little Duck is getting smarter.",
+              "example_zh": "小鸭子越来越聪明了。",
+              "tip": "smart + er"
+            },
+            {
+              "word": "become",
+              "ipa": "/bɪˈkʌm/",
+              "pos": "v.",
+              "syllables": [
+                "be",
+                "come"
+              ],
+              "meaning": "开始变得；变成",
+              "example_en": "You are becoming a big beautiful bird.",
+              "example_zh": "你正在变成一只漂亮的大鸟。",
+              "tip": "be + come，过去式 became"
+            }
+          ]
+        },
+        {
+          "id": "g6_u6",
+          "title": "Unit 6 过去式与成长",
+          "topic": "小升初核心动词过去式与变化",
+          "words": [
+            {
+              "word": "cleaned",
+              "ipa": "/kliːnd/",
+              "pos": "v.",
+              "syllables": [
+                "cleaned"
+              ],
+              "meaning": "打扫（过去式）",
+              "example_en": "I cleaned my room last Saturday.",
+              "example_zh": "我上周六打扫了房间。",
+              "tip": "规则过去式直接加 ed，清后读 /t/ 浊后读 /d/"
+            },
+            {
+              "word": "stayed",
+              "ipa": "/steɪd/",
+              "pos": "v.",
+              "syllables": [
+                "stayed"
+              ],
+              "meaning": "停留；待（过去式）",
+              "example_en": "We stayed at home and drank tea.",
+              "example_zh": "我们待在家里喝了茶。",
+              "tip": "元音 + y 结尾直接加 ed，不要变 y 为 i！"
+            },
+            {
+              "word": "washed",
+              "ipa": "/wɒʃt/",
+              "pos": "v.",
+              "syllables": [
+                "washed"
+              ],
+              "meaning": "洗（过去式）",
+              "example_en": "He washed his clothes yesterday.",
+              "example_zh": "他昨天洗了衣服。",
+              "tip": "ed 在清辅音 /ʃ/ 后读清音 /t/"
+            },
+            {
+              "word": "watched",
+              "ipa": "/wɒtʃt/",
+              "pos": "v.",
+              "syllables": [
+                "watched"
+              ],
+              "meaning": "看（过去式）",
+              "example_en": "They watched a children's show on TV.",
+              "example_zh": "他们在电视上看了一档儿童节目。",
+              "tip": "watch + ed，ed 发 /t/"
+            },
+            {
+              "word": "had",
+              "ipa": "/hæd/",
+              "pos": "v.",
+              "syllables": [
+                "had"
+              ],
+              "meaning": "有；吃；患病（过去式）",
+              "example_en": "John had a cold last weekend.",
+              "example_zh": "约翰上周末感冒了。",
+              "tip": "have / has 的过去式，短语 had a cold（感冒了）"
+            },
+            {
+              "word": "slept",
+              "ipa": "/slept/",
+              "pos": "v.",
+              "syllables": [
+                "slept"
+              ],
+              "meaning": "睡觉（过去式）",
+              "example_en": "She slept all day because she was tired.",
+              "example_zh": "她因为太累睡了一整天。",
+              "tip": "不规则变化！sleep → slept，千万别写 sleeped"
+            },
+            {
+              "word": "read",
+              "ipa": "/red/",
+              "pos": "v.",
+              "syllables": [
+                "read"
+              ],
+              "meaning": "读（过去式）",
+              "example_en": "I read an interesting book last night.",
+              "example_zh": "我昨晚读了一本有趣的书。",
+              "tip": "拼写不变但读音变成 /red/（和红色 red 同音）！"
+            },
+            {
+              "word": "saw",
+              "ipa": "/sɔː/",
+              "pos": "v.",
+              "syllables": [
+                "saw"
+              ],
+              "meaning": "看见（过去式）",
+              "example_en": "We saw a great film last Sunday.",
+              "example_zh": "我们上周日看了一部很棒的电影。",
+              "tip": "see 的过去式：see → saw"
+            },
+            {
+              "word": "went",
+              "ipa": "/went/",
+              "pos": "v.",
+              "syllables": [
+                "went"
+              ],
+              "meaning": "去（过去式）",
+              "example_en": "My family went camping in the forest.",
+              "example_zh": "我们全家去森林里露营了。",
+              "tip": "go 的过去式：go → went，高频必考"
+            },
+            {
+              "word": "rode",
+              "ipa": "/rəʊd/",
+              "pos": "v.",
+              "syllables": [
+                "rode"
+              ],
+              "meaning": "骑（过去式）",
+              "example_en": "He rode a horse in Xinjiang.",
+              "example_zh": "他在新疆骑了马。",
+              "tip": "ride 的过去式：把 i 改成 o"
+            },
+            {
+              "word": "ate",
+              "ipa": "/eɪt/",
+              "pos": "v.",
+              "syllables": [
+                "ate"
+              ],
+              "meaning": "吃（过去式）",
+              "example_en": "We ate lots of fresh grapes there.",
+              "example_zh": "我们在那里吃了好多新鲜葡萄。",
+              "tip": "eat 的过去式，和数字 eight 同音"
+            },
+            {
+              "word": "bought",
+              "ipa": "/bɔːt/",
+              "pos": "v.",
+              "syllables": [
+                "bought"
+              ],
+              "meaning": "买（过去式）",
+              "example_en": "I bought some nice gifts for my friends.",
+              "example_zh": "我给朋友们买了一些好看的礼物。",
+              "tip": "buy 的过去式，记成 b + ought"
+            },
+            {
+              "word": "took",
+              "ipa": "/tʊk/",
+              "pos": "v.",
+              "syllables": [
+                "took"
+              ],
+              "meaning": "拍照；拿（过去式）",
+              "example_en": "She took many beautiful pictures.",
+              "example_zh": "她拍了许多漂亮的照片。",
+              "tip": "take 的过去式，短语 took pictures（拍了照）"
+            },
+            {
+              "word": "dining hall",
+              "ipa": "/ˈdaɪnɪŋ hɔːl/",
+              "pos": "n.",
+              "syllables": [
+                "di",
+                "ning",
+                "hall"
+              ],
+              "meaning": "饭厅；食堂",
+              "example_en": "There was no dining hall in my old school.",
+              "example_zh": "我以前的学校里没有食堂。",
+              "tip": "注意只有一个 n：dining，别写成 dinning！"
+            },
+            {
+              "word": "gym",
+              "ipa": "/dʒɪm/",
+              "pos": "n.",
+              "syllables": [
+                "gym"
+              ],
+              "meaning": "体育馆",
+              "example_en": "Now we have a big new gym.",
+              "example_zh": "现在我们有了一座大新体育馆。",
+              "tip": "y 发短音 /ɪ/，是 gymnasium 的简写"
+            },
+            {
+              "word": "different",
+              "ipa": "/ˈdɪfrənt/",
+              "pos": "adj.",
+              "syllables": [
+                "dif",
+                "fer",
+                "ent"
+              ],
+              "meaning": "不同的",
+              "example_en": "We are all different now than five years ago.",
+              "example_zh": "我们现在和五年前都不一样了。",
+              "tip": "双写 ff，小升初高频对比词"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
